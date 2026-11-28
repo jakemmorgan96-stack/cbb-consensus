@@ -53,6 +53,9 @@ SITES = {
         "url": "https://haslametrics.com/",
         "wait_for": "#cboUpcomingDates option",
         "enabled": True,
+        # Out of the average from Nov 28: 46% when 3+ off the market over 1,028 games, below 50%
+        # in both halves, and the average does better without it. Still tracked.
+        "in_consensus": False,
     },
     "massey": {   # table: "Wake Forest @ Vanderbilt" | Pred "72 80" | MOV "-8.5" | Total
         "name": "Massey",
@@ -1765,7 +1768,7 @@ def main(argv=None):
         print(f"  Kept {kept} lines from today's earlier run that are no longer posted (games started/finished)")
     W = load_weights()
     rows = [summarize(g, sites, W) for g in games
-            if sum(SITES[x].get('in_consensus', True) for x in g.margins) >= args.min_models]
+            if len(g.margins) >= args.min_models]
     if not rows:
         print("No games with enough model projections. Run with --dump and check the cache/ pages.")
         return

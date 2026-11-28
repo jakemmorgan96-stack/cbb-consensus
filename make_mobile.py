@@ -24,9 +24,15 @@ def main():
     day = dt.datetime.strptime(ymd, "%Y%m%d")
     e = lambda s: html.escape(str(s or ""))
 
-    models = [("Bart Torvik", "Torvik"), ("Haslametrics", "Hasla"), ("Massey", "Massey"),
-              ("Talisman Red (not in avg)", "Talisman*"), ("Dunkel (not in avg)", "Dunkel*"),
-              ("Sasser (not in avg)", "Sasser*")]
+    names = [("Bart Torvik", "Torvik"), ("Massey", "Massey"), ("Haslametrics", "Hasla"),
+             ("Talisman Red", "Talisman"), ("Dunkel", "Dunkel"), ("Sasser", "Sasser")]
+    hdr = rows[0].keys() if rows else []
+    models = []   # (column, label); '*' marks models left out of the average
+    for base, short in names:
+        if base in hdr:
+            models.append((base, short))
+        elif f"{base} (not in avg)" in hdr:
+            models.append((f"{base} (not in avg)", short + "*"))
     cards, n_watch, n_bet = [], 0, 0
     for r in rows:
         watch = (r.get("Torvik watch (test)") or "").strip()
