@@ -734,6 +734,7 @@ WEIGHTS_FILE = OUT / "model_weights.json"
 BET_PROB = 0.545          # flag a bet only when the cover / over-under chance is at least this
 WATCH_START = "2026-11-14"     # Torvik watch rule frozen on this date; only later games test it
 ROADDOG_START = "2026-11-25"   # road-dog rule found in data through Nov 24; only later games test it
+ROADDOG14_START = "2026-11-29" # ...and its spread <= 14 part (★), found in data through Nov 27
 WATCH_GAP = (3.0, 5.0)         # Torvik vs opening line, points
 WATCH_MAX_LINE = 20.0          # skip games with a market spread of 20+ (big gaps on huge favorites lose)
 MIN_GAMES_FOR_BETS = 300  # before this many graded games, strong picks show as "lean", not "BET"
@@ -1067,7 +1068,7 @@ def summarize(g: Game, sites: list[str], W: dict | None = None) -> dict:
     # (55% at the morning line through Nov 24, both halves of the season; tracked from Nov 25).
     row["torvik_roaddog"] = ""
     if te not in ("", 0) and abs(te) >= 3 and te < 0 and row["mkt_line"] != "" and row["mkt_line"] < 0:
-        row["torvik_roaddog"] = f"{g.away} {-row['mkt_line']:+g}"
+        row["torvik_roaddog"] = f"{g.away} {-row['mkt_line']:+g}" + (" ★" if row["mkt_line"] >= -14 else "")
     # Blended prediction from the calibrated weights
     b = blend(g, mk, W or load_weights())
     row.update(b)
@@ -1446,7 +1447,7 @@ def results_summary(sites: list[str]) -> str:
             if sp != "-" or to != "-":
                 out.append(f"    {SITES[s]['name']:<14} spread {sp.split(' CLV')[0]:<16} total {to.split(' CLV')[0]}")
     # Road-dog test: forward only (games on/after ROADDOG_START), graded at the morning line
-    w_ = l_ = 0
+    w_ = l_ = w14 = l14 = 0
     for r in rows:
         if r["date"] < ROADDOG_START or not (r.get("torvik_line") and r.get("mkt_line")):
             continue
@@ -1455,9 +1456,11 @@ def results_summary(sites: list[str]) -> str:
             res = float(r["home_score"]) - float(r["away_score"]) + ml
             if res != 0:
                 w_ += res < 0; l_ += res > 0
-    out += ["", f"  Road-dog test (Torvik 3+ off, taking the road underdog; since {ROADDOG_START}): "
-                + (f"{w_}-{l_} ({100 * w_ / (w_ + l_):.0f}%)" if w_ + l_ else "no graded games yet")
-                + "  - needs ~150 bets"]
+                if ml >= -14 and r["date"] >= ROADDOG14_START:
+                    w14 += res < 0; l14 += res > 0
+    fmt = lambda w, l: f"{w}-{l} ({100 * w / (w + l):.0f}%)" if w + l else "no graded games yet"
+    out += ["", f"  Road-dog test (Torvik 3+ off, taking the road underdog; since {ROADDOG_START}): {fmt(w_, l_)}  - needs ~150 bets",
+            f"    ★ spread 14 or less only (since {ROADDOG14_START}): {fmt(w14, l14)}"]
     # Torvik watch: forward test only (games on/after WATCH_START)
     tw = [r for r in rows if r["date"] >= WATCH_START and r.get("open_line") and r.get("torvik_line") and r.get("mkt_line")]
     if tw:
