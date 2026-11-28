@@ -34,6 +34,7 @@ Results log: 1028 games graded (2026-11-05 to 2026-11-27)
     Sasser         spread 109-89 (55%)     total 80-60 (57%)
 
   Road-dog test (Torvik 3+ off, taking the road underdog; since 2026-11-25): 9-8 (53%)  - needs ~150 bets
+    ★ spread 14 or less only (since 2026-11-29): no graded games yet
 
   Torvik watch (forward test since 2026-11-14): vs opening line 54-57 (49%), vs morning line 51-60 (46%)  - needs ~150 bets before it means much
 
@@ -51,15 +52,16 @@ Results log: 1028 games graded (2026-11-05 to 2026-11-27)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      63 games
+  Bart Torvik       0 games
+      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
   Haslametrics     63 games
   Massey           64 games
-  Talisman Red     62 games
-      Dunkel loader: 3 clicks, 10 cards, last Saturday: 28 November | 10:00, stopped: nothing new loaded
-  Dunkel            8 games
+  Talisman Red     63 games
+      Dunkel loader: 3 clicks, 10 cards, last Saturday: 28 November | 10:30, stopped: nothing new loaded
+  Dunkel           10 games
   Sasser           40 games
-  Market (ESPN/DK)   63 games
+  Market (ESPN/DK)   19 games
+  Kept 107 lines from today's earlier run that are no longer posted (games started/finished)
 
 63 games -> cbb_consensus_20261128.csv, cbb_consensus_20261128.html
 
@@ -68,33 +70,33 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-9:00 AM  Siena             Seton Hall        no edge                               no edge               
-9:00 AM  Princeton         St. Thomas        no edge                               no edge               
-9:00 AM  Elon              N.C. State        no edge                               no edge               
-10:00 AM North Carolina Ce Gardner Webb      no edge                               no edge               
-10:00 AM Hampton           Radford           no edge                               no edge               
-10:00 AM Wofford           Purdue Fort Wayne no edge                               no edge               
-10:00 AM Vermont           Colgate           no edge                               no edge               
-10:00 AM Alcorn St.        Georgia Tech      no edge                               no edge               
-10:00 AM Robert Morris     Northern Iowa     no edge                               no edge               
-10:30 AM Lehigh            Pepperdine        no edge                               no edge               
-11:00 AM Central Connectic Navy              no edge                               no edge               
-11:00 AM Chicago St.       Bradley           no edge                               no edge               
-11:00 AM Marist            George Mason      no edge                               no edge               
-11:00 AM The Citadel       High Point        no edge                               no edge               
-11:00 AM Prairie View A&M  Iowa              no edge                               no edge               
-11:00 AM Troy              Chattanooga       no edge                               no edge               
-11:00 AM Georgia Southern  UNC Asheville     no edge                               no edge               
-11:00 AM Fordham           Harvard           no edge                               no edge               
-11:00 AM North Florida     Columbia          no edge                               no edge               
-11:00 AM Ball St.          Southern Indiana  no edge                               no edge               
-11:00 AM East Texas A&M    Marshall          no edge                               no edge               
-11:00 AM Delaware St.      North Carolina A& no edge                               no edge               
-11:00 AM Manhattan         Morgan St.        no edge                               no edge               
-11:00 AM Sacramento St.    Presbyterian      no edge                               no edge               
-11:00 AM Le Moyne          Niagara           no edge                               no edge               
-12:00 PM Brown             Air Force         no edge                               no edge               
-12:00 PM Denver            New Mexico St.    no edge                               no edge               
-12:00 PM Northern Illinois Eastern Illinois  no edge                               no edge               
-12:00 PM Southeast Missour Kansas City       no edge                               no edge               
-12:00 PM UT Rio Grande Val UNLV              no edge                               no edge               
+1:30 PM  Maine             Lafayette         no edge                               no edge               
+2:00 PM  Northern Arizona  Cal St. Bakersfie no edge                               no edge               
+2:00 PM  UC Irvine         Seattle           no edge                               no edge               
+2:00 PM  Weber St.         Cal St. Fullerton no edge                               no edge               
+3:00 PM  Drake             North Dakota St.  no edge                               no edge               
+3:00 PM  South Alabama     South Dakota St.  no edge                               no edge               
+3:00 PM  VMI               Richmond          no edge                               no edge               
+3:00 PM  Bucknell          Penn              no edge                               no edge               
+4:00 PM  Rider             Army              no edge                               no edge               
+4:00 PM  Portland St.      Southern Illinois no edge                               no edge               
+4:00 PM  Saint Joseph's    Monmouth          no edge                               no edge               
+4:00 PM  Bethune Cookman   San Francisco     no edge                               no edge               
+4:00 PM  Morehead St.      Charleston Southe no edge                               no edge               
+4:00 PM  Utah Tech         Santa Clara       no edge                               no edge               
+4:30 PM  South Carolina St Duquesne          no edge                               no edge               
+5:00 PM  California        Minnesota         no edge                               no edge               
+5:00 PM  Stonehill         Notre Dame        no edge                               no edge               
+7:00 PM  Loyola Marymount  UC San Diego      no edge                               no edge               
+7:30 PM  Louisville        Creighton         no edge                               no edge               
+         North Carolina Ce Gardner Webb      no edge                               no edge               
+         Siena             Seton Hall        no edge                               no edge               
+         Central Connectic Navy              no edge                               no edge               
+         Chicago St.       Bradley           no edge                               no edge               
+         Brown             Air Force         no edge                               no edge               
+         Marist            George Mason      no edge                               no edge               
+         Wofford           Purdue Fort Wayne no edge                               no edge               
+         Denver            New Mexico St.    no edge                               no edge               
+         The Citadel       High Point        no edge                               no edge               
+         Tennessee Tech    Eastern Kentucky  no edge                               no edge               
+         Hampton           Radford           no edge                               no edge               
