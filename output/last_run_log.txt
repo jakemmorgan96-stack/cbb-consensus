@@ -1,4 +1,3 @@
-  Graded 49 finished games.
 Results log: 1028 games graded (2026-11-05 to 2026-11-27)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
@@ -52,8 +51,8 @@ Results log: 1028 games graded (2026-11-05 to 2026-11-27)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik       0 games
-      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
+  Bart Torvik    using the page fetched earlier in this run
+  Bart Torvik      63 games
   Haslametrics     63 games
   Massey           64 games
   Talisman Red     62 games
@@ -73,29 +72,29 @@ Start    Away              Home              Spread pick                   Flag 
 9:00 AM  Princeton         St. Thomas        no edge                               no edge               
 9:00 AM  Elon              N.C. State        no edge                               no edge               
 10:00 AM North Carolina Ce Gardner Webb      no edge                               no edge               
-10:00 AM Vermont           Colgate           no edge                               no edge               
 10:00 AM Hampton           Radford           no edge                               no edge               
 10:00 AM Wofford           Purdue Fort Wayne no edge                               no edge               
+10:00 AM Vermont           Colgate           no edge                               no edge               
 10:00 AM Alcorn St.        Georgia Tech      no edge                               no edge               
 10:00 AM Robert Morris     Northern Iowa     no edge                               no edge               
 10:30 AM Lehigh            Pepperdine        no edge                               no edge               
-11:00 AM Chicago St.       Bradley           no edge                               no edge               
 11:00 AM Central Connectic Navy              no edge                               no edge               
+11:00 AM Chicago St.       Bradley           no edge                               no edge               
 11:00 AM Marist            George Mason      no edge                               no edge               
 11:00 AM The Citadel       High Point        no edge                               no edge               
-11:00 AM East Texas A&M    Marshall          no edge                               no edge               
 11:00 AM Prairie View A&M  Iowa              no edge                               no edge               
 11:00 AM Troy              Chattanooga       no edge                               no edge               
+11:00 AM Georgia Southern  UNC Asheville     no edge                               no edge               
 11:00 AM Fordham           Harvard           no edge                               no edge               
+11:00 AM North Florida     Columbia          no edge                               no edge               
+11:00 AM Ball St.          Southern Indiana  no edge                               no edge               
+11:00 AM East Texas A&M    Marshall          no edge                               no edge               
 11:00 AM Delaware St.      North Carolina A& no edge                               no edge               
 11:00 AM Manhattan         Morgan St.        no edge                               no edge               
-11:00 AM Georgia Southern  UNC Asheville     no edge                               no edge               
-11:00 AM Ball St.          Southern Indiana  no edge                               no edge               
-11:00 AM North Florida     Columbia          no edge                               no edge               
 11:00 AM Sacramento St.    Presbyterian      no edge                               no edge               
 11:00 AM Le Moyne          Niagara           no edge                               no edge               
-12:00 PM Denver            New Mexico St.    no edge                               no edge               
 12:00 PM Brown             Air Force         no edge                               no edge               
-12:00 PM UT Rio Grande Val UNLV              no edge                               no edge               
+12:00 PM Denver            New Mexico St.    no edge                               no edge               
 12:00 PM Northern Illinois Eastern Illinois  no edge                               no edge               
 12:00 PM Southeast Missour Kansas City       no edge                               no edge               
+12:00 PM UT Rio Grande Val UNLV              no edge                               no edge               
