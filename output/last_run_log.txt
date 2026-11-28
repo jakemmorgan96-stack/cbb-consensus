@@ -1,100 +1,101 @@
-Results log: 979 games graded (2026-11-05 to 2026-11-26)
+  Graded 49 finished games.
+Results log: 1028 games graded (2026-11-05 to 2026-11-27)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
   Edge size (pts)       Spread record                       Total record
-  sp 0-2 / tot 0-3      275-250-0 (52%), avg CLV +0.1       241-232-0 (51%), avg CLV -0.0
-  sp 2-4 / tot 3-5      131-139-1 (49%), avg CLV +0.3       126-120-0 (51%), avg CLV +0.0
-  sp 4-6 / tot 5-8      53-58-0 (48%), avg CLV +0.3         83-88-0 (49%), avg CLV +0.1
-  sp 6-+ / tot 8-+      24-31-0 (44%), avg CLV +0.6         43-41-0 (51%), avg CLV +0.2
-  Spread edge 3+ with models agreeing (SD<=3): 83-83-0 (50%), avg CLV +0.4
+  sp 0-2 / tot 0-3      290-266-0 (52%), avg CLV +0.1       252-251-0 (50%), avg CLV -0.0
+  sp 2-4 / tot 3-5      136-147-1 (48%), avg CLV +0.3       131-124-0 (51%), avg CLV +0.0
+  sp 4-6 / tot 5-8      54-60-0 (47%), avg CLV +0.3         87-92-0 (49%), avg CLV +0.1
+  sp 6-+ / tot 8-+      25-32-0 (44%), avg CLV +0.6         43-43-0 (50%), avg CLV +0.2
+  Spread edge 3+ with models agreeing (SD<=3): 86-87-0 (50%), avg CLV +0.4
 
   Betting record of each model's own side when it differs from the market by 3+ pts (W-L, avg CLV):
-    Bart Torvik    spread 162-153 (51%) CLV +0.40    total 214-212 (50%) CLV +0.22
-    Haslametrics   spread 161-190 (46%) CLV +0.25    total 322-291 (53%) CLV -0.11
-    Massey         spread 252-240 (51%) CLV +0.20    total 311-285 (52%) CLV +0.06
-    Talisman Red   spread 257-281 (48%) CLV +0.21    total 337-342 (50%) CLV +0.19
-    Dunkel         spread 226-239 (49%) CLV +0.00    total 232-239 (49%) CLV -0.05
-    Sasser         spread 94-84 (53%) CLV +0.06      total 72-70 (51%) CLV -0.16
+    Bart Torvik    spread 168-159 (51%) CLV +0.38    total 221-220 (50%) CLV +0.21
+    Haslametrics   spread 165-196 (46%) CLV +0.24    total 333-310 (52%) CLV -0.12
+    Massey         spread 260-258 (50%) CLV +0.20    total 324-301 (52%) CLV +0.04
+    Talisman Red   spread 265-293 (47%) CLV +0.21    total 350-358 (49%) CLV +0.18
+    Dunkel         spread 231-243 (49%) CLV +0.01    total 238-240 (50%) CLV -0.03
+    Sasser         spread 101-89 (53%) CLV +0.05     total 75-73 (51%) CLV -0.16
 
   Background - average miss vs final margin / total (lower = more accurate, not the same as winning bets):
-    Bart Torvik    margin   9.7  total  13.5  (979 games)
-    Haslametrics   margin  10.0  total  14.0  (979 games)
-    Massey         margin  10.2  total  13.7  (934 games)
-    Talisman Red   margin  10.6  total  14.9  (979 games)
-    Dunkel         margin  11.1  total  14.0  (518 games)
-    Sasser         margin  11.0  total  13.9  (327 games)
-    Market close   margin   9.5  (979 games)
+    Bart Torvik    margin   9.8  total  13.5  (1028 games)
+    Haslametrics   margin  10.1  total  13.9  (1028 games)
+    Massey         margin  10.3  total  13.7  (983 games)
+    Talisman Red   margin  10.6  total  14.8  (1028 games)
+    Dunkel         margin  11.2  total  13.9  (528 games)
+    Sasser         margin  11.1  total  13.8  (347 games)
+    Market close   margin   9.5  (1028 games)
 
-  Same test against the OPENING line (979 games) - if these beat 52.4% but the morning-line records don't, the edge is in betting earlier:
-    Bart Torvik    spread 173-135 (56%)    total 197-190 (51%)
-    Haslametrics   spread 157-188 (46%)    total 299-281 (52%)
-    Massey         spread 255-248 (51%)    total 282-268 (51%)
-    Talisman Red   spread 264-282 (48%)    total 328-339 (49%)
-    Dunkel         spread 233-238 (49%)    total 228-249 (48%)
-    Sasser         spread 102-84 (55%)     total 74-58 (56%)
+  Same test against the OPENING line (1028 games) - if these beat 52.4% but the morning-line records don't, the edge is in betting earlier:
+    Bart Torvik    spread 178-139 (56%)    total 207-194 (52%)
+    Haslametrics   spread 167-192 (47%)    total 311-293 (51%)
+    Massey         spread 264-263 (50%)    total 296-281 (51%)
+    Talisman Red   spread 276-295 (48%)    total 344-351 (49%)
+    Dunkel         spread 237-242 (49%)    total 231-251 (48%)
+    Sasser         spread 109-89 (55%)     total 80-60 (57%)
 
-  Road-dog test (Torvik 3+ off, taking the road underdog; since 2026-11-25): 5-3 (62%)  - needs ~150 bets
+  Road-dog test (Torvik 3+ off, taking the road underdog; since 2026-11-25): 9-8 (53%)  - needs ~150 bets
 
-  Torvik watch (forward test since 2026-11-14): vs opening line 52-55 (49%), vs morning line 49-58 (46%)  - needs ~150 bets before it means much
+  Torvik watch (forward test since 2026-11-14): vs opening line 54-57 (49%), vs morning line 51-60 (46%)  - needs ~150 bets before it means much
 
-  Trend - last 7 days (326 games) vs season (979), own side at 3+ pts / avg miss:
-    Bart Torvik    spread 43-37 (54%) CLV +0.31      (season 162-153 (51%))  miss 9.9 (season 9.7)
-    Haslametrics   spread 49-64 (43%) CLV +0.13      (season 161-190 (46%))  miss 10.4 (season 10.0)
-    Massey         spread 88-69 (56%) CLV +0.12      (season 252-240 (51%))  miss 10.1 (season 10.2)
-    Talisman Red   spread 92-75 (55%) CLV +0.20      (season 257-281 (48%))  miss 10.4 (season 10.6)
-    Dunkel         spread 36-30 (55%) CLV +0.09      (season 226-239 (49%))  miss 10.0 (season 11.1)
-    Sasser         spread 44-35 (56%) CLV +0.08      (season 94-84 (53%))  miss 10.5 (season 11.0)
-    Market line    miss 9.8
+  Trend - last 7 days (324 games) vs season (1028), own side at 3+ pts / avg miss:
+    Bart Torvik    spread 42-38 (52%) CLV +0.24      (season 168-159 (51%))  miss 10.0 (season 9.8)
+    Haslametrics   spread 43-60 (42%) CLV +0.12      (season 165-196 (46%))  miss 10.4 (season 10.1)
+    Massey         spread 77-76 (50%) CLV +0.13      (season 260-258 (50%))  miss 10.3 (season 10.3)
+    Talisman Red   spread 79-73 (52%) CLV +0.24      (season 265-293 (47%))  miss 10.5 (season 10.6)
+    Dunkel         spread 36-30 (55%) CLV +0.12      (season 231-243 (49%))  miss 10.5 (season 11.2)
+    Sasser         spread 40-33 (55%) CLV +0.01      (season 101-89 (53%))  miss 10.6 (season 11.1)
+    Market line    miss 9.9
     (3-day swings in W-L are mostly luck; the avg-miss trend and CLV are the steadier signals)
 
-  Calibration (from 979 graded games, 2026-11-27), fitted on bet results:
+  Calibration (from 1028 graded games, 2026-11-28), fitted on bet results:
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik      49 games (from manual/torvik_20261127.csv)
-  Haslametrics     49 games
-  Massey           50 games
-  Talisman Red     49 games
-      Dunkel loader: 3 clicks, 10 cards, last Friday: 27 November | 11:00, stopped: nothing new loaded
-  Dunkel           10 games
-  Sasser           20 games
-  Market (ESPN/DK)    3 games
-  Kept 46 lines from today's earlier run that are no longer posted (games started/finished)
+  Bart Torvik       0 games
+      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
+  Haslametrics     63 games
+  Massey           64 games
+  Talisman Red     62 games
+      Dunkel loader: 3 clicks, 10 cards, last Saturday: 28 November | 10:00, stopped: nothing new loaded
+  Dunkel            8 games
+  Sasser           40 games
+  Market (ESPN/DK)   63 games
 
-49 games -> cbb_consensus_20261127.csv, cbb_consensus_20261127.html
+63 games -> cbb_consensus_20261128.csv, cbb_consensus_20261128.html
 
 Blended model = market only right now (no model's disagreement with the market has predicted bet
 results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-7:30 PM  Jacksonville St.  Nebraska Omaha    no edge                               no edge               
-8:00 PM  Creighton         Gonzaga           no edge                               no edge               
-8:30 PM  San Diego St.     Texas Tech        no edge                               no edge               
-         Old Dominion      Virginia Tech     no edge                               no edge               
-         Western Kentucky  Illinois          no edge                               no edge               
-         Villanova         Kansas            no edge                               no edge               
-         Vermont           Merrimack         no edge                               no edge               
-         Oakland           Houston           no edge                               no edge               
-         Liberty           St. Thomas        no edge                               no edge               
-         Louisville        Tennessee         no edge                               no edge               
-         Saint Mary's      Texas             no edge                               no edge               
-         Idaho             Washington St.    no edge                               no edge               
-         North Carolina    West Virginia     no edge                               no edge               
-         Georgia           UCF               no edge                               no edge               
-         Arkansas Pine Blu Missouri          no edge                               no edge               
-         Marquette         Texas A&M         no edge                               no edge               
-         Alabama           Miami FL          no edge                               no edge               
-         Northeastern      Northwestern      no edge                               no edge               
-         South Alabama     Fresno St.        no edge                               no edge               
-         Radford           American          no edge                               no edge               
-         Pacific           UC Davis          no edge                               no edge               
-         Southern          Vanderbilt        no edge                               no edge               
-         Bowling Green     Indiana           no edge                               no edge               
-         Wake Forest       Memphis           no edge                               no edge               
-         Princeton         UNC Wilmington    no edge                               no edge               
-         Missouri St.      Oral Roberts      no edge                               no edge               
-         UMBC              George Washington no edge                               no edge               
-         Maryland          Oregon            no edge                               no edge               
-         Colgate           Hofstra           no edge                               no edge               
-         Hampton           UMass Lowell      no edge                               no edge               
+9:00 AM  Siena             Seton Hall        no edge                               no edge               
+9:00 AM  Princeton         St. Thomas        no edge                               no edge               
+9:00 AM  Elon              N.C. State        no edge                               no edge               
+10:00 AM North Carolina Ce Gardner Webb      no edge                               no edge               
+10:00 AM Vermont           Colgate           no edge                               no edge               
+10:00 AM Hampton           Radford           no edge                               no edge               
+10:00 AM Wofford           Purdue Fort Wayne no edge                               no edge               
+10:00 AM Alcorn St.        Georgia Tech      no edge                               no edge               
+10:00 AM Robert Morris     Northern Iowa     no edge                               no edge               
+10:30 AM Lehigh            Pepperdine        no edge                               no edge               
+11:00 AM Chicago St.       Bradley           no edge                               no edge               
+11:00 AM Central Connectic Navy              no edge                               no edge               
+11:00 AM Marist            George Mason      no edge                               no edge               
+11:00 AM The Citadel       High Point        no edge                               no edge               
+11:00 AM East Texas A&M    Marshall          no edge                               no edge               
+11:00 AM Prairie View A&M  Iowa              no edge                               no edge               
+11:00 AM Troy              Chattanooga       no edge                               no edge               
+11:00 AM Fordham           Harvard           no edge                               no edge               
+11:00 AM Delaware St.      North Carolina A& no edge                               no edge               
+11:00 AM Manhattan         Morgan St.        no edge                               no edge               
+11:00 AM Georgia Southern  UNC Asheville     no edge                               no edge               
+11:00 AM Ball St.          Southern Indiana  no edge                               no edge               
+11:00 AM North Florida     Columbia          no edge                               no edge               
+11:00 AM Sacramento St.    Presbyterian      no edge                               no edge               
+11:00 AM Le Moyne          Niagara           no edge                               no edge               
+12:00 PM Denver            New Mexico St.    no edge                               no edge               
+12:00 PM Brown             Air Force         no edge                               no edge               
+12:00 PM UT Rio Grande Val UNLV              no edge                               no edge               
+12:00 PM Northern Illinois Eastern Illinois  no edge                               no edge               
+12:00 PM Southeast Missour Kansas City       no edge                               no edge               
