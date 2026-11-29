@@ -60,8 +60,8 @@ Results log: 1028 games graded (2026-11-05 to 2026-11-27)
       Dunkel loader: 3 clicks, 10 cards, last Saturday: 28 November | 10:30, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           40 games
-  Market (ESPN/DK)    4 games
-  Kept 122 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)    2 games
+  Kept 124 lines from today's earlier run that are no longer posted (games started/finished)
 
 63 games -> cbb_consensus_20261128.csv, cbb_consensus_20261128.html
 
@@ -70,8 +70,6 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-5:00 PM  Stonehill         Notre Dame        no edge                               no edge               
-5:00 PM  California        Minnesota         no edge                               no edge               
 7:00 PM  Loyola Marymount  UC San Diego      no edge                               no edge               
 7:30 PM  Louisville        Creighton         no edge                               no edge               
          North Carolina Ce Gardner Webb      no edge                               no edge               
@@ -100,3 +98,5 @@ Start    Away              Home              Spread pick                   Flag 
          Alcorn St.        Georgia Tech      no edge                               no edge               
          Lehigh            Pepperdine        no edge                               no edge               
          Northern Colorado San Diego         no edge                               no edge               
+         South Carolina St Duquesne          no edge                               no edge               
+         Charleston Southe Morehead St.      no edge                               no edge               
