@@ -60,8 +60,8 @@ Results log: 1028 games graded (2026-11-05 to 2026-11-27)
       Dunkel loader: 3 clicks, 10 cards, last Saturday: 28 November | 10:30, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           40 games
-  Market (ESPN/DK)   15 games
-  Kept 111 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)    4 games
+  Kept 122 lines from today's earlier run that are no longer posted (games started/finished)
 
 63 games -> cbb_consensus_20261128.csv, cbb_consensus_20261128.html
 
@@ -70,33 +70,33 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-3:00 PM  Drake             North Dakota St.  no edge                               no edge               
-3:00 PM  South Alabama     South Dakota St.  no edge                               no edge               
-3:00 PM  Bucknell          Penn              no edge                               no edge               
-3:00 PM  VMI               Richmond          no edge                               no edge               
-4:00 PM  Rider             Army              no edge                               no edge               
-4:00 PM  Portland St.      Southern Illinois no edge                               no edge               
-4:00 PM  Saint Joseph's    Monmouth          no edge                               no edge               
-4:00 PM  Morehead St.      Charleston Southe no edge                               no edge               
-4:00 PM  Bethune Cookman   San Francisco     no edge                               no edge               
-4:00 PM  Utah Tech         Santa Clara       no edge                               no edge               
-4:30 PM  South Carolina St Duquesne          no edge                               no edge               
-5:00 PM  California        Minnesota         no edge                               no edge               
 5:00 PM  Stonehill         Notre Dame        no edge                               no edge               
+5:00 PM  California        Minnesota         no edge                               no edge               
 7:00 PM  Loyola Marymount  UC San Diego      no edge                               no edge               
 7:30 PM  Louisville        Creighton         no edge                               no edge               
          North Carolina Ce Gardner Webb      no edge                               no edge               
          Siena             Seton Hall        no edge                               no edge               
+         Rider             Army              no edge                               no edge               
          Central Connectic Navy              no edge                               no edge               
          Chicago St.       Bradley           no edge                               no edge               
          Brown             Air Force         no edge                               no edge               
          Marist            George Mason      no edge                               no edge               
+         Drake             North Dakota St.  no edge                               no edge               
          Wofford           Purdue Fort Wayne no edge                               no edge               
          Denver            New Mexico St.    no edge                               no edge               
+         Portland St.      Southern Illinois no edge                               no edge               
          The Citadel       High Point        no edge                               no edge               
          Tennessee Tech    Eastern Kentucky  no edge                               no edge               
+         Saint Joseph's    Monmouth          no edge                               no edge               
          Hampton           Radford           no edge                               no edge               
+         South Alabama     South Dakota St.  no edge                               no edge               
          Vermont           Colgate           no edge                               no edge               
          Boise St.         North Texas       no edge                               no edge               
          Prairie View A&M  Iowa              no edge                               no edge               
          Northern Arizona  Cal St. Bakersfie no edge                               no edge               
+         Northern Illinois Eastern Illinois  no edge                               no edge               
+         Delaware          Stony Brook       no edge                               no edge               
+         Southeast Missour Kansas City       no edge                               no edge               
+         Alcorn St.        Georgia Tech      no edge                               no edge               
+         Lehigh            Pepperdine        no edge                               no edge               
+         Northern Colorado San Diego         no edge                               no edge               
