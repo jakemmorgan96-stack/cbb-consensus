@@ -52,16 +52,15 @@ Results log: 1091 games graded (2026-11-05 to 2026-11-28)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik       0 games
-      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
+  Bart Torvik    using the page fetched earlier in this run
+  Bart Torvik      47 games
   Haslametrics     45 games
   Massey           45 games
   Talisman Red     45 games
       Dunkel loader: 3 clicks, 10 cards, last Sunday: 29 November | 11:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           31 games
-  Market (ESPN/DK)    4 games
-  Kept 48 lines from today's earlier run that are no longer posted (games started/finished)
+  Kept 7 lines from today's earlier run that are no longer posted (games started/finished)
 
 45 games -> cbb_consensus_20261129.csv, cbb_consensus_20261129.html
 
@@ -70,13 +69,13 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-3:00 PM  South Dakota St.  Fresno St.        no edge                               no edge               
-3:30 PM  North Texas       Drake             no edge                               no edge               
-4:30 PM  Norfolk St.       Washington        no edge                               no edge               
-5:00 PM  Incarnate Word    Grand Canyon      no edge                               no edge               
+         Norfolk St.       Washington        no edge                               no edge               
          Florida Gulf Coas New Orleans       no edge                               no edge               
+         Fresno St.        South Dakota St.  no edge                               no edge               
          Nicholls          Texas St.         no edge                               no edge               
          Lipscomb          Ohio St.          no edge                               no edge               
+         Incarnate Word    Grand Canyon      no edge                               no edge               
+         Drake             North Texas       no edge                               no edge               
          Florida St.       West Florida                                                                  
          Canisius          Illinois Chicago                                                              
          Portland          Stanford                                                                      
@@ -84,19 +83,19 @@ Start    Away              Home              Spread pick                   Flag 
          Saint Louis       South Florida                                                                 
          Radford           UMass Lowell                                                                  
          IU Indy           Tulsa                                                                         
-         NJIT              Sacred Heart                                                                  
          West Georgia      USC Upstate                                                                   
+         NJIT              Sacred Heart                                                                  
          Davidson          Florida Atlantic                                                              
          Howard            Charleston                                                                    
          New Hampshire     Holy Cross                                                                    
-         Tennessee St.     Oklahoma St.                                                                  
          Dayton            Memphis                                                                       
+         Tennessee St.     Oklahoma St.                                                                  
          North Dakota      Green Bay                                                                     
          Quinnipiac        Yale                                                                          
-         Eastern Washingto Wyoming                                                                       
          William & Mary    James Madison                                                                 
-         Milwaukee         Oregon St.                                                                    
          Rice              Arkansas St.                                                                  
+         Milwaukee         Oregon St.                                                                    
+         Eastern Washingto Wyoming                                                                       
          Louisiana Monroe  Tulane                                                                        
          Le Moyne          Lafayette                                                                     
          Tarleton St.      Texas Southern                                                                
