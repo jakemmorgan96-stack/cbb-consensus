@@ -1,0 +1,225 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CBB Nov 30</title>
+<style>
+ body{font-family:-apple-system,system-ui,sans-serif;margin:0;padding:12px;background:#f4f4f6;color:#1a1a1a}
+ h1{font-size:20px;margin:4px 0} .sub{color:#666;font-size:13px;margin-bottom:12px;line-height:1.4}
+ .card{background:#fff;border-radius:12px;padding:12px;margin-bottom:10px;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+ .card.watch{border-left:5px solid #e0a100} .card.bet{border-left:5px solid #1f9d55}
+ .top{display:flex;justify-content:space-between;font-size:12px;color:#777} .t{font-weight:600;color:#333}
+ .teams{font-size:17px;font-weight:600;margin:4px 0 6px} .at{color:#999;font-weight:400}
+ .tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 8px;border-radius:6px;margin:0 4px 6px 0}
+ .tag.w{background:#fff4d6;color:#7a5600} .tag.r{background:#e3edff;color:#1d4ea8} .tag.b{background:#dff5e8;color:#11683a}
+ table{width:100%;border-collapse:collapse;font-size:14px} th{text-align:left;font-size:11px;color:#888;font-weight:500}
+ td{padding:3px 0;border-top:1px solid #f0f0f0} td:first-child{color:#777;width:28%}
+ td.big{font-weight:700} small{color:#999}
+ .models{margin-top:8px} table.mt{font-size:13px} table.mt td{padding:2px 0}
+ .hide{margin-left:8px;font-size:12px;padding:3px 10px;border-radius:12px;border:1px solid #ccc;background:#f7f7f7;color:#444}
+ .card.hidden{display:none} body.showall .card.hidden{display:block;opacity:.45}
+ body.showall .card.hidden .hide{background:#444;color:#fff}
+ .bar{position:sticky;top:0;background:inherit;padding:6px 0 8px;z-index:2;display:flex;gap:8px}
+ .bar button{font-size:13px;padding:6px 12px;border-radius:14px;border:1px solid #ccc;background:#fff;color:#333}
+ @media (prefers-color-scheme:dark){body{background:#111;color:#eee}.card{background:#1d1d1f}td{border-color:#2a2a2a}
+   .t{color:#ddd}.tag.w{background:#3a2e00;color:#ffd666}.hide,.bar button{background:#2a2a2c;color:#ddd;border-color:#444}.tag.b{background:#0f3321;color:#7ee2a8}}
+</style></head><body>
+<h1>CBB · Mon Nov 30</h1>
+<div class="sub">10 games · 0 bets · 1 Torvik-watch games (forward test, not bets).<br>
+Yellow edge = Torvik watch · green = bet. Edge in (points) vs market; bold = 3+. Model totals show (+/–) vs the market total. * = not in the average.</div>
+<div class="bar"><button id="sh" onclick="document.body.classList.toggle('showall');upd()"></button>
+<button onclick="if(confirm('Unhide all games?')){hidden.clear();save();apply()}">Unhide all</button></div>
+
+<div class="card" data-id="Rider@Connecticut">
+  <div class="top"><span class="t">3:30 PM</span>
+    <span class="m">2 models · SD 4.6
+    <button class="hide" onclick="toggle(this)">Hide</button></span></div>
+  <div class="teams">Rider <span class="at">@</span> Connecticut</div>
+  <span class="tag r">Road-dog test: Rider +44.5</span>
+  <table>
+    <tr><th></th><th>Spread</th><th>Total</th></tr>
+    <tr><td>Market</td><td>Connecticut -44.5</td><td>138.5</td></tr>
+    <tr><td>Open</td><td>Connecticut -43.5</td><td>138.5</td></tr>
+    <tr><td>Model avg</td><td>Connecticut -41.2</td><td>140.6</td></tr>
+    <tr><td>Torvik lean</td><td class="big" colspan="2">Rider +44.5 <small>(6.5)</small></td></tr>
+    <tr><td>Avg lean <small>(weaker)</small></td><td class="big">Rider +44.5 <small>(3.3)</small></td>
+        <td>Over 138.5 <small>(2.1)</small></td></tr>
+  </table>
+  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Connecticut -38</td><td>142.0 <small>(+3.5)</small></td></tr><tr><td>Massey</td><td>Connecticut -44.5</td><td>140.5 <small>(+2.0)</small></td></tr><tr><td>Hasla*</td><td>Connecticut -41.1</td><td>140.4 <small>(+1.9)</small></td></tr><tr><td>Talisman*</td><td>Connecticut -46.1</td><td>139.3 <small>(+0.8)</small></td></tr><tr><td>Dunkel*</td><td>Connecticut -53</td><td>145.0 <small>(+6.5)</small></td></tr><tr><td>Sasser*</td><td>Connecticut -39.4</td><td>139.1 <small>(+0.6)</small></td></tr></table></div>
+</div>
+<div class="card" data-id="Binghamton@Fairleigh Dickinson">
+  <div class="top"><span class="t">4:00 PM</span>
+    <span class="m">2 models · SD 2.0
+    <button class="hide" onclick="toggle(this)">Hide</button></span></div>
+  <div class="teams">Binghamton <span class="at">@</span> Fairleigh Dickinson</div>
+  
+  <table>
+    <tr><th></th><th>Spread</th><th>Total</th></tr>
+    <tr><td>Market</td><td>Fairleigh Dickinson -3.5</td><td>136.5</td></tr>
+    <tr><td>Open</td><td>Fairleigh Dickinson -1.5</td><td>136.5</td></tr>
+    <tr><td>Model avg</td><td>Fairleigh Dickinson -3.1</td><td>141.0</td></tr>
+    <tr><td>Torvik lean</td><td class="" colspan="2">Binghamton +3.5 <small>(1.8)</small></td></tr>
+    <tr><td>Avg lean <small>(weaker)</small></td><td class="">Binghamton +3.5 <small>(0.4)</small></td>
+        <td>Over 136.5 <small>(4.5)</small></td></tr>
+  </table>
+  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Fairleigh Dickinson -1.7</td><td>136.0 <small>(-0.5)</small></td></tr><tr><td>Massey</td><td>Fairleigh Dickinson -4.5</td><td>142.5 <small>(+6.0)</small></td></tr><tr><td>Hasla*</td><td>Binghamton -0.9</td><td>140.5 <small>(+4.0)</small></td></tr><tr><td>Talisman*</td><td>Fairleigh Dickinson -5.6</td><td>144.4 <small>(+7.9)</small></td></tr><tr><td>Dunkel*</td><td>Fairleigh Dickinson -7</td><td>133.0 <small>(-3.5)</small></td></tr><tr><td>Sasser*</td><td>Fairleigh Dickinson -7</td><td>138.2 <small>(+1.7)</small></td></tr></table></div>
+</div>
+<div class="card" data-id="Florida A&amp;M@Kennesaw St.">
+  <div class="top"><span class="t">4:00 PM</span>
+    <span class="m">2 models · SD 1.1
+    <button class="hide" onclick="toggle(this)">Hide</button></span></div>
+  <div class="teams">Florida A&amp;M <span class="at">@</span> Kennesaw St.</div>
+  <span class="tag r">Road-dog test: Florida A&amp;M +24.5</span>
+  <table>
+    <tr><th></th><th>Spread</th><th>Total</th></tr>
+    <tr><td>Market</td><td>Kennesaw St. -24.5</td><td>156.5</td></tr>
+    <tr><td>Open</td><td>Kennesaw St. -24.5</td><td>154.5</td></tr>
+    <tr><td>Model avg</td><td>Kennesaw St. -20.3</td><td>152.6</td></tr>
+    <tr><td>Torvik lean</td><td class="big" colspan="2">Florida A&amp;M +24.5 <small>(3.4)</small></td></tr>
+    <tr><td>Avg lean <small>(weaker)</small></td><td class="big">Florida A&amp;M +24.5 <small>(4.2)</small></td>
+        <td>Under 156.5 <small>(3.9)</small></td></tr>
+  </table>
+  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Kennesaw St. -21.1</td><td>155.0 <small>(-1.5)</small></td></tr><tr><td>Massey</td><td>Kennesaw St. -19.5</td><td>152.5 <small>(-4.0)</small></td></tr><tr><td>Hasla*</td><td>Kennesaw St. -27.4</td><td>150.8 <small>(-5.7)</small></td></tr><tr><td>Talisman*</td><td>Kennesaw St. -27.2</td><td>150.4 <small>(-6.1)</small></td></tr><tr><td>Dunkel*</td><td>Kennesaw St. -31.5</td><td>149.0 <small>(-7.5)</small></td></tr><tr><td>Sasser*</td><td>Kennesaw St. -29.4</td><td>156.0 <small>(-0.5)</small></td></tr></table></div>
+</div>
+<div class="card" data-id="Southeast Missouri St.@Wichita St.">
+  <div class="top"><span class="t">4:30 PM</span>
+    <span class="m">2 models · SD 4.0
+    <button class="hide" onclick="toggle(this)">Hide</button></span></div>
+  <div class="teams">Southeast Missouri St. <span class="at">@</span> Wichita St.</div>
+  
+  <table>
+    <tr><th></th><th>Spread</th><th>Total</th></tr>
+    <tr><td>Market</td><td>Wichita St. -20.5</td><td>150.5</td></tr>
+    <tr><td>Open</td><td>Wichita St. -19.5</td><td>149.5</td></tr>
+    <tr><td>Model avg</td><td>Wichita St. -20.3</td><td>151.9</td></tr>
+    <tr><td>Torvik lean</td><td class="" colspan="2">Wichita St. -20.5 <small>(2.6)</small></td></tr>
+    <tr><td>Avg lean <small>(weaker)</small></td><td class="">Southeast Missouri St. +20.5 <small>(0.2)</small></td>
+        <td>Over 150.5 <small>(1.4)</small></td></tr>
+  </table>
+  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Wichita St. -23.1</td><td>155.0 <small>(+4.5)</small></td></tr><tr><td>Massey</td><td>Wichita St. -17.5</td><td>150.5 <small>(+0.0)</small></td></tr><tr><td>Hasla*</td><td>Wichita St. -24.3</td><td>153.6 <small>(+3.1)</small></td></tr><tr><td>Talisman*</td><td>Wichita St. -19.3</td><td>150.2 <small>(-0.3)</small></td></tr><tr><td>Dunkel*</td><td>Wichita St. -25</td><td>157.0 <small>(+6.5)</small></td></tr><tr><td>Sasser*</td><td>Wichita St. -17.4</td><td>148.6 <small>(-1.9)</small></td></tr></table></div>
+</div>
+<div class="card" data-id="Chicago St.@Evansville">
+  <div class="top"><span class="t">5:00 PM</span>
+    <span class="m">2 models · SD 1.2
+    <button class="hide" onclick="toggle(this)">Hide</button></span></div>
+  <div class="teams">Chicago St. <span class="at">@</span> Evansville</div>
+  
+  <table>
+    <tr><th></th><th>Spread</th><th>Total</th></tr>
+    <tr><td>Market</td><td>Evansville -8.5</td><td>132.5</td></tr>
+    <tr><td>Open</td><td>Evansville -7.5</td><td>132.5</td></tr>
+    <tr><td>Model avg</td><td>Evansville -8.7</td><td>138.6</td></tr>
+    <tr><td>Torvik lean</td><td class="" colspan="2">Chicago St. +8.5 <small>(0.7)</small></td></tr>
+    <tr><td>Avg lean <small>(weaker)</small></td><td class="">Evansville -8.5 <small>(0.2)</small></td>
+        <td>Over 132.5 <small>(6.1)</small></td></tr>
+  </table>
+  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Evansville -7.8</td><td>134.0 <small>(+1.5)</small></td></tr><tr><td>Massey</td><td>Evansville -9.5</td><td>141.5 <small>(+9.0)</small></td></tr><tr><td>Hasla*</td><td>Evansville -11</td><td>145.6 <small>(+13.1)</small></td></tr><tr><td>Talisman*</td><td>Evansville -7.7</td><td>140.4 <small>(+7.9)</small></td></tr><tr><td>Dunkel*</td><td>Evansville -3.5</td><td>141.0 <small>(+8.5)</small></td></tr><tr><td>Sasser*</td><td>Evansville -11.2</td><td>137.7 <small>(+5.2)</small></td></tr></table></div>
+</div>
+<div class="card" data-id="Montana St.@South Dakota">
+  <div class="top"><span class="t">5:00 PM</span>
+    <span class="m">2 models · SD 1.9
+    <button class="hide" onclick="toggle(this)">Hide</button></span></div>
+  <div class="teams">Montana St. <span class="at">@</span> South Dakota</div>
+  
+  <table>
+    <tr><th></th><th>Spread</th><th>Total</th></tr>
+    <tr><td>Market</td><td>Montana St. -4.5</td><td>146.5</td></tr>
+    <tr><td>Open</td><td>Montana St. -4.5</td><td>146.5</td></tr>
+    <tr><td>Model avg</td><td>Montana St. -4.8</td><td>151.1</td></tr>
+    <tr><td>Torvik lean</td><td class="" colspan="2">Montana St. -4.5 <small>(1.7)</small></td></tr>
+    <tr><td>Avg lean <small>(weaker)</small></td><td class="">Montana St. -4.5 <small>(0.3)</small></td>
+        <td>Over 146.5 <small>(4.6)</small></td></tr>
+  </table>
+  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Montana St. -6.2</td><td>150.0 <small>(+3.5)</small></td></tr><tr><td>Massey</td><td>Montana St. -3.5</td><td>153.5 <small>(+7.0)</small></td></tr><tr><td>Hasla*</td><td>Montana St. -6.2</td><td>153.4 <small>(+6.9)</small></td></tr><tr><td>Talisman*</td><td>Montana St. -8.8</td><td>149.9 <small>(+3.4)</small></td></tr><tr><td>Dunkel*</td><td>Montana St. -1</td><td>137.0 <small>(-9.5)</small></td></tr><tr><td>Sasser*</td><td>Montana St. -0.8</td><td>149.5 <small>(+3.0)</small></td></tr></table></div>
+</div>
+<div class="card" data-id="Western Illinois@Houston Christian">
+  <div class="top"><span class="t">5:00 PM</span>
+    <span class="m">2 models · SD 4.4
+    <button class="hide" onclick="toggle(this)">Hide</button></span></div>
+  <div class="teams">Western Illinois <span class="at">@</span> Houston Christian</div>
+  
+  <table>
+    <tr><th></th><th>Spread</th><th>Total</th></tr>
+    <tr><td>Market</td><td>Houston Christian -13.5</td><td>135.5</td></tr>
+    <tr><td>Open</td><td>Houston Christian -14.5</td><td>135.5</td></tr>
+    <tr><td>Model avg</td><td>Houston Christian -10.6</td><td>140.0</td></tr>
+    <tr><td>Torvik lean</td><td class="" colspan="2">Houston Christian -13.5 <small>(0.2)</small></td></tr>
+    <tr><td>Avg lean <small>(weaker)</small></td><td class="">Western Illinois +13.5 <small>(2.9)</small></td>
+        <td>Over 135.5 <small>(4.5)</small></td></tr>
+  </table>
+  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Houston Christian -13.7</td><td>138.0 <small>(+2.5)</small></td></tr><tr><td>Massey</td><td>Houston Christian -7.5</td><td>142.5 <small>(+7.0)</small></td></tr><tr><td>Hasla*</td><td>Houston Christian -12.1</td><td>142.7 <small>(+7.2)</small></td></tr><tr><td>Talisman*</td><td>Houston Christian -13</td><td>139.5 <small>(+4.0)</small></td></tr><tr><td>Dunkel*</td><td>Houston Christian -9.5</td><td>141.0 <small>(+5.5)</small></td></tr><tr><td>Sasser*</td><td>Houston Christian -12</td><td>144.2 <small>(+8.7)</small></td></tr></table></div>
+</div>
+<div class="card" data-id="Washington St.@Murray St.">
+  <div class="top"><span class="t">5:00 PM</span>
+    <span class="m">2 models · SD 7.1
+    <button class="hide" onclick="toggle(this)">Hide</button></span></div>
+  <div class="teams">Washington St. <span class="at">@</span> Murray St.</div>
+  
+  <table>
+    <tr><th></th><th>Spread</th><th>Total</th></tr>
+    <tr><td>Market</td><td>Murray St. -10.5</td><td>158.5</td></tr>
+    <tr><td>Open</td><td>Murray St. -9.5</td><td>156.5</td></tr>
+    <tr><td>Model avg</td><td>Murray St. -6.5</td><td>156.4</td></tr>
+    <tr><td>Torvik lean</td><td class="" colspan="2">Murray St. -10.5 <small>(1.0)</small></td></tr>
+    <tr><td>Avg lean <small>(weaker)</small></td><td class="big">Washington St. +10.5 <small>(4.0)</small></td>
+        <td>Under 158.5 <small>(2.1)</small></td></tr>
+  </table>
+  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Murray St. -11.5</td><td>156.0 <small>(-2.5)</small></td></tr><tr><td>Massey</td><td>Murray St. -1.5</td><td>156.5 <small>(-2.0)</small></td></tr><tr><td>Hasla*</td><td>Murray St. -5.4</td><td>160.5 <small>(+2.0)</small></td></tr><tr><td>Talisman*</td><td>Murray St. -6.6</td><td>156.8 <small>(-1.7)</small></td></tr><tr><td>Dunkel*</td><td>Murray St. -6</td><td>148.0 <small>(-10.5)</small></td></tr><tr><td>Sasser*</td><td>Murray St. -11.4</td><td>160.4 <small>(+1.9)</small></td></tr></table></div>
+</div>
+<div class="card watch" data-id="Lindenwood@Missouri St.">
+  <div class="top"><span class="t">5:00 PM</span>
+    <span class="m">2 models · SD 3.7
+    <button class="hide" onclick="toggle(this)">Hide</button></span></div>
+  <div class="teams">Lindenwood <span class="at">@</span> Missouri St.</div>
+  <span class="tag w">Torvik watch: Lindenwood +7.5 (opened Missouri St. -9.5)</span>
+  <table>
+    <tr><th></th><th>Spread</th><th>Total</th></tr>
+    <tr><td>Market</td><td>Missouri St. -7.5</td><td>140.5</td></tr>
+    <tr><td>Open</td><td>Missouri St. -9.5</td><td>141.5</td></tr>
+    <tr><td>Model avg</td><td>Missouri St. -8.9</td><td>140.9</td></tr>
+    <tr><td>Torvik lean</td><td class="" colspan="2">Lindenwood +7.5 <small>(1.2)</small></td></tr>
+    <tr><td>Avg lean <small>(weaker)</small></td><td class="">Missouri St. -7.5 <small>(1.4)</small></td>
+        <td>Over 140.5 <small>(0.4)</small></td></tr>
+  </table>
+  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Missouri St. -6.3</td><td>139.0 <small>(-1.5)</small></td></tr><tr><td>Massey</td><td>Missouri St. -11.5</td><td>144.5 <small>(+4.0)</small></td></tr><tr><td>Hasla*</td><td>Missouri St. -9.8</td><td>146.4 <small>(+5.9)</small></td></tr><tr><td>Talisman*</td><td>Lindenwood -0.7</td><td>139.2 <small>(-1.3)</small></td></tr><tr><td>Dunkel*</td><td>Missouri St. -11.5</td><td>135.0 <small>(-5.5)</small></td></tr><tr><td>Sasser*</td><td>Missouri St. -7.3</td><td>142.1 <small>(+1.6)</small></td></tr></table></div>
+</div>
+<div class="card" data-id="Montana@Arizona St.">
+  <div class="top"><span class="t">6:00 PM</span>
+    <span class="m">2 models · SD 2.6
+    <button class="hide" onclick="toggle(this)">Hide</button></span></div>
+  <div class="teams">Montana <span class="at">@</span> Arizona St.</div>
+  <span class="tag r">Road-dog test: Montana +22.5</span>
+  <table>
+    <tr><th></th><th>Spread</th><th>Total</th></tr>
+    <tr><td>Market</td><td>Arizona St. -22.5</td><td>141.5</td></tr>
+    <tr><td>Open</td><td>Arizona St. -23.5</td><td>140.5</td></tr>
+    <tr><td>Model avg</td><td>Arizona St. -16.4</td><td>144.7</td></tr>
+    <tr><td>Torvik lean</td><td class="big" colspan="2">Montana +22.5 <small>(4.3)</small></td></tr>
+    <tr><td>Avg lean <small>(weaker)</small></td><td class="big">Montana +22.5 <small>(6.1)</small></td>
+        <td>Over 141.5 <small>(3.2)</small></td></tr>
+  </table>
+  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Arizona St. -18.2</td><td>144.0 <small>(+2.5)</small></td></tr><tr><td>Massey</td><td>Arizona St. -14.5</td><td>149.5 <small>(+8.0)</small></td></tr><tr><td>Hasla*</td><td>Arizona St. -17.6</td><td>153.2 <small>(+11.7)</small></td></tr><tr><td>Talisman*</td><td>Arizona St. -17.7</td><td>140.6 <small>(-0.9)</small></td></tr><tr><td>Dunkel*</td><td>Arizona St. -27</td><td>149.0 <small>(+7.5)</small></td></tr><tr><td>Sasser*</td><td>Arizona St. -15.9</td><td>145.7 <small>(+4.2)</small></td></tr></table></div>
+</div>
+<script>
+const KEY = "cbb_hidden_20261130";
+let hidden = new Set();
+try { hidden = new Set(JSON.parse(localStorage.getItem(KEY) || "[]")); } catch (e) {}
+function save() { try { localStorage.setItem(KEY, JSON.stringify([...hidden])); } catch (e) {} }
+function upd() {
+  const all = document.body.classList.contains('showall');
+  document.getElementById('sh').textContent = (all ? 'Hide hidden' : 'Show hidden') + ' (' + hidden.size + ')';
+}
+function apply() {
+  document.querySelectorAll('.card').forEach(c => {
+    const h = hidden.has(c.dataset.id);
+    c.classList.toggle('hidden', h);
+    c.querySelector('.hide').textContent = h ? 'Unhide' : 'Hide';
+  });
+  upd();
+}
+function toggle(b) {
+  const id = b.closest('.card').dataset.id;
+  hidden.has(id) ? hidden.delete(id) : hidden.add(id);
+  save(); apply();
+}
+apply();
+</script>
+</body></html>
