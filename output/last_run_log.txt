@@ -1,4 +1,3 @@
-  Graded 7 finished games.
 Results log: 1098 games graded (2026-11-05 to 2026-11-29)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
@@ -53,8 +52,8 @@ Results log: 1098 games graded (2026-11-05 to 2026-11-29)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      10 games
+  Bart Torvik       0 games
+      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
   Haslametrics     10 games
   Massey           10 games
   Talisman Red     10 games
@@ -62,6 +61,7 @@ Results log: 1098 games graded (2026-11-05 to 2026-11-29)
   Dunkel           10 games
   Sasser           10 games
   Market (ESPN/DK)   10 games
+  Kept 10 lines from today's earlier run that are no longer posted (games started/finished)
 
 10 games -> cbb_consensus_20261130.csv, cbb_consensus_20261130.html
 
@@ -71,12 +71,12 @@ The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
 3:30 PM  Rider             Connecticut       no edge                               no edge               
-4:00 PM  Binghamton        Fairleigh Dickins no edge                               no edge               
 4:00 PM  Florida A&M       Kennesaw St.      no edge                               no edge               
+4:00 PM  Binghamton        Fairleigh Dickins no edge                               no edge               
 4:30 PM  Southeast Missour Wichita St.       no edge                               no edge               
 5:00 PM  Chicago St.       Evansville        no edge                               no edge               
 5:00 PM  Montana St.       South Dakota      no edge                               no edge               
-5:00 PM  Western Illinois  Houston Christian no edge                               no edge               
 5:00 PM  Washington St.    Murray St.        no edge                               no edge               
+5:00 PM  Western Illinois  Houston Christian no edge                               no edge               
 5:00 PM  Lindenwood        Missouri St.      no edge                               no edge               
 6:00 PM  Montana           Arizona St.       no edge                               no edge               
