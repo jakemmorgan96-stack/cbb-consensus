@@ -60,8 +60,7 @@ Results log: 1098 games graded (2026-11-05 to 2026-11-29)
       Dunkel loader: 0 clicks, 10 cards, last Monday: 30 November | 18:00, stopped: no load-more button
   Dunkel           10 games
   Sasser           10 games
-  Market (ESPN/DK)   10 games
-  Kept 10 lines from today's earlier run that are no longer posted (games started/finished)
+  Kept 20 lines from today's earlier run that are no longer posted (games started/finished)
 
 10 games -> cbb_consensus_20261130.csv, cbb_consensus_20261130.html
 
@@ -70,13 +69,13 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-3:30 PM  Rider             Connecticut       no edge                               no edge               
-4:00 PM  Florida A&M       Kennesaw St.      no edge                               no edge               
-4:00 PM  Binghamton        Fairleigh Dickins no edge                               no edge               
-4:30 PM  Southeast Missour Wichita St.       no edge                               no edge               
-5:00 PM  Chicago St.       Evansville        no edge                               no edge               
-5:00 PM  Montana St.       South Dakota      no edge                               no edge               
-5:00 PM  Washington St.    Murray St.        no edge                               no edge               
-5:00 PM  Western Illinois  Houston Christian no edge                               no edge               
-5:00 PM  Lindenwood        Missouri St.      no edge                               no edge               
-6:00 PM  Montana           Arizona St.       no edge                               no edge               
+         Montana           Arizona St.       no edge                               no edge               
+         Chicago St.       Evansville        no edge                               no edge               
+         Montana St.       South Dakota      no edge                               no edge               
+         Florida A&M       Kennesaw St.      no edge                               no edge               
+         Washington St.    Murray St.        no edge                               no edge               
+         Western Illinois  Houston Christian no edge                               no edge               
+         Binghamton        Fairleigh Dickins no edge                               no edge               
+         Rider             Connecticut       no edge                               no edge               
+         Southeast Missour Wichita St.       no edge                               no edge               
+         Lindenwood        Missouri St.      no edge                               no edge               
