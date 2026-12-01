@@ -1,4 +1,3 @@
-  Graded 10 finished games.
 Results log: 1108 games graded (2026-11-05 to 2026-11-30)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
@@ -53,20 +52,20 @@ Results log: 1108 games graded (2026-11-05 to 2026-11-30)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      52 games
+  Bart Torvik       0 games
+      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
   Haslametrics     52 games
   Massey           54 games
   Talisman Red     52 games
-      Dunkel loader: 0 clicks, 10 cards, last Monday: 30 November | 18:00, stopped: no load-more button
-      Dunkel loader: 0 clicks, 10 cards, last Monday: 30 November | 18:00, stopped: no load-more button
-      Dunkel loader: 0 clicks, 10 cards, last Monday: 30 November | 18:00, stopped: no load-more button
-      Dunkel loader: 0 clicks, 10 cards, last Monday: 30 November | 18:00, stopped: no load-more button
+      Dunkel loader: 3 clicks, 10 cards, last Monday: 30 November | 18:00, stopped: nothing new loaded
+      Dunkel loader: 3 clicks, 10 cards, last Monday: 30 November | 18:00, stopped: nothing new loaded
+      Dunkel loader: 3 clicks, 10 cards, last Monday: 30 November | 18:00, stopped: nothing new loaded
+      Dunkel loader: 3 clicks, 10 cards, last Monday: 30 November | 18:00, stopped: nothing new loaded
   Dunkel            0 games
       (8 KB page) HOME PICKS RESULTS RANKINGS NEWS ABOUT US FAQ CONTACT NCAA PICKS & PREDICTIONS EXPERT COLLEGE BASKETBALL BETTING PREDICTIONS BET ON MARCH MADNESS View the best NCAA Basketball picks for free, as predicted by The Dunkel Index, widely considered the best in the business. Date ALL Sport BASKETBALL Leag
-  Sasser            0 games
-      (86 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon CBB Predictions Tuesday, December 1 · Today's games No game projections for today Check back when today's slate is available. © 2026 David Sasser Portfolio 
+  Sasser         not posted yet (usually around midday CT) - re-run this afternoon to add it
   Market (ESPN/DK)   50 games
+  Kept 52 lines from today's earlier run that are no longer posted (games started/finished)
 
 52 games -> cbb_consensus_20261201.csv, cbb_consensus_20261201.html
 
@@ -93,8 +92,8 @@ Start    Away              Home              Spread pick                   Flag 
 4:00 PM  Southeastern Loui George Washington no edge                               no edge               
 4:00 PM  South Carolina    N.C. State        no edge                               no edge               
 4:00 PM  Mercyhurst        West Virginia     no edge                               no edge               
-4:00 PM  Mercer            Georgia St.       no edge                               no edge               
 4:00 PM  Alabama A&M       Chattanooga       no edge                               no edge               
+4:00 PM  Mercer            Georgia St.       no edge                               no edge               
 4:00 PM  Auburn            Clemson           no edge                               no edge               
 4:00 PM  The Citadel       Charleston Southe no edge                               no edge               
 4:00 PM  Brown             Rhode Island      no edge                               no edge               
