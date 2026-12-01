@@ -52,15 +52,17 @@ Results log: 1098 games graded (2026-11-05 to 2026-11-29)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik       0 games
-      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
-  Haslametrics     10 games
+  Bart Torvik    using the page fetched earlier in this run
+  Bart Torvik      10 games
+  Haslametrics      0 games
+      (0 KB page) []
   Massey           10 games
   Talisman Red     10 games
       Dunkel loader: 0 clicks, 10 cards, last Monday: 30 November | 18:00, stopped: no load-more button
   Dunkel           10 games
-  Sasser           10 games
-  Kept 20 lines from today's earlier run that are no longer posted (games started/finished)
+  Sasser            0 games
+      (267 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more College Basketball gear NCAA tournament tickets College sports news CBB Predictions Tuesday, December 1 · Today's games Game predictions No game projections for today Check back 
+  Kept 30 lines from today's earlier run that are no longer posted (games started/finished)
 
 10 games -> cbb_consensus_20261130.csv, cbb_consensus_20261130.html
 
@@ -74,8 +76,8 @@ Start    Away              Home              Spread pick                   Flag 
          Montana St.       South Dakota      no edge                               no edge               
          Florida A&M       Kennesaw St.      no edge                               no edge               
          Washington St.    Murray St.        no edge                               no edge               
-         Western Illinois  Houston Christian no edge                               no edge               
          Binghamton        Fairleigh Dickins no edge                               no edge               
          Rider             Connecticut       no edge                               no edge               
+         Western Illinois  Houston Christian no edge                               no edge               
          Southeast Missour Wichita St.       no edge                               no edge               
          Lindenwood        Missouri St.      no edge                               no edge               
