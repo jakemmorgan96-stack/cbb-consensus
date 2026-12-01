@@ -57,12 +57,8 @@ Results log: 1108 games graded (2026-11-05 to 2026-11-30)
   Haslametrics     52 games
   Massey           54 games
   Talisman Red     52 games
-      Dunkel loader: 3 clicks, 10 cards, last Monday: 30 November | 18:00, stopped: nothing new loaded
-      Dunkel loader: 3 clicks, 10 cards, last Monday: 30 November | 18:00, stopped: nothing new loaded
-      Dunkel loader: 3 clicks, 10 cards, last Monday: 30 November | 18:00, stopped: nothing new loaded
-      Dunkel loader: 3 clicks, 10 cards, last Monday: 30 November | 18:00, stopped: nothing new loaded
-  Dunkel            0 games
-      (8 KB page) HOME PICKS RESULTS RANKINGS NEWS ABOUT US FAQ CONTACT NCAA PICKS & PREDICTIONS EXPERT COLLEGE BASKETBALL BETTING PREDICTIONS BET ON MARCH MADNESS View the best NCAA Basketball picks for free, as predicted by The Dunkel Index, widely considered the best in the business. Date ALL Sport BASKETBALL Leag
+      Dunkel loader: 3 clicks, 10 cards, last Tuesday: 1 December | 16:00, stopped: nothing new loaded
+  Dunkel            9 games
   Sasser         not posted yet (usually around midday CT) - re-run this afternoon to add it
   Market (ESPN/DK)   50 games
   Kept 52 lines from today's earlier run that are no longer posted (games started/finished)
@@ -82,17 +78,17 @@ Start    Away              Home              Spread pick                   Flag 
 4:00 PM  Iowa              Purdue            no edge                               no edge               
 4:00 PM  Drexel            Old Dominion      no edge                               no edge               
 4:00 PM  Pittsburgh        Missouri          no edge                               no edge               
-4:00 PM  Little Rock       Jacksonville St.  no edge                               no edge               
 4:00 PM  Florida St.       Tennessee         no edge                               no edge               
 4:00 PM  Wofford           La Salle          no edge                               no edge               
+4:00 PM  Little Rock       Jacksonville St.  no edge                               no edge               
 4:00 PM  Furman            Troy              no edge                               no edge               
+4:00 PM  Southeastern Loui George Washington no edge                               no edge               
+4:00 PM  Alabama A&M       Chattanooga       no edge                               no edge               
 4:00 PM  Jacksonville      UCF               no edge                               no edge               
 4:00 PM  Albany            Penn St.          no edge                               no edge               
 4:00 PM  Stonehill         Providence        no edge                               no edge               
-4:00 PM  Southeastern Loui George Washington no edge                               no edge               
 4:00 PM  South Carolina    N.C. State        no edge                               no edge               
 4:00 PM  Mercyhurst        West Virginia     no edge                               no edge               
-4:00 PM  Alabama A&M       Chattanooga       no edge                               no edge               
 4:00 PM  Mercer            Georgia St.       no edge                               no edge               
 4:00 PM  Auburn            Clemson           no edge                               no edge               
 4:00 PM  The Citadel       Charleston Southe no edge                               no edge               
@@ -101,6 +97,6 @@ Start    Away              Home              Spread pick                   Flag 
 4:30 PM  Tennessee Tech    Middle Tennessee  no edge                               no edge               
 4:30 PM  Wagner            Marquette         no edge                               no edge               
 4:30 PM  Arkansas          North Carolina    no edge                               no edge               
-4:30 PM  Belmont           Western Kentucky  no edge                               no edge               
 4:30 PM  New Haven         Delaware St.      no edge                               no edge               
+4:30 PM  Belmont           Western Kentucky  no edge                               no edge               
 5:00 PM  Northern Iowa     Kansas            no edge                               no edge               
