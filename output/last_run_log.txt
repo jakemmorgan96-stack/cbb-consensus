@@ -60,8 +60,8 @@ Results log: 1160 games graded (2026-11-05 to 2026-12-01)
       Dunkel loader: 3 clicks, 10 cards, last Wednesday: 2 December | 16:00, stopped: nothing new loaded
   Dunkel            9 games
   Sasser           63 games
-  Market (ESPN/DK)   62 games
-  Kept 1 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)   61 games
+  Kept 2 lines from today's earlier run that are no longer posted (games started/finished)
 
 63 games -> cbb_consensus_20261202.csv, cbb_consensus_20261202.html
 
@@ -70,12 +70,11 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-9:00 AM  Jackson St.       Memphis           no edge                               no edge               
 3:00 PM  Harvard           New Hampshire     no edge                               no edge               
 3:30 PM  Massachusetts     Eastern Michigan  no edge                               no edge               
 3:30 PM  Robert Morris     IU Indy           no edge                               no edge               
-3:30 PM  Maryland Eastern  Stony Brook       no edge                               no edge               
 3:30 PM  UMass Lowell      Georgetown        no edge                               no edge               
+3:30 PM  Maryland Eastern  Stony Brook       no edge                               no edge               
 3:30 PM  Minnesota         Michigan St.      no edge                               no edge               
 4:00 PM  Northern Kentucky Oakland           no edge                               no edge               
 4:00 PM  Bowling Green     Kent St.          no edge                               no edge               
@@ -85,18 +84,19 @@ Start    Away              Home              Spread pick                   Flag 
 4:00 PM  Tennessee Martin  Eastern Kentucky  no edge                               no edge               
 4:00 PM  Louisiana Monroe  Lamar             no edge                               no edge               
 4:00 PM  Youngstown St.    Cleveland St.     no edge                               no edge               
+4:00 PM  Loyola MD         Dayton            no edge                               no edge               
 4:00 PM  Monmouth          Cincinnati        no edge                               no edge               
 4:00 PM  UNC Wilmington    Marshall          no edge                               no edge               
-4:00 PM  Loyola MD         Dayton            no edge                               no edge               
+4:00 PM  Navy              NJIT              no edge                               no edge               
+4:00 PM  Buffalo           Western Michigan  no edge                               no edge               
 4:00 PM  Toledo            Ohio              no edge                               no edge               
 4:00 PM  Cornell           LIU               no edge                               no edge               
 4:00 PM  Texas Southern    Xavier            no edge                               no edge               
 4:00 PM  Dartmouth         Davidson          no edge                               no edge               
-4:00 PM  American          Maryland          no edge                               no edge               
-4:00 PM  Detroit Mercy     Purdue Fort Wayne no edge                               no edge               
-4:00 PM  Buffalo           Western Michigan  no edge                               no edge               
-4:00 PM  Ball St.          Akron             no edge                               no edge               
 4:00 PM  Florida Atlantic  FIU               no edge                               no edge               
-4:00 PM  Navy              NJIT              no edge                               no edge               
+4:00 PM  Ball St.          Akron             no edge                               no edge               
+4:00 PM  Valparaiso        Illinois Chicago  no edge                               no edge               
+4:00 PM  Detroit Mercy     Purdue Fort Wayne no edge                               no edge               
 4:00 PM  Bucknell          Delaware          no edge                               no edge               
 4:00 PM  Holy Cross        Northeastern      no edge                               no edge               
+4:00 PM  American          Maryland          no edge                               no edge               
