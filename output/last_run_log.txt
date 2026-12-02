@@ -63,8 +63,7 @@ Results log: 1160 games graded (2026-11-05 to 2026-12-01)
       Dunkel loader: 3 clicks, 10 cards, last Tuesday: 1 December | 18:00, stopped: nothing new loaded
   Dunkel            0 games
       (8 KB page) HOME PICKS RESULTS RANKINGS NEWS ABOUT US FAQ CONTACT NCAA PICKS & PREDICTIONS EXPERT COLLEGE BASKETBALL BETTING PREDICTIONS BET ON MARCH MADNESS View the best NCAA Basketball picks for free, as predicted by The Dunkel Index, widely considered the best in the business. Date ALL Sport BASKETBALL Leag
-  Sasser            0 games
-      (233 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more College Basketball Betting CBB Prediction Service Daily Game Predictions CBB Predictions Wednesday, December 2 · Today's games No game projections for today Check back when today
+  Sasser         not posted yet (usually around midday CT) - re-run this afternoon to add it
   Market (ESPN/DK)   63 games
 
 63 games -> cbb_consensus_20261202.csv, cbb_consensus_20261202.html
@@ -89,18 +88,18 @@ Start    Away              Home              Spread pick                   Flag 
 4:00 PM  Coastal Carolina  Queens            no edge                               no edge               
 4:00 PM  Tennessee Martin  Eastern Kentucky  no edge                               no edge               
 4:00 PM  West Florida      South Florida     no edge                               no edge               
+4:00 PM  Youngstown St.    Cleveland St.     no edge                               no edge               
 4:00 PM  Loyola MD         Dayton            no edge                               no edge               
 4:00 PM  Monmouth          Cincinnati        no edge                               no edge               
 4:00 PM  UNC Wilmington    Marshall          no edge                               no edge               
 4:00 PM  Buffalo           Western Michigan  no edge                               no edge               
 4:00 PM  Ball St.          Akron             no edge                               no edge               
-4:00 PM  Youngstown St.    Cleveland St.     no edge                               no edge               
 4:00 PM  Toledo            Ohio              no edge                               no edge               
 4:00 PM  Texas Southern    Xavier            no edge                               no edge               
 4:00 PM  Dartmouth         Davidson          no edge                               no edge               
-4:00 PM  Florida Atlantic  FIU               no edge                               no edge               
 4:00 PM  Holy Cross        Northeastern      no edge                               no edge               
 4:00 PM  American          Maryland          no edge                               no edge               
 4:00 PM  Detroit Mercy     Purdue Fort Wayne no edge                               no edge               
-4:00 PM  Saint Peter's     Manhattan         no edge                               no edge               
+4:00 PM  Florida Atlantic  FIU               no edge                               no edge               
+4:00 PM  Cornell           LIU               no edge                               no edge               
 4:00 PM  Navy              NJIT              no edge                               no edge               
