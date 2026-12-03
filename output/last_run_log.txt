@@ -57,9 +57,9 @@ Results log: 1223 games graded (2026-11-05 to 2026-12-02)
   Haslametrics     24 games
   Massey           25 games
   Talisman Red     24 games
-      Dunkel loader: 3 clicks, 10 cards, last Thursday: 3 December | 15:00, stopped: nothing new loaded
-  Dunkel            1 games
-  Sasser         not posted yet (usually around midday CT) - re-run this afternoon to add it
+      Dunkel loader: 3 clicks, 10 cards, last Thursday: 3 December | 17:00, stopped: nothing new loaded
+  Dunkel           10 games
+  Sasser           24 games
   Market (ESPN/DK)   24 games
 
 24 games -> cbb_consensus_20261203.csv, cbb_consensus_20261203.html
@@ -77,10 +77,10 @@ Start    Away              Home              Spread pick                   Flag 
 4:00 PM  Binghamton        Le Moyne          no edge                               no edge               
 4:30 PM  Northern Illinois Green Bay         no edge                               no edge               
 5:00 PM  UT Rio Grande Val Nicholls          no edge                               no edge               
-5:00 PM  UC Davis          North Dakota St.  no edge                               no edge               
 5:00 PM  Montana           Northern Arizona  no edge                               no edge               
 5:00 PM  Wright St.        Milwaukee         no edge                               no edge               
 5:00 PM  Washington St.    Southern Illinois no edge                               no edge               
+5:00 PM  UC Davis          North Dakota St.  no edge                               no edge               
 5:00 PM  Grambling St.     Howard            no edge                               no edge               
 5:00 PM  Idaho             Northern Colorado no edge                               no edge               
 5:00 PM  Missouri St.      Arkansas St.      no edge                               no edge               
@@ -89,7 +89,7 @@ Start    Away              Home              Spread pick                   Flag 
 6:30 PM  UC Santa Barbara  Cal St. Bakersfie no edge                               no edge               
 7:00 PM  Utah Valley       Long Beach St.    no edge                               no edge               
 7:00 PM  UC Riverside      UC Irvine         no edge                               no edge               
-7:00 PM  Cal Poly          Cal St. Northridg no edge                               no edge               
 7:00 PM  Sacramento St.    Cal St. Fullerton no edge                               no edge               
+7:00 PM  Cal Poly          Cal St. Northridg no edge                               no edge               
 7:00 PM  Eastern Washingto Portland St.      no edge                               no edge               
 7:30 PM  Cal Baptist       UC San Diego      no edge                               no edge               
