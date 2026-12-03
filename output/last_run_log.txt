@@ -1,4 +1,3 @@
-  Graded 63 finished games.
 Results log: 1223 games graded (2026-11-05 to 2026-12-02)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
@@ -53,22 +52,14 @@ Results log: 1223 games graded (2026-11-05 to 2026-12-02)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik       0 games
-      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
+  Bart Torvik    using the page fetched earlier in this run
+  Bart Torvik      24 games
   Haslametrics     24 games
   Massey           25 games
   Talisman Red     24 games
-      Dunkel loader: 3 clicks, 10 cards, last Wednesday: 2 December | 19:00, stopped: nothing new loaded
-      Dunkel loader: 3 clicks, 10 cards, last Wednesday: 2 December | 19:00, stopped: nothing new loaded
-      Dunkel loader: 3 clicks, 10 cards, last Wednesday: 2 December | 19:00, stopped: nothing new loaded
-  Dunkel         retry failed: Page.goto: Timeout 45000ms exceeded.
-Call log:
-  - navigating to "https://www.dunkelindex.com/picks/ncaa-basketball", waiting until "domcontentloaded"
-
-  Dunkel            0 games
-      (8 KB page) HOME PICKS RESULTS RANKINGS NEWS ABOUT US FAQ CONTACT NCAA PICKS & PREDICTIONS EXPERT COLLEGE BASKETBALL BETTING PREDICTIONS BET ON MARCH MADNESS View the best NCAA Basketball picks for free, as predicted by The Dunkel Index, widely considered the best in the business. Date ALL Sport BASKETBALL Leag
-  Sasser            0 games
-      (267 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more College Basketball Betting Sports Prediction Model CBB Prediction Service CBB Predictions Thursday, December 3 · Today's games Game predictions No game projections for today Chec
+      Dunkel loader: 3 clicks, 10 cards, last Thursday: 3 December | 15:00, stopped: nothing new loaded
+  Dunkel            1 games
+  Sasser         not posted yet (usually around midday CT) - re-run this afternoon to add it
   Market (ESPN/DK)   24 games
 
 24 games -> cbb_consensus_20261203.csv, cbb_consensus_20261203.html
@@ -81,16 +72,16 @@ Start    Away              Home              Spread pick                   Flag 
 3:00 PM  Princeton         Vermont           no edge                               no edge               
 3:00 PM  Western Illinois  Indiana           no edge                               no edge               
 4:00 PM  Coppin St.        VCU               no edge                               no edge               
-4:00 PM  James Madison     Elon              no edge                               no edge               
 4:00 PM  South Dakota      North Florida     no edge                               no edge               
+4:00 PM  James Madison     Elon              no edge                               no edge               
 4:00 PM  Binghamton        Le Moyne          no edge                               no edge               
 4:30 PM  Northern Illinois Green Bay         no edge                               no edge               
 5:00 PM  UT Rio Grande Val Nicholls          no edge                               no edge               
-5:00 PM  Wright St.        Milwaukee         no edge                               no edge               
-5:00 PM  Grambling St.     Howard            no edge                               no edge               
-5:00 PM  Washington St.    Southern Illinois no edge                               no edge               
 5:00 PM  UC Davis          North Dakota St.  no edge                               no edge               
 5:00 PM  Montana           Northern Arizona  no edge                               no edge               
+5:00 PM  Wright St.        Milwaukee         no edge                               no edge               
+5:00 PM  Washington St.    Southern Illinois no edge                               no edge               
+5:00 PM  Grambling St.     Howard            no edge                               no edge               
 5:00 PM  Idaho             Northern Colorado no edge                               no edge               
 5:00 PM  Missouri St.      Arkansas St.      no edge                               no edge               
 5:30 PM  Idaho St.         Southern Utah     no edge                               no edge               
@@ -98,7 +89,7 @@ Start    Away              Home              Spread pick                   Flag 
 6:30 PM  UC Santa Barbara  Cal St. Bakersfie no edge                               no edge               
 7:00 PM  Utah Valley       Long Beach St.    no edge                               no edge               
 7:00 PM  UC Riverside      UC Irvine         no edge                               no edge               
-7:00 PM  Eastern Washingto Portland St.      no edge                               no edge               
 7:00 PM  Cal Poly          Cal St. Northridg no edge                               no edge               
 7:00 PM  Sacramento St.    Cal St. Fullerton no edge                               no edge               
+7:00 PM  Eastern Washingto Portland St.      no edge                               no edge               
 7:30 PM  Cal Baptist       UC San Diego      no edge                               no edge               
