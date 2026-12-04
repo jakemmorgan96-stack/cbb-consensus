@@ -52,15 +52,16 @@ Results log: 1247 games graded (2026-11-05 to 2026-12-03)
     spread: no model beats a coin flip out-of-sample yet (market only); best test hit rate 39%
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      18 games
+  Bart Torvik       0 games
+      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
   Haslametrics     18 games
   Massey           18 games
   Talisman Red     18 games
-      Dunkel loader: 3 clicks, 10 cards, last Friday: 4 December | 15:00, stopped: nothing new loaded
-  Dunkel            1 games
-  Sasser         not posted yet (usually around midday CT) - re-run this afternoon to add it
+      Dunkel loader: 3 clicks, 10 cards, last Friday: 4 December | 16:00, stopped: nothing new loaded
+  Dunkel            9 games
+  Sasser           15 games
   Market (ESPN/DK)   18 games
+  Kept 18 lines from today's earlier run that are no longer posted (games started/finished)
 
 18 games -> cbb_consensus_20261204.csv, cbb_consensus_20261204.html
 
@@ -69,21 +70,21 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-3:00 PM  Brown             Bryant            no edge                               no edge               
 3:00 PM  Columbia          New Haven         no edge                               no edge               
+3:00 PM  Brown             Bryant            no edge                               no edge               
 3:00 PM  Grambling St.     Tennessee St.     no edge                               no edge               
 3:30 PM  Mount St. Mary's  Niagara           no edge                               no edge               
 4:00 PM  Merrimack         Siena             no edge                               no edge               
-4:00 PM  Harvard           Duke              no edge                               no edge               
 4:00 PM  Connecticut       Illinois          no edge                               no edge               
-4:00 PM  Wagner            High Point        no edge                               no edge               
+4:00 PM  Harvard           Duke              no edge                               no edge               
 4:00 PM  Sacred Heart      Marist            no edge                               no edge               
-4:00 PM  Rider             Canisius          no edge                               no edge               
+4:00 PM  Wagner            High Point        no edge                               no edge               
 4:00 PM  Lafayette         Fairleigh Dickins no edge                               no edge               
+4:00 PM  Rider             Canisius          no edge                               no edge               
+4:00 PM  Manhattan         Fairfield         no edge                               no edge               
 4:00 PM  Quinnipiac        Iona              no edge                               no edge               
 4:00 PM  Kansas St.        Seton Hall        no edge                               no edge               
-4:00 PM  Manhattan         Fairfield         no edge                               no edge               
-5:00 PM  Bradley           North Texas       no edge                               no edge               
 5:00 PM  Sam Houston St.   Rice              no edge                               no edge               
+5:00 PM  Bradley           North Texas       no edge                               no edge               
 5:30 PM  Florida A&M       Norfolk St.       no edge                               no edge               
 7:00 PM  Hawaii            Loyola Marymount  no edge                               no edge               
