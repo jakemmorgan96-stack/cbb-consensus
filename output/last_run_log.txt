@@ -71,20 +71,20 @@ The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
 3:00 PM  Columbia          New Haven         no edge                               no edge               
-3:00 PM  Brown             Bryant            no edge                               no edge               
 3:00 PM  Grambling St.     Tennessee St.     no edge                               no edge               
+3:00 PM  Brown             Bryant            no edge                               no edge               
 3:30 PM  Mount St. Mary's  Niagara           no edge                               no edge               
 4:00 PM  Merrimack         Siena             no edge                               no edge               
-4:00 PM  Connecticut       Illinois          no edge                               no edge               
-4:00 PM  Harvard           Duke              no edge                               no edge               
-4:00 PM  Sacred Heart      Marist            no edge                               no edge               
 4:00 PM  Wagner            High Point        no edge                               no edge               
+4:00 PM  Harvard           Duke              no edge                               no edge               
+4:00 PM  Connecticut       Illinois          no edge                               no edge               
+4:00 PM  Sacred Heart      Marist            no edge                               no edge               
 4:00 PM  Lafayette         Fairleigh Dickins no edge                               no edge               
 4:00 PM  Rider             Canisius          no edge                               no edge               
-4:00 PM  Manhattan         Fairfield         no edge                               no edge               
-4:00 PM  Quinnipiac        Iona              no edge                               no edge               
 4:00 PM  Kansas St.        Seton Hall        no edge                               no edge               
-5:00 PM  Sam Houston St.   Rice              no edge                               no edge               
+4:00 PM  Quinnipiac        Iona              no edge                               no edge               
+4:00 PM  Manhattan         Fairfield         no edge                               no edge               
 5:00 PM  Bradley           North Texas       no edge                               no edge               
+5:00 PM  Sam Houston St.   Rice              no edge                               no edge               
 5:30 PM  Florida A&M       Norfolk St.       no edge                               no edge               
 7:00 PM  Hawaii            Loyola Marymount  no edge                               no edge               
