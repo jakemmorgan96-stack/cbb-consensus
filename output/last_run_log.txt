@@ -1,95 +1,95 @@
-Results log: 1223 games graded (2026-11-05 to 2026-12-02)
+  Graded 24 finished games.
+Results log: 1247 games graded (2026-11-05 to 2026-12-03)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
   Edge size (pts)       Spread record                       Total record
-  sp 0-2 / tot 0-3      352-321-0 (52%), avg CLV +0.1       314-295-0 (52%), avg CLV -0.0
-  sp 2-4 / tot 3-5      164-171-1 (49%), avg CLV +0.3       157-144-0 (52%), avg CLV -0.0
-  sp 4-6 / tot 5-8      68-66-0 (51%), avg CLV +0.3         103-113-0 (48%), avg CLV +0.1
-  sp 6-+ / tot 8-+      27-35-0 (44%), avg CLV +0.5         45-44-0 (51%), avg CLV +0.2
-  Spread edge 3+ with models agreeing (SD<=3): 106-98-0 (52%), avg CLV +0.3
+  sp 0-2 / tot 0-3      360-328-0 (52%), avg CLV +0.1       320-304-0 (51%), avg CLV -0.0
+  sp 2-4 / tot 3-5      167-175-1 (49%), avg CLV +0.3       161-144-0 (53%), avg CLV -0.0
+  sp 4-6 / tot 5-8      69-66-0 (51%), avg CLV +0.3         106-113-0 (48%), avg CLV +0.1
+  sp 6-+ / tot 8-+      27-35-0 (44%), avg CLV +0.5         46-44-0 (51%), avg CLV +0.2
+  Spread edge 3+ with models agreeing (SD<=3): 108-100-0 (52%), avg CLV +0.4
 
   Betting record of each model's own side when it differs from the market by 3+ pts (W-L, avg CLV):
-    Bart Torvik    spread 194-181 (52%) CLV +0.37    total 267-256 (51%) CLV +0.19
-    Haslametrics   spread 207-233 (47%) CLV +0.23    total 384-363 (51%) CLV -0.12
-    Massey         spread 315-299 (51%) CLV +0.18    total 383-367 (51%) CLV +0.01
-    Talisman Red   spread 307-330 (48%) CLV +0.21    total 426-420 (50%) CLV +0.15
-    Dunkel         spread 251-259 (49%) CLV +0.01    total 258-256 (50%) CLV -0.03
-    Sasser         spread 136-128 (52%) CLV +0.10    total 102-108 (49%) CLV -0.14
+    Bart Torvik    spread 197-185 (52%) CLV +0.37    total 270-259 (51%) CLV +0.19
+    Haslametrics   spread 208-236 (47%) CLV +0.23    total 391-367 (52%) CLV -0.11
+    Massey         spread 319-302 (51%) CLV +0.18    total 394-371 (52%) CLV +0.02
+    Talisman Red   spread 311-332 (48%) CLV +0.20    total 439-423 (51%) CLV +0.15
+    Dunkel         spread 257-263 (49%) CLV +0.01    total 263-260 (50%) CLV -0.02
+    Sasser         spread 141-131 (52%) CLV +0.09    total 107-110 (49%) CLV -0.15
 
   Background - average miss vs final margin / total (lower = more accurate, not the same as winning bets):
-    Bart Torvik    margin   9.7  total  13.6  (1223 games)
-    Haslametrics   margin   9.9  total  14.0  (1223 games)
-    Massey         margin  10.1  total  13.8  (1178 games)
-    Talisman Red   margin  10.4  total  14.7  (1223 games)
-    Dunkel         margin  10.9  total  14.0  (566 games)
-    Sasser         margin  10.6  total  13.9  (514 games)
-    Market close   margin   9.5  (1223 games)
+    Bart Torvik    margin   9.7  total  13.5  (1247 games)
+    Haslametrics   margin   9.9  total  13.9  (1247 games)
+    Massey         margin  10.1  total  13.7  (1202 games)
+    Talisman Red   margin  10.3  total  14.6  (1247 games)
+    Dunkel         margin  11.0  total  13.9  (576 games)
+    Sasser         margin  10.5  total  13.7  (538 games)
+    Market close   margin   9.4  (1247 games)
 
-  Same test against the OPENING line (1223 games) - if these beat 52.4% but the morning-line records don't, the edge is in betting earlier:
-    Bart Torvik    spread 213-161 (57%)    total 243-230 (51%)
-    Haslametrics   spread 213-211 (50%)    total 359-351 (51%)
-    Massey         spread 323-298 (52%)    total 349-330 (51%)
-    Talisman Red   spread 330-329 (50%)    total 424-412 (51%)
-    Dunkel         spread 256-256 (50%)    total 250-264 (49%)
-    Sasser         spread 154-123 (56%)    total 109-91 (54%)
+  Same test against the OPENING line (1247 games) - if these beat 52.4% but the morning-line records don't, the edge is in betting earlier:
+    Bart Torvik    spread 215-164 (57%)    total 247-233 (51%)
+    Haslametrics   spread 215-213 (50%)    total 371-355 (51%)
+    Massey         spread 328-300 (52%)    total 360-335 (52%)
+    Talisman Red   spread 336-330 (50%)    total 435-416 (51%)
+    Dunkel         spread 262-260 (50%)    total 254-270 (48%)
+    Sasser         spread 161-126 (56%)    total 113-93 (55%)
 
-  Road-dog test (Torvik 3+ off, taking the road underdog; since 2026-11-25): 23-18 (56%)  - needs ~150 bets
-    ★ spread 14 or less only (since 2026-11-29): 3-1 (75%)
+  Road-dog test (Torvik 3+ off, taking the road underdog; since 2026-11-25): 25-20 (56%)  - needs ~150 bets
+    ★ spread 14 or less only (since 2026-11-29): 4-2 (67%)
 
-  Torvik watch (forward test since 2026-11-14): vs opening line 71-66 (52%), vs morning line 68-69 (50%)  - needs ~150 bets before it means much
+  Torvik watch (forward test since 2026-11-14): vs opening line 73-68 (52%), vs morning line 70-71 (50%)  - needs ~150 bets before it means much
 
-  Trend - last 7 days (265 games) vs season (1223), own side at 3+ pts / avg miss:
-    Bart Torvik    spread 36-31 (54%) CLV +0.22      (season 194-181 (52%))  miss 9.4 (season 9.7)
-    Haslametrics   spread 48-48 (50%) CLV +0.17      (season 207-233 (47%))  miss 9.4 (season 9.9)
-    Massey         spread 70-64 (52%) CLV +0.06      (season 315-299 (51%))  miss 9.6 (season 10.1)
-    Talisman Red   spread 56-56 (50%) CLV +0.20      (season 307-330 (48%))  miss 9.5 (season 10.4)
-    Dunkel         spread 28-25 (53%) CLV +0.02      (season 251-259 (49%))  miss 10.2 (season 10.9)
-    Sasser         spread 42-44 (49%) CLV +0.17      (season 136-128 (52%))  miss 9.9 (season 10.6)
+  Trend - last 7 days (268 games) vs season (1247), own side at 3+ pts / avg miss:
+    Bart Torvik    spread 35-32 (52%) CLV +0.24      (season 197-185 (52%))  miss 9.5 (season 9.7)
+    Haslametrics   spread 47-46 (51%) CLV +0.16      (season 208-236 (47%))  miss 9.4 (season 9.9)
+    Massey         spread 67-62 (52%) CLV +0.09      (season 319-302 (51%))  miss 9.6 (season 10.1)
+    Talisman Red   spread 54-51 (51%) CLV +0.16      (season 311-332 (48%))  miss 9.4 (season 10.3)
+    Dunkel         spread 31-24 (56%) CLV +0.09      (season 257-263 (49%))  miss 9.9 (season 11.0)
+    Sasser         spread 47-47 (50%) CLV +0.15      (season 141-131 (52%))  miss 9.7 (season 10.5)
     Market line    miss 9.3
     (3-day swings in W-L are mostly luck; the avg-miss trend and CLV are the steadier signals)
 
-  Calibration (from 1223 graded games, 2026-12-03), fitted on bet results:
-    spread: no model beats a coin flip out-of-sample yet (market only)
+  Calibration (from 1247 graded games, 2026-12-04), fitted on bet results:
+    spread: no model beats a coin flip out-of-sample yet (market only); best test hit rate 39%
     total:  no model beats a coin flip out-of-sample yet (market only)
 
   Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      24 games
-  Haslametrics     24 games
-  Massey           25 games
-  Talisman Red     24 games
+  Bart Torvik      18 games
+  Haslametrics     18 games
+  Massey           18 games
+  Talisman Red     18 games
       Dunkel loader: 3 clicks, 10 cards, last Thursday: 3 December | 17:00, stopped: nothing new loaded
-  Dunkel           10 games
-  Sasser           24 games
-  Market (ESPN/DK)   24 games
+      Dunkel loader: 3 clicks, 10 cards, last Thursday: 3 December | 17:00, stopped: nothing new loaded
+      Dunkel loader: 3 clicks, 10 cards, last Thursday: 3 December | 17:00, stopped: nothing new loaded
+      Dunkel loader: 3 clicks, 10 cards, last Thursday: 3 December | 17:00, stopped: nothing new loaded
+  Dunkel            0 games
+      (8 KB page) HOME PICKS RESULTS RANKINGS NEWS ABOUT US FAQ CONTACT NCAA PICKS & PREDICTIONS EXPERT COLLEGE BASKETBALL BETTING PREDICTIONS BET ON MARCH MADNESS View the best NCAA Basketball picks for free, as predicted by The Dunkel Index, widely considered the best in the business. Date ALL Sport BASKETBALL Leag
+  Sasser            0 games
+      (233 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more College Basketball Betting Sports Prediction Model DraftKings Sportsbook Review CBB Predictions Friday, December 4 · Today's games No game projections for today Check back when t
+  Market (ESPN/DK)   18 games
 
-24 games -> cbb_consensus_20261203.csv, cbb_consensus_20261203.html
+18 games -> cbb_consensus_20261204.csv, cbb_consensus_20261204.html
 
 Blended model = market only right now (no model's disagreement with the market has predicted bet
 results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-3:00 PM  Western Illinois  Indiana           no edge                               no edge               
-3:00 PM  Princeton         Vermont           no edge                               no edge               
-4:00 PM  Coppin St.        VCU               no edge                               no edge               
-4:00 PM  South Dakota      North Florida     no edge                               no edge               
-4:00 PM  James Madison     Elon              no edge                               no edge               
-4:00 PM  Binghamton        Le Moyne          no edge                               no edge               
-4:30 PM  Northern Illinois Green Bay         no edge                               no edge               
-5:00 PM  Washington St.    Southern Illinois no edge                               no edge               
-5:00 PM  UT Rio Grande Val Nicholls          no edge                               no edge               
-5:00 PM  Montana           Northern Arizona  no edge                               no edge               
-5:00 PM  Wright St.        Milwaukee         no edge                               no edge               
-5:00 PM  Grambling St.     Howard            no edge                               no edge               
-5:00 PM  Idaho             Northern Colorado no edge                               no edge               
-5:00 PM  Missouri St.      Arkansas St.      no edge                               no edge               
-5:00 PM  UC Davis          North Dakota St.  no edge                               no edge               
-5:30 PM  Idaho St.         Southern Utah     no edge                               no edge               
-6:00 PM  Weber St.         Utah Tech         no edge                               no edge               
-6:30 PM  UC Santa Barbara  Cal St. Bakersfie no edge                               no edge               
-7:00 PM  Utah Valley       Long Beach St.    no edge                               no edge               
-7:00 PM  Sacramento St.    Cal St. Fullerton no edge                               no edge               
-7:00 PM  Eastern Washingto Portland St.      no edge                               no edge               
-7:00 PM  Cal Poly          Cal St. Northridg no edge                               no edge               
-7:00 PM  UC Riverside      UC Irvine         no edge                               no edge               
-7:30 PM  Cal Baptist       UC San Diego      no edge                               no edge               
+3:00 PM  Brown             Bryant            no edge                               no edge               
+3:00 PM  Columbia          New Haven         no edge                               no edge               
+3:00 PM  Grambling St.     Tennessee St.     no edge                               no edge               
+3:30 PM  Mount St. Mary's  Niagara           no edge                               no edge               
+4:00 PM  Merrimack         Siena             no edge                               no edge               
+4:00 PM  Connecticut       Illinois          no edge                               no edge               
+4:00 PM  Wagner            High Point        no edge                               no edge               
+4:00 PM  Harvard           Duke              no edge                               no edge               
+4:00 PM  Sacred Heart      Marist            no edge                               no edge               
+4:00 PM  Lafayette         Fairleigh Dickins no edge                               no edge               
+4:00 PM  Quinnipiac        Iona              no edge                               no edge               
+4:00 PM  Rider             Canisius          no edge                               no edge               
+4:00 PM  Kansas St.        Seton Hall        no edge                               no edge               
+4:00 PM  Manhattan         Fairfield         no edge                               no edge               
+5:00 PM  Bradley           North Texas       no edge                               no edge               
+5:00 PM  Sam Houston St.   Rice              no edge                               no edge               
+5:30 PM  Florida A&M       Norfolk St.       no edge                               no edge               
+7:00 PM  Hawaii            Loyola Marymount  no edge                               no edge               
