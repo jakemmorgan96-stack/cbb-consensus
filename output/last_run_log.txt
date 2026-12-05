@@ -1,4 +1,3 @@
-  Graded 18 finished games.
 Results log: 1265 games graded (2026-11-05 to 2026-12-04)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
@@ -53,13 +52,12 @@ Results log: 1265 games graded (2026-11-05 to 2026-12-04)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik       0 games
-      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
+  Bart Torvik     113 games (from manual/torvik_20261205.csv)
   Haslametrics    113 games
   Massey          114 games
   Talisman Red    113 games
-      Dunkel loader: 3 clicks, 10 cards, last Saturday: 5 December | 09:00, stopped: nothing new loaded
-  Dunkel            6 games
+      Dunkel loader: 3 clicks, 10 cards, last Saturday: 5 December | 10:00, stopped: nothing new loaded
+  Dunkel            8 games
   Sasser            4 games
   Market (ESPN/DK)  113 games
 
@@ -70,33 +68,33 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-9:00 AM  Providence        Rhode Island      no edge                               no edge               
 9:00 AM  Arizona St.       Oklahoma          no edge                               no edge               
+9:00 AM  Providence        Rhode Island      no edge                               no edge               
 9:00 AM  Louisville        Michigan          no edge                               no edge               
 9:00 AM  Arizona           St. John's        no edge                               no edge               
 9:00 AM  Dayton            Florida St.       no edge                               no edge               
 9:00 AM  Memphis           Baylor            no edge                               no edge               
 9:30 AM  Florida Atlantic  St. Bonaventure   no edge                               no edge               
-10:00 AM Nebraska          Creighton         no edge                               no edge               
 10:00 AM Queens            Gardner Webb      no edge                               no edge               
 10:00 AM Northern Kentucky Detroit Mercy     no edge                               no edge               
+10:00 AM Nebraska          Creighton         no edge                               no edge               
+10:00 AM Appalachian St.   Kentucky          no edge                               no edge               
 10:00 AM Youngstown St.    Robert Morris     no edge                               no edge               
+10:00 AM Stony Brook       Maine             no edge                               no edge               
 10:00 AM Eastern Michigan  Ball St.          no edge                               no edge               
 10:00 AM East Tennessee St VMI               no edge                               no edge               
 10:00 AM Holy Cross        Stonehill         no edge                               no edge               
-10:00 AM Appalachian St.   Kentucky          no edge                               no edge               
-10:00 AM Stony Brook       Maine             no edge                               no edge               
 10:00 AM The Citadel       Western Carolina  no edge                               no edge               
 11:00 AM Eastern Illinois  Bellarmine        no edge                               no edge               
-11:00 AM Wisconsin         Marquette         no edge                               no edge               
+11:00 AM Western Michigan  Bowling Green     no edge                               no edge               
 11:00 AM Cleveland St.     Purdue Fort Wayne no edge                               no edge               
 11:00 AM Hofstra           LSU               no edge                               no edge               
-11:00 AM Norfolk St.       Campbell          no edge                               no edge               
-11:00 AM Western Michigan  Bowling Green     no edge                               no edge               
-11:00 AM Oakland           IU Indy           no edge                               no edge               
-11:00 AM Cornell           Colgate           no edge                               no edge               
 11:00 AM Richmond          Old Dominion      no edge                               no edge               
+11:00 AM Norfolk St.       Campbell          no edge                               no edge               
+11:00 AM Oakland           IU Indy           no edge                               no edge               
+11:00 AM Wisconsin         Marquette         no edge                               no edge               
 11:00 AM Illinois St.      Chicago St.       no edge                               no edge               
+11:00 AM Cornell           Colgate           no edge                               no edge               
 11:00 AM UMBC              Delaware St.      no edge                               no edge               
-11:00 AM Georgia St.       Louisiana Monroe  no edge                               no edge               
-11:00 AM Presbyterian      Morehead St.      no edge                               no edge               
+11:00 AM TCU               Notre Dame        no edge                               no edge               
+11:00 AM Mercyhurst        Morgan St.        no edge                               no edge               
