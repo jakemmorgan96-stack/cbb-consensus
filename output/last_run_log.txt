@@ -86,5 +86,5 @@ Start    Away              Home              Spread pick                   Flag 
          Brown             Bryant            no edge                               no edge               
          Quinnipiac        Iona              no edge                               no edge               
          Bradley           North Texas       no edge                               no edge               
-         Manhattan         Fairfield         no edge                               no edge               
          Sam Houston St.   Rice              no edge                               no edge               
+         Manhattan         Fairfield         no edge                               no edge               
