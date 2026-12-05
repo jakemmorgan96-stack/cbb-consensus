@@ -57,9 +57,10 @@ Results log: 1265 games graded (2026-11-05 to 2026-12-04)
   Massey          114 games
   Talisman Red    113 games
       Dunkel loader: 3 clicks, 10 cards, last Saturday: 5 December | 10:00, stopped: nothing new loaded
-  Dunkel            9 games
-  Sasser            4 games
-  Market (ESPN/DK)  113 games
+  Dunkel           10 games
+  Sasser          102 games
+  Market (ESPN/DK)   65 games
+  Kept 48 lines from today's earlier run that are no longer posted (games started/finished)
 
 113 games -> cbb_consensus_20261205.csv, cbb_consensus_20261205.html
 
@@ -68,33 +69,33 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-9:00 AM  Arizona St.       Oklahoma          no edge                               no edge               
-9:00 AM  Providence        Rhode Island      no edge                               no edge               
-9:00 AM  Arizona           St. John's        no edge                               no edge               
-9:00 AM  Louisville        Michigan          no edge                               no edge               
-9:00 AM  Memphis           Baylor            no edge                               no edge               
-9:00 AM  Dayton            Florida St.       no edge                               no edge               
-9:30 AM  Florida Atlantic  St. Bonaventure   no edge                               no edge               
-10:00 AM Queens            Gardner Webb      no edge                               no edge               
-10:00 AM Northern Kentucky Detroit Mercy     no edge                               no edge               
-10:00 AM Nebraska          Creighton         no edge                               no edge               
-10:00 AM Appalachian St.   Kentucky          no edge                               no edge               
-10:00 AM Stony Brook       Maine             no edge                               no edge               
-10:00 AM Youngstown St.    Robert Morris     no edge                               no edge               
-10:00 AM Eastern Michigan  Ball St.          no edge                               no edge               
-10:00 AM East Tennessee St VMI               no edge                               no edge               
-10:00 AM Holy Cross        Stonehill         no edge                               no edge               
-10:00 AM The Citadel       Western Carolina  no edge                               no edge               
-11:00 AM Eastern Illinois  Bellarmine        no edge                               no edge               
-11:00 AM Western Michigan  Bowling Green     no edge                               no edge               
-11:00 AM Cleveland St.     Purdue Fort Wayne no edge                               no edge               
-11:00 AM Richmond          Old Dominion      no edge                               no edge               
-11:00 AM Hofstra           LSU               no edge                               no edge               
-11:00 AM Norfolk St.       Campbell          no edge                               no edge               
-11:00 AM Oakland           IU Indy           no edge                               no edge               
-11:00 AM Wisconsin         Marquette         no edge                               no edge               
-11:00 AM UMBC              Delaware St.      no edge                               no edge               
-11:00 AM Illinois St.      Chicago St.       no edge                               no edge               
-11:00 AM Cornell           Colgate           no edge                               no edge               
-11:00 AM Nebraska Omaha    Lindenwood        no edge                               no edge               
-11:00 AM TCU               Notre Dame        no edge                               no edge               
+12:00 PM Milwaukee         Northern Illinois no edge                               no edge               
+12:00 PM UTSA              South Alabama     no edge                               no edge               
+12:00 PM Ohio              Central Michigan  no edge                               no edge               
+12:00 PM Tarleton St.      Pittsburgh        no edge                               no edge               
+12:00 PM Washington        Utah              no edge                               no edge               
+12:00 PM Winthrop          Coastal Carolina  no edge                               no edge               
+12:00 PM FIU               Jacksonville      no edge                               no edge               
+12:15 PM Saint Mary's      Oklahoma St.      no edge                               no edge               
+1:00 PM  Northwestern      BYU               no edge                               no edge               
+1:00 PM  USC               Oregon            no edge                               no edge               
+1:00 PM  Eastern Washingto Northern Colorado no edge                               no edge               
+1:00 PM  Texas A&M Corpus  Nicholls          no edge                               no edge               
+1:00 PM  Oral Roberts      Arkansas          no edge                               no edge               
+1:00 PM  Sacramento St.    Utah Valley       no edge                               no edge               
+1:00 PM  Denver            SIUE              no edge                               no edge               
+1:00 PM  North Dakota      UTEP              no edge                               no edge               
+1:00 PM  San Diego         Wyoming           no edge                               no edge               
+1:00 PM  Wofford           Mercer            no edge                               no edge               
+1:30 PM  Virginia Tech     West Virginia     no edge                               no edge               
+1:30 PM  New Hampshire     Boston University no edge                               no edge               
+1:30 PM  UNLV              San Diego St.     no edge                               no edge               
+1:45 PM  Temple            Penn              no edge                               no edge               
+2:00 PM  Houston Christian McNeese           no edge                               no edge               
+2:00 PM  Stetson           Miami FL          no edge                               no edge               
+2:00 PM  Samford           Tennessee Tech    no edge                               no edge               
+2:00 PM  Miami OH          Buffalo           no edge                               no edge               
+2:00 PM  Idaho             Portland St.      no edge                               no edge               
+2:00 PM  Cal St. Northridg Cal St. Bakersfie no edge                               no edge               
+2:15 PM  UAB               Troy              no edge                               no edge               
+2:30 PM  SMU               DePaul            no edge                               no edge               
