@@ -59,8 +59,8 @@ Results log: 1265 games graded (2026-11-05 to 2026-12-04)
       Dunkel loader: 3 clicks, 10 cards, last Saturday: 5 December | 10:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser          102 games
-  Market (ESPN/DK)   10 games
-  Kept 103 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)    7 games
+  Kept 106 lines from today's earlier run that are no longer posted (games started/finished)
 
 113 games -> cbb_consensus_20261205.csv, cbb_consensus_20261205.html
 
@@ -69,9 +69,6 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-5:30 PM  Southern Miss     Oregon St.        no edge                               no edge               
-5:30 PM  Weber St.         Southern Utah     no edge                               no edge               
-5:30 PM  Hampton           Howard            no edge                               no edge               
 6:00 PM  Cal Baptist       UC Riverside      no edge                               no edge               
 6:00 PM  Seattle           San Jose St.      no edge                               no edge               
 6:00 PM  Idaho St.         Utah Tech         no edge                               no edge               
@@ -99,3 +96,6 @@ Start    Away              Home              Spread pick                   Flag 
          Norfolk St.       Campbell          no edge                               no edge               
          USC               Oregon            no edge                               no edge               
          Houston Christian McNeese           no edge                               no edge               
+         Oakland           IU Indy           no edge                               no edge               
+         Florida A&M       Tennessee St.     no edge                               no edge               
+         Stetson           Miami FL          no edge                               no edge               
