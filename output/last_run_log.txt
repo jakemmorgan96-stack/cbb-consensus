@@ -59,8 +59,8 @@ Results log: 1378 games graded (2026-11-05 to 2026-12-05)
       Dunkel loader: 3 clicks, 10 cards, last Sunday: 6 December | 10:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           29 games
-  Market (ESPN/DK)   15 games
-  Kept 19 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)    4 games
+  Kept 30 lines from today's earlier run that are no longer posted (games started/finished)
 
 34 games -> cbb_consensus_20261206.csv, cbb_consensus_20261206.html
 
@@ -69,33 +69,33 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-12:00 PM Little Rock       Arkansas St.      no edge                               no edge               
-12:00 PM Butler            North Carolina    no edge                               no edge               
-12:30 PM Brown             Central Connectic no edge                               no edge               
-1:00 PM  North Dakota St.  Washington St.    no edge                               no edge               
-1:00 PM  Murray St.        Georgia Tech      no edge                               no edge               
-1:00 PM  Mississippi Valle North Texas       no edge                               no edge               
-1:00 PM  Longwood          James Madison     no edge                               no edge               
-1:00 PM  Arkansas Pine Blu Texas A&M         no edge                               no edge               
-1:00 PM  Eastern Kentucky  Auburn            no edge                               no edge               
-1:00 PM  Pacific           Stanford          no edge                               no edge               
-1:00 PM  Louisiana Tech    Jacksonville St.  no edge                               no edge               
 2:00 PM  Kansas            Missouri          no edge                               no edge               
 4:00 PM  Tulsa             Missouri St.      no edge                               no edge               
 4:00 PM  N.C. State        Tennessee         no edge                               no edge               
 5:00 PM  Vanderbilt        California        no edge                               no edge               
          Vermont           Florida           no edge                               no edge               
+         North Dakota St.  Washington St.    no edge                               no edge               
+         Little Rock       Arkansas St.      no edge                               no edge               
          Davidson          Charleston        no edge                               no edge               
          American          UCF               no edge                               no edge               
+         Georgia Tech      Murray St.        no edge                               no edge               
+         Mississippi Valle North Texas       no edge                               no edge               
          Mount St. Mary's  Canisius          no edge                               no edge               
          Tennessee Martin  South Carolina    no edge                               no edge               
          Sacred Heart      Saint Peter's     no edge                               no edge               
+         Longwood          James Madison     no edge                               no edge               
+         Arkansas Pine Blu Texas A&M         no edge                               no edge               
          Siena             Quinnipiac        no edge                               no edge               
          Louisiana         Tulane            no edge                               no edge               
          Fairfield         Merrimack         no edge                               no edge               
          Massachusetts     Wake Forest       no edge                               no edge               
          Rider             Niagara           no edge                               no edge               
+         Eastern Kentucky  Auburn            no edge                               no edge               
          Navy              Air Force         no edge                               no edge               
+         Pacific           Stanford          no edge                               no edge               
+         Brown             Central Connectic no edge                               no edge               
          Maryland          Ohio St.          no edge                               no edge               
          Marist            Iona              no edge                               no edge               
          North Alabama     Charlotte         no edge                               no edge               
+         Princeton         Northeastern      no edge                               no edge               
+         Southern Indiana  Indiana St.       no edge                               no edge               
