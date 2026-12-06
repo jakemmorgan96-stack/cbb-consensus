@@ -59,8 +59,8 @@ Results log: 1265 games graded (2026-11-05 to 2026-12-04)
       Dunkel loader: 3 clicks, 10 cards, last Saturday: 5 December | 10:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser          102 games
-  Market (ESPN/DK)   33 games
-  Kept 80 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)   10 games
+  Kept 103 lines from today's earlier run that are no longer posted (games started/finished)
 
 113 games -> cbb_consensus_20261205.csv, cbb_consensus_20261205.html
 
@@ -69,29 +69,6 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-3:00 PM  UT Rio Grande Val New Orleans       no edge                               no edge               
-3:00 PM  Tennessee St.     Florida A&M       no edge                               no edge               
-3:00 PM  Kent St.          Toledo            no edge                               no edge               
-3:30 PM  Montana           Utah St.          no edge                               no edge               
-4:00 PM  Kansas City       Duquesne          no edge                               no edge               
-4:00 PM  Boise St.         Wichita St.       no edge                               no edge               
-4:00 PM  Northwestern St.  Lamar             no edge                               no edge               
-4:00 PM  Long Beach St.    Cal St. Fullerton no edge                               no edge               
-4:00 PM  South Dakota      San Francisco     no edge                               no edge               
-4:00 PM  UMass Lowell      Boston College    no edge                               no edge               
-4:00 PM  South Dakota St.  Abilene Christian no edge                               no edge               
-4:00 PM  Charleston Southe South Carolina St no edge                               no edge               
-4:00 PM  Army              Albany            no edge                               no edge               
-4:00 PM  Valparaiso        UNC Wilmington    no edge                               no edge               
-4:00 PM  Bethune Cookman   Marshall          no edge                               no edge               
-4:30 PM  Villanova         Saint Joseph's    no edge                               no edge               
-5:00 PM  Florida Gulf Coas Pepperdine        no edge                               no edge               
-5:00 PM  Montana St.       Northern Arizona  no edge                               no edge               
-5:00 PM  Purdue            Iowa St.          no edge                               no edge               
-5:00 PM  Middle Tennessee  Belmont           no edge                               no edge               
-5:00 PM  Santa Clara       Grand Canyon      no edge                               no edge               
-5:00 PM  East Texas A&M    Stephen F. Austin no edge                               no edge               
-5:00 PM  Xavier            Cincinnati        no edge                               no edge               
 5:30 PM  Southern Miss     Oregon St.        no edge                               no edge               
 5:30 PM  Weber St.         Southern Utah     no edge                               no edge               
 5:30 PM  Hampton           Howard            no edge                               no edge               
@@ -99,3 +76,26 @@ Start    Away              Home              Spread pick                   Flag 
 6:00 PM  Seattle           San Jose St.      no edge                               no edge               
 6:00 PM  Idaho St.         Utah Tech         no edge                               no edge               
 6:00 PM  Cal Poly          UC Santa Barbara  no edge                               no edge               
+7:00 PM  UC San Diego      UC Irvine         no edge                               no edge               
+7:00 PM  Colorado St.      Colorado          no edge                               no edge               
+8:30 PM  Gonzaga           UCLA              no edge                               no edge               
+         Eastern Illinois  Bellarmine        no edge                               no edge               
+         Arizona St.       Oklahoma          no edge                               no edge               
+         Milwaukee         Northern Illinois no edge                               no edge               
+         Queens            Gardner Webb      no edge                               no edge               
+         Western Michigan  Bowling Green     no edge                               no edge               
+         Cleveland St.     Purdue Fort Wayne no edge                               no edge               
+         UT Rio Grande Val New Orleans       no edge                               no edge               
+         Providence        Rhode Island      no edge                               no edge               
+         Northern Kentucky Detroit Mercy     no edge                               no edge               
+         SMU               DePaul            no edge                               no edge               
+         Richmond          Old Dominion      no edge                               no edge               
+         BYU               Northwestern      no edge                               no edge               
+         Hofstra           LSU               no edge                               no edge               
+         Nebraska          Creighton         no edge                               no edge               
+         UTSA              South Alabama     no edge                               no edge               
+         Florida Gulf Coas Pepperdine        no edge                               no edge               
+         Duquesne          Kansas City       no edge                               no edge               
+         Norfolk St.       Campbell          no edge                               no edge               
+         USC               Oregon            no edge                               no edge               
+         Houston Christian McNeese           no edge                               no edge               
