@@ -1,4 +1,3 @@
-  Graded 34 finished games.
 Results log: 1412 games graded (2026-11-05 to 2026-12-06)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
@@ -54,13 +53,13 @@ Results log: 1412 games graded (2026-11-05 to 2026-12-06)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
   Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      14 games
+  Bart Torvik      15 games
   Haslametrics     14 games
   Massey           15 games
   Talisman Red     14 games
       Dunkel loader: 3 clicks, 10 cards, last Monday: 7 December | 16:30, stopped: nothing new loaded
   Dunkel            9 games
-  Sasser         not posted yet (usually around midday CT) - re-run this afternoon to add it
+  Sasser           14 games
   Market (ESPN/DK)   14 games
 
 14 games -> cbb_consensus_20261207.csv, cbb_consensus_20261207.html
@@ -70,15 +69,15 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-4:00 PM  Penn              Lafayette         no edge                               no edge               
 4:00 PM  Alabama A&M       Mississippi St.   no edge                               no edge               
-4:00 PM  Houston Christian Southeastern Loui no edge                               no edge               
 4:00 PM  North Carolina Ce VCU               no edge                               no edge               
-4:00 PM  Indiana           Iowa              no edge                               no edge               
-4:00 PM  East Texas A&M    Lamar             no edge                               no edge               
+4:00 PM  Fairleigh Dickins Fordham           no edge                               no edge               
+4:00 PM  Penn              Lafayette         no edge                               no edge               
 4:00 PM  Mercyhurst        Coppin St.        no edge                               no edge               
 4:00 PM  NJIT              Seton Hall        no edge                               no edge               
-4:00 PM  Fairleigh Dickins Fordham           no edge                               no edge               
+4:00 PM  Houston Christian Southeastern Loui no edge                               no edge               
+4:00 PM  Indiana           Iowa              no edge                               no edge               
+4:00 PM  East Texas A&M    Lamar             no edge                               no edge               
 4:30 PM  Incarnate Word    McNeese           no edge                               no edge               
 4:30 PM  Texas A&M Corpus  New Orleans       no edge                               no edge               
 4:30 PM  Florida Gulf Coas Loyola Marymount  no edge                               no edge               
