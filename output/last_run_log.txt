@@ -54,13 +54,14 @@ Results log: 1412 games graded (2026-11-05 to 2026-12-06)
 
   Bart Torvik       0 games
       (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
-  Haslametrics     14 games
+  Haslametrics      0 games
+      (0 KB page) []
   Massey           15 games
   Talisman Red     14 games
       Dunkel loader: 3 clicks, 10 cards, last Monday: 7 December | 16:30, stopped: nothing new loaded
   Dunkel            9 games
   Sasser           14 games
-  Kept 28 lines from today's earlier run that are no longer posted (games started/finished)
+  Kept 42 lines from today's earlier run that are no longer posted (games started/finished)
 
 14 games -> cbb_consensus_20261207.csv, cbb_consensus_20261207.html
 
