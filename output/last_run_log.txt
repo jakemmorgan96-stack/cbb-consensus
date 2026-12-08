@@ -58,9 +58,8 @@ Results log: 1426 games graded (2026-11-05 to 2026-12-07)
   Massey           43 games
   Talisman Red     43 games
       Dunkel loader: 3 clicks, 10 cards, last Tuesday: 8 December | 16:00, stopped: nothing new loaded
-  Dunkel            9 games
-  Sasser            0 games
-      (267 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more College basketball merchandise Betting probability tools College sports news CBB Predictions Tuesday, December 8 · Today's games Game matchup breakdowns No game projections for t
+  Dunkel           10 games
+  Sasser           41 games
   Market (ESPN/DK)   43 games
 
 43 games -> cbb_consensus_20261208.csv, cbb_consensus_20261208.html
@@ -76,27 +75,27 @@ Start    Away              Home              Spread pick                   Flag 
 3:30 PM  Alabama           Houston           no edge                               no edge               
 4:00 PM  Illinois          Minnesota         no edge                               no edge               
 4:00 PM  Colgate           Syracuse          no edge                               no edge               
-4:00 PM  Fairfield         Providence        no edge                               no edge               
-4:00 PM  Mississippi Valle Connecticut       no edge                               no edge               
-4:00 PM  Belmont           UAB               no edge                               no edge               
-4:00 PM  Bethune Cookman   Virginia          no edge                               no edge               
 4:00 PM  Hofstra           Columbia          no edge                               no edge               
+4:00 PM  Belmont           UAB               no edge                               no edge               
 4:00 PM  Loyola MD         Manhattan         no edge                               no edge               
 4:00 PM  LIU               Notre Dame        no edge                               no edge               
-4:00 PM  La Salle          Monmouth          no edge                               no edge               
+4:00 PM  Fairfield         Providence        no edge                               no edge               
 4:00 PM  Boston University Saint Joseph's    no edge                               no edge               
+4:00 PM  Mississippi Valle Connecticut       no edge                               no edge               
 4:00 PM  Evansville        Ball St.          no edge                               no edge               
-4:00 PM  Albany            Cornell           no edge                               no edge               
 4:00 PM  Presbyterian      East Tennessee St no edge                               no edge               
+4:00 PM  Albany            Cornell           no edge                               no edge               
+4:00 PM  Bethune Cookman   Virginia          no edge                               no edge               
 4:00 PM  Morgan St.        George Mason      no edge                               no edge               
+4:00 PM  La Salle          Monmouth          no edge                               no edge               
 4:00 PM  Hampton           Wake Forest       no edge                               no edge               
 4:30 PM  Binghamton        Delaware St.      no edge                               no edge               
 4:30 PM  Nebraska Omaha    Texas Tech        no edge                               no edge               
 4:30 PM  Bryant            Kentucky          no edge                               no edge               
 5:00 PM  Milwaukee         South Dakota St.  no edge                               no edge               
+5:00 PM  Nebraska          Penn St.          no edge                               no edge               
 5:00 PM  UT Rio Grande Val Texas St.         no edge                               no edge               
 5:00 PM  UTSA              SMU               no edge                               no edge               
 5:00 PM  Green Bay         Bradley           no edge                               no edge               
-5:00 PM  Nebraska          Penn St.          no edge                               no edge               
 5:00 PM  Alabama St.       TCU               no edge                               no edge               
 5:00 PM  Jackson St.       Texas             no edge                               no edge               
