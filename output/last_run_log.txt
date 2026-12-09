@@ -52,20 +52,19 @@ Results log: 1469 games graded (2026-11-05 to 2026-12-08)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik    using the page fetched earlier in this run
   Bart Torvik      38 games
-  Haslametrics     38 games
+  Haslametrics   FAILED to load: Page.goto: net::ERR_ADDRESS_UNREACHABLE at https://haslametrics.com/
+Call log:
+  - navigating to "https://haslametrics.com/", waiting until "domcontentloaded"
+
   WARNING Massey: skipped a game where both teams read as 'Hawaii': 'Wed 12.09 | 11:59.PM.ET | Hawaii Hilo | @ Hawaii | (8-2) | # 138 (5-3) | 0 | 0 | 57 | 89 | 1 % | 99 % | --- | -31.5 | 14'
   Massey           39 games
   Talisman Red     38 games
-      Dunkel loader: 3 clicks, 10 cards, last Tuesday: 8 December | 18:30, stopped: nothing new loaded
-      Dunkel loader: 3 clicks, 10 cards, last Tuesday: 8 December | 18:30, stopped: nothing new loaded
-      Dunkel loader: 3 clicks, 10 cards, last Tuesday: 8 December | 18:30, stopped: nothing new loaded
-      Dunkel loader: 3 clicks, 10 cards, last Tuesday: 8 December | 18:30, stopped: nothing new loaded
-  Dunkel            0 games
-      (8 KB page) HOME PICKS RESULTS RANKINGS NEWS ABOUT US FAQ CONTACT NCAA PICKS & PREDICTIONS EXPERT COLLEGE BASKETBALL BETTING PREDICTIONS BET ON MARCH MADNESS View the best NCAA Basketball picks for free, as predicted by The Dunkel Index, widely considered the best in the business. Date ALL Sport BASKETBALL Leag
-  Sasser         not posted yet (usually around midday CT) - re-run this afternoon to add it
-  Market (ESPN/DK)   38 games
+      Dunkel loader: 3 clicks, 10 cards, last Wednesday: 9 December | 16:00, stopped: nothing new loaded
+  Dunkel           10 games
+  Sasser           35 games
+  Market (ESPN/DK)   36 games
+  Kept 40 lines from today's earlier run that are no longer posted (games started/finished)
 
 38 games -> cbb_consensus_20261209.csv, cbb_consensus_20261209.html
 
@@ -74,33 +73,33 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-8:00 AM  UMass Lowell      Sacred Heart      no edge                               no edge               
-11:00 AM Washington St.    Weber St.         no edge                               no edge               
 1:00 PM  Sam Houston St.   Denver            no edge                               no edge               
 3:00 PM  Georgia Southern  Wofford           no edge                               no edge               
 3:00 PM  West Virginia     Pittsburgh        no edge                               no edge               
 3:30 PM  Eastern Illinois  Kansas City       no edge                               no edge               
 3:30 PM  Michigan          Rutgers           no edge                               no edge               
 3:30 PM  Rider             Georgetown        no edge                               no edge               
-4:00 PM  Purdue Fort Wayne Xavier            no edge                               no edge               
 4:00 PM  St. Bonaventure   Siena             no edge                               no edge               
+4:00 PM  Purdue Fort Wayne Xavier            no edge                               no edge               
 4:00 PM  Kennesaw St.      Georgia St.       no edge                               no edge               
+4:00 PM  Kent St.          Central Michigan  no edge                               no edge               
 4:00 PM  Western Michigan  Massachusetts     no edge                               no edge               
-4:00 PM  James Madison     North Carolina A& no edge                               no edge               
+4:00 PM  North Dakota      SIUE              no edge                               no edge               
 4:00 PM  Jacksonville      South Florida     no edge                               no edge               
-4:00 PM  NJIT              New Haven         no edge                               no edge               
-4:00 PM  American          George Washington no edge                               no edge               
 4:00 PM  Eastern Michigan  Toledo            no edge                               no edge               
+4:00 PM  NJIT              New Haven         no edge                               no edge               
 4:00 PM  The Citadel       Georgia Tech      no edge                               no edge               
 4:00 PM  Coastal Carolina  East Carolina     no edge                               no edge               
-4:00 PM  Kent St.          Central Michigan  no edge                               no edge               
-4:00 PM  North Dakota      SIUE              no edge                               no edge               
+4:00 PM  American          George Washington no edge                               no edge               
+4:00 PM  James Madison     North Carolina A& no edge                               no edge               
 4:30 PM  UT Arlington      Stephen F. Austin no edge                               no edge               
-4:30 PM  New Hampshire     Marquette         no edge                               no edge               
 4:30 PM  Tennessee Martin  North Alabama     no edge                               no edge               
+4:30 PM  New Hampshire     Marquette         no edge                               no edge               
 4:30 PM  Campbell          Davidson          no edge                               no edge               
 5:00 PM  Arkansas Pine Blu Murray St.        no edge                               no edge               
-5:00 PM  Queens            Baylor            no edge                               no edge               
 5:00 PM  Southeast Missour Southern Illinois no edge                               no edge               
+5:00 PM  Queens            Baylor            no edge                               no edge               
 5:30 PM  Duquesne          Robert Morris     no edge                               no edge               
 5:30 PM  Michigan St.      Maryland          no edge                               no edge               
+6:00 PM  Cal St. Northridg Fresno St.        no edge                               no edge               
+6:00 PM  Northeastern      Boston College    no edge                               no edge               
