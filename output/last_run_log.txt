@@ -57,10 +57,9 @@ Results log: 1507 games graded (2026-11-05 to 2026-12-09)
   WARNING Massey: skipped a game where both teams read as 'Hawaii': 'Thu 12.10 | Hawaii Hilo | @ Hawaii | (8-2) | # 138 (5-3) | 0 | 0 | 58 | 87 | 1 % | 99 % | --- | -29.5 | 145.5 | ---'
   Massey           15 games
   Talisman Red     15 games
-      Dunkel loader: 3 clicks, 10 cards, last Thursday: 10 December | 16:00, stopped: nothing new loaded
-  Dunkel            2 games
-  Sasser            0 games
-      (267 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more College basketball merchandise Draft Kings Sports prediction service CBB Predictions Thursday, December 10 · Today's games Upcoming game previews No game projections for today Ch
+      Dunkel loader: 3 clicks, 10 cards, last Thursday: 10 December | 17:00, stopped: nothing new loaded
+  Dunkel           10 games
+  Sasser           14 games
   Market (ESPN/DK)   15 games
 
 15 games -> cbb_consensus_20261210.csv, cbb_consensus_20261210.html
@@ -72,10 +71,10 @@ The model-average and Torvik columns in the sheet are still there for tracking.
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
 1:00 PM  Lamar             Portland          no edge                               no edge               
 4:00 PM  Vermont           Merrimack         no edge                               no edge               
-4:00 PM  William & Mary    Delaware          no edge                               no edge               
 4:00 PM  Long Beach St.    Illinois St.      no edge                               no edge               
 4:00 PM  Bryant            Fordham           no edge                               no edge               
 4:00 PM  Maryland Eastern  Virginia Tech     no edge                               no edge               
+4:00 PM  William & Mary    Delaware          no edge                               no edge               
 4:00 PM  Iowa St.          Iowa              no edge                               no edge               
 4:00 PM  Mount St. Mary's  Coppin St.        no edge                               no edge               
 4:30 PM  Southern Miss     McNeese           no edge                               no edge               
