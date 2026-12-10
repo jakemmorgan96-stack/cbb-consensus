@@ -52,19 +52,16 @@ Results log: 1469 games graded (2026-11-05 to 2026-12-08)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik      38 games
-  Haslametrics   FAILED to load: Page.goto: net::ERR_ADDRESS_UNREACHABLE at https://haslametrics.com/
-Call log:
-  - navigating to "https://haslametrics.com/", waiting until "domcontentloaded"
-
+  Bart Torvik    using the page fetched earlier in this run
+  Bart Torvik      40 games
+  Haslametrics     38 games
   WARNING Massey: skipped a game where both teams read as 'Hawaii': 'Wed 12.09 | 11:59.PM.ET | Hawaii Hilo | @ Hawaii | (8-2) | # 138 (5-3) | 0 | 0 | 57 | 89 | 1 % | 99 % | --- | -31.5 | 14'
   Massey           39 games
   Talisman Red     38 games
       Dunkel loader: 3 clicks, 10 cards, last Wednesday: 9 December | 16:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           35 games
-  Market (ESPN/DK)   36 games
-  Kept 40 lines from today's earlier run that are no longer posted (games started/finished)
+  Kept 39 lines from today's earlier run that are no longer posted (games started/finished)
 
 38 games -> cbb_consensus_20261209.csv, cbb_consensus_20261209.html
 
@@ -73,33 +70,33 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-1:00 PM  Sam Houston St.   Denver            no edge                               no edge               
-3:00 PM  Georgia Southern  Wofford           no edge                               no edge               
-3:00 PM  West Virginia     Pittsburgh        no edge                               no edge               
-3:30 PM  Eastern Illinois  Kansas City       no edge                               no edge               
-3:30 PM  Michigan          Rutgers           no edge                               no edge               
-3:30 PM  Rider             Georgetown        no edge                               no edge               
-4:00 PM  St. Bonaventure   Siena             no edge                               no edge               
-4:00 PM  Purdue Fort Wayne Xavier            no edge                               no edge               
-4:00 PM  Kennesaw St.      Georgia St.       no edge                               no edge               
-4:00 PM  Kent St.          Central Michigan  no edge                               no edge               
-4:00 PM  Western Michigan  Massachusetts     no edge                               no edge               
-4:00 PM  North Dakota      SIUE              no edge                               no edge               
-4:00 PM  Jacksonville      South Florida     no edge                               no edge               
-4:00 PM  Eastern Michigan  Toledo            no edge                               no edge               
-4:00 PM  NJIT              New Haven         no edge                               no edge               
-4:00 PM  The Citadel       Georgia Tech      no edge                               no edge               
-4:00 PM  Coastal Carolina  East Carolina     no edge                               no edge               
-4:00 PM  American          George Washington no edge                               no edge               
-4:00 PM  James Madison     North Carolina A& no edge                               no edge               
-4:30 PM  UT Arlington      Stephen F. Austin no edge                               no edge               
-4:30 PM  Tennessee Martin  North Alabama     no edge                               no edge               
-4:30 PM  New Hampshire     Marquette         no edge                               no edge               
-4:30 PM  Campbell          Davidson          no edge                               no edge               
-5:00 PM  Arkansas Pine Blu Murray St.        no edge                               no edge               
-5:00 PM  Southeast Missour Southern Illinois no edge                               no edge               
-5:00 PM  Queens            Baylor            no edge                               no edge               
-5:30 PM  Duquesne          Robert Morris     no edge                               no edge               
-5:30 PM  Michigan St.      Maryland          no edge                               no edge               
-6:00 PM  Cal St. Northridg Fresno St.        no edge                               no edge               
-6:00 PM  Northeastern      Boston College    no edge                               no edge               
+         Arkansas Pine Blu Murray St.        no edge                               no edge               
+         Duquesne          Robert Morris     no edge                               no edge               
+         Prairie View A&M  Pepperdine        no edge                               no edge               
+         St. Bonaventure   Siena             no edge                               no edge               
+         Eastern Illinois  Kansas City       no edge                               no edge               
+         Purdue Fort Wayne Xavier            no edge                               no edge               
+         UMass Lowell      Sacred Heart      no edge                               no edge               
+         UT Arlington      Stephen F. Austin no edge                               no edge               
+         New Mexico St.    Saint Mary's      no edge                               no edge               
+         Sam Houston St.   Denver            no edge                               no edge               
+         Cal St. Northridg Fresno St.        no edge                               no edge               
+         Northeastern      Boston College    no edge                               no edge               
+         Tennessee Martin  North Alabama     no edge                               no edge               
+         Michigan          Rutgers           no edge                               no edge               
+         Rider             Georgetown        no edge                               no edge               
+         Kennesaw St.      Georgia St.       no edge                               no edge               
+         New Hampshire     Marquette         no edge                               no edge               
+         Washington St.    Weber St.         no edge                               no edge               
+         Kent St.          Central Michigan  no edge                               no edge               
+         Western Michigan  Massachusetts     no edge                               no edge               
+         Utah St.          BYU               no edge                               no edge               
+         Queens            Baylor            no edge                               no edge               
+         Southeast Missour Southern Illinois no edge                               no edge               
+         Michigan St.      Maryland          no edge                               no edge               
+         North Dakota      SIUE              no edge                               no edge               
+         Loyola Marymount  Nevada            no edge                               no edge               
+         Jacksonville      South Florida     no edge                               no edge               
+         Georgia Southern  Wofford           no edge                               no edge               
+         Campbell          Davidson          no edge                               no edge               
+         Eastern Michigan  Toledo            no edge                               no edge               
