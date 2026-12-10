@@ -52,20 +52,14 @@ Results log: 1507 games graded (2026-11-05 to 2026-12-09)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik       0 games
-      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
+  Bart Torvik      15 games (from manual/torvik_20261210.csv)
   Haslametrics     15 games
   WARNING Massey: skipped a game where both teams read as 'Hawaii': 'Thu 12.10 | Hawaii Hilo | @ Hawaii | (8-2) | # 138 (5-3) | 0 | 0 | 58 | 87 | 1 % | 99 % | --- | -29.5 | 145.5 | ---'
   Massey           15 games
   Talisman Red     15 games
-      Dunkel loader: 3 clicks, 10 cards, last Wednesday: 9 December | 16:00, stopped: nothing new loaded
-      Dunkel loader: 3 clicks, 10 cards, last Wednesday: 9 December | 16:00, stopped: nothing new loaded
-      Dunkel loader: 3 clicks, 10 cards, last Wednesday: 9 December | 16:00, stopped: nothing new loaded
-      Dunkel loader: 3 clicks, 10 cards, last Wednesday: 9 December | 16:00, stopped: nothing new loaded
-  Dunkel            0 games
-      (8 KB page) HOME PICKS RESULTS RANKINGS NEWS ABOUT US FAQ CONTACT NCAA PICKS & PREDICTIONS EXPERT COLLEGE BASKETBALL BETTING PREDICTIONS BET ON MARCH MADNESS View the best NCAA Basketball picks for free, as predicted by The Dunkel Index, widely considered the best in the business. Date ALL Sport BASKETBALL Leag
-  Sasser            0 games
-      (267 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more College basketball merchandise Sports prediction service Betting probability tools CBB Predictions Thursday, December 10 · Today's games Upcoming game previews No game projection
+      Dunkel loader: 3 clicks, 10 cards, last Thursday: 10 December | 16:00, stopped: nothing new loaded
+  Dunkel            2 games
+  Sasser         not posted yet (usually around midday CT) - re-run this afternoon to add it
   Market (ESPN/DK)   15 games
 
 15 games -> cbb_consensus_20261210.csv, cbb_consensus_20261210.html
@@ -78,15 +72,15 @@ Start    Away              Home              Spread pick                   Flag 
 1:00 PM  Lamar             Portland          no edge                               no edge               
 4:00 PM  Vermont           Merrimack         no edge                               no edge               
 4:00 PM  Maryland Eastern  Virginia Tech     no edge                               no edge               
-4:00 PM  Iowa St.          Iowa              no edge                               no edge               
-4:00 PM  Bryant            Fordham           no edge                               no edge               
 4:00 PM  Long Beach St.    Illinois St.      no edge                               no edge               
+4:00 PM  Bryant            Fordham           no edge                               no edge               
 4:00 PM  William & Mary    Delaware          no edge                               no edge               
+4:00 PM  Iowa St.          Iowa              no edge                               no edge               
 4:00 PM  Mount St. Mary's  Coppin St.        no edge                               no edge               
 4:30 PM  Southern Miss     McNeese           no edge                               no edge               
 5:00 PM  Air Force         Austin Peay       no edge                               no edge               
 5:00 PM  Nicholls          Rice              no edge                               no edge               
-5:00 PM  UNC Asheville     St. Thomas        no edge                               no edge               
 5:00 PM  Loyola Chicago    Howard            no edge                               no edge               
+5:00 PM  UNC Asheville     St. Thomas        no edge                               no edge               
 6:00 PM  Cal St. Fullerton Idaho St.         no edge                               no edge               
 7:00 PM  Southeastern Loui California        no edge                               no edge               
