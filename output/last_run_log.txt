@@ -1,4 +1,3 @@
-  Graded 15 finished games.
 Results log: 1522 games graded (2026-11-05 to 2026-12-10)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
@@ -64,8 +63,7 @@ Results log: 1522 games graded (2026-11-05 to 2026-12-10)
       Dunkel loader: 3 clicks, 10 cards, last Thursday: 10 December | 17:00, stopped: nothing new loaded
   Dunkel            0 games
       (8 KB page) HOME PICKS RESULTS RANKINGS NEWS ABOUT US FAQ CONTACT NCAA PICKS & PREDICTIONS EXPERT COLLEGE BASKETBALL BETTING PREDICTIONS BET ON MARCH MADNESS View the best NCAA Basketball picks for free, as predicted by The Dunkel Index, widely considered the best in the business. Date ALL Sport BASKETBALL Leag
-  Sasser            0 games
-      (321 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more College basketball merchandise Sports prediction service Betting probability tools CBB Predictions Friday, December 11 · Today's games Try New Games No game projections for today
+  Sasser         not posted yet (usually around midday CT) - re-run this afternoon to add it
   Market (ESPN/DK)   14 games
 
 14 games -> cbb_consensus_20261211.csv, cbb_consensus_20261211.html
