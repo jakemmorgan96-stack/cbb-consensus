@@ -52,8 +52,8 @@ Results log: 1522 games graded (2026-11-05 to 2026-12-10)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik       0 games
-      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
+  Bart Torvik    using the page fetched earlier in this run
+  Bart Torvik      14 games
   Haslametrics     14 games
   Massey           15 games
   Talisman Red     14 games
@@ -74,8 +74,8 @@ The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
 9:00 AM  Denver            UTSA              no edge                               no edge               
-4:00 PM  Army              Columbia          no edge                               no edge               
 4:00 PM  Tennessee St.     Western Illinois  no edge                               no edge               
+4:00 PM  Army              Columbia          no edge                               no edge               
 4:00 PM  UNC Greensboro    N.C. State        no edge                               no edge               
 4:00 PM  South Carolina St Northern Kentucky no edge                               no edge               
 4:30 PM  North Carolina Ce Drake             no edge                               no edge               
