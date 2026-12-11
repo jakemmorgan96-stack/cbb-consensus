@@ -52,16 +52,15 @@ Results log: 1522 games graded (2026-11-05 to 2026-12-10)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik       0 games
-      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
+  Bart Torvik      14 games (from manual/torvik_20261211.csv)
   Haslametrics     14 games
   Massey           15 games
   Talisman Red     14 games
       Dunkel loader: 3 clicks, 10 cards, last Friday: 11 December | 17:00, stopped: nothing new loaded
   Dunkel            9 games
-  Sasser         not posted yet (usually around midday CT) - re-run this afternoon to add it
+  Sasser            0 games
+      (177 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon CBB Predictions Friday, December 11 · Today's games Try New Games No game projections for today Check back when today's slate is available. © 2026 David Sasser Portfolio College basketball mer
   Market (ESPN/DK)   14 games
-  Kept 14 lines from today's earlier run that are no longer posted (games started/finished)
 
 14 games -> cbb_consensus_20261211.csv, cbb_consensus_20261211.html
 
