@@ -1,4 +1,3 @@
-  Graded 14 finished games.
 Results log: 1536 games graded (2026-11-05 to 2026-12-11)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
@@ -80,9 +79,9 @@ Start    Away              Home              Spread pick                   Flag 
 9:00 AM  North Carolina    Georgetown        no edge                               no edge               
 9:00 AM  UCF               Indiana           no edge                               no edge               
 9:30 AM  Old Dominion      George Mason      no edge                               no edge               
+10:00 AM Campbell          Gardner Webb      no edge                               no edge               
 10:00 AM UMBC              Wagner            no edge                               no edge               
 10:00 AM Dartmouth         New Hampshire     no edge                               no edge               
-10:00 AM Campbell          Gardner Webb      no edge                               no edge               
 10:00 AM Missouri St.      Tarleton St.      no edge                               no edge               
 10:00 AM Miami OH          High Point        no edge                               no edge               
 10:00 AM Boston University Maine             no edge                               no edge               
