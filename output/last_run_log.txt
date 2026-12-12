@@ -53,14 +53,14 @@ Results log: 1522 games graded (2026-11-05 to 2026-12-10)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
   Bart Torvik      14 games (from manual/torvik_20261211.csv)
-  Haslametrics     14 games
+  Haslametrics      0 games
+      (0 KB page) []
   Massey           15 games
   Talisman Red     14 games
-      Dunkel loader: 3 clicks, 10 cards, last Friday: 11 December | 17:30, stopped: nothing new loaded
+      Dunkel loader: 3 clicks, 10 cards, last Friday: 11 December | 18:30, stopped: nothing new loaded
   Dunkel           10 games
-  Sasser           13 games
-  Market (ESPN/DK)   13 games
-  Kept 1 lines from today's earlier run that are no longer posted (games started/finished)
+  Sasser            3 games
+  Kept 42 lines from today's earlier run that are no longer posted (games started/finished)
 
 14 games -> cbb_consensus_20261211.csv, cbb_consensus_20261211.html
 
@@ -69,17 +69,17 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-4:00 PM  UNC Greensboro    N.C. State        no edge                               no edge               
-4:00 PM  Army              Columbia          no edge                               no edge               
-4:00 PM  Tennessee St.     Western Illinois  no edge                               no edge               
-4:00 PM  South Carolina St Northern Kentucky no edge                               no edge               
-4:30 PM  North Carolina Ce Drake             no edge                               no edge               
-5:00 PM  Grand Canyon      Memphis           no edge                               no edge               
-5:00 PM  Wyoming           Colorado St.      no edge                               no edge               
-5:00 PM  Tennessee         Purdue            no edge                               no edge               
-5:30 PM  Wichita St.       Kansas St.        no edge                               no edge               
-6:30 PM  Prairie View A&M  San Diego         no edge                               no edge               
-6:30 PM  Lamar             Oregon St.        no edge                               no edge               
-7:00 PM  Northern Iowa     UC Irvine         no edge                               no edge               
-7:00 PM  Montana St.       San Diego St.     no edge                               no edge               
+         Prairie View A&M  San Diego         no edge                               no edge               
+         UNC Greensboro    N.C. State        no edge                               no edge               
+         Grand Canyon      Memphis           no edge                               no edge               
+         Wichita St.       Kansas St.        no edge                               no edge               
+         Wyoming           Colorado St.      no edge                               no edge               
+         Army              Columbia          no edge                               no edge               
+         North Carolina Ce Drake             no edge                               no edge               
+         Lamar             Oregon St.        no edge                               no edge               
+         Tennessee St.     Western Illinois  no edge                               no edge               
+         Tennessee         Purdue            no edge                               no edge               
          Denver            UTSA              no edge                               no edge               
+         Northern Iowa     UC Irvine         no edge                               no edge               
+         Montana St.       San Diego St.     no edge                               no edge               
+         South Carolina St Northern Kentucky no edge                               no edge               
