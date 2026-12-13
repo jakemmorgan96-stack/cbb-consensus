@@ -56,11 +56,10 @@ Results log: 1536 games graded (2026-11-05 to 2026-12-11)
   Haslametrics     91 games
   Massey           92 games
   Talisman Red     91 games
-      Dunkel loader: 3 clicks, 10 cards, last Saturday: 12 December | 10:00, stopped: nothing new loaded
+      Dunkel loader: 3 clicks, 10 cards, last Saturday: 12 December | 11:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           78 games
-  Market (ESPN/DK)   57 games
-  Kept 34 lines from today's earlier run that are no longer posted (games started/finished)
+  Kept 96 lines from today's earlier run that are no longer posted (games started/finished)
 
 91 games -> cbb_consensus_20261212.csv, cbb_consensus_20261212.html
 
@@ -69,33 +68,33 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-11:30 AM Florida Atlantic  VCU               no edge                               no edge               
-12:00 PM Texas Southern    Georgia St.       no edge                               no edge               
-12:00 PM Arkansas Pine Blu Eastern Illinois  no edge                               no edge               
-12:00 PM Chicago St.       Valparaiso        no edge                               no edge               
-12:00 PM Florida A&M       Tulsa             no edge                               no edge               
-12:00 PM UC Riverside      California        no edge                               no edge               
-12:00 PM Illinois Chicago  Milwaukee         no edge                               no edge               
-12:00 PM Louisiana         Oral Roberts      no edge                               no edge               
-12:00 PM Florida St.       Texas A&M         no edge                               no edge               
-12:00 PM Arkansas St.      St. Thomas        no edge                               no edge               
-12:30 PM St. John's        Alabama           no edge                               no edge               
-12:45 PM Washington St.    UNLV              no edge                               no edge               
-1:00 PM  USC Upstate       Davidson          no edge                               no edge               
-1:00 PM  Indiana St.       Oregon            no edge                               no edge               
-1:00 PM  Stephen F. Austin Louisiana Tech    no edge                               no edge               
-1:00 PM  Youngstown St.    South Carolina    no edge                               no edge               
-1:00 PM  Louisville        Kentucky          no edge                               no edge               
-1:00 PM  Norfolk St.       Hampton           no edge                               no edge               
-1:00 PM  North Carolina A& Furman            no edge                               no edge               
-1:30 PM  Northwestern      Michigan          no edge                               no edge               
-1:30 PM  Seton Hall        Rutgers           no edge                               no edge               
-1:30 PM  Cal St. Fullerton BYU               no edge                               no edge               
-1:30 PM  San Francisco     Fresno St.        no edge                               no edge               
-1:30 PM  Clemson           TCU               no edge                               no edge               
-1:30 PM  Kansas City       Southeast Missour no edge                               no edge               
-2:00 PM  Mercyhurst        Syracuse          no edge                               no edge               
-2:00 PM  East Tennessee St Jacksonville St.  no edge                               no edge               
-2:00 PM  Utah Valley       Pacific           no edge                               no edge               
-2:00 PM  UNC Wilmington    Georgia Southern  no edge                               no edge               
-2:30 PM  Idaho             South Dakota St.  no edge                               no edge               
+         Samford           Presbyterian      no edge                               no edge               
+         Mercyhurst        Syracuse          no edge                               no edge               
+         Texas Southern    Georgia St.       no edge                               no edge               
+         Old Dominion      George Mason      no edge                               no edge               
+         Oklahoma          Oklahoma St.      no edge                               no edge               
+         Purdue Fort Wayne Buffalo           no edge                               no edge               
+         George Washington Boston College    no edge                               no edge               
+         UMBC              Wagner            no edge                               no edge               
+         North Florida     South Dakota      no edge                               no edge               
+         Arkansas Pine Blu Eastern Illinois  no edge                               no edge               
+         Penn St.          Illinois          no edge                               no edge               
+         St. Bonaventure   Temple            no edge                               no edge               
+         Siena             Albany            no edge                               no edge               
+         Elon              Richmond          no edge                               no edge               
+         Tennessee Tech    Arizona           no edge                               no edge               
+         Santa Clara       Murray St.        no edge                               no edge               
+         Campbell          Gardner Webb      no edge                               no edge               
+         Northern Illinois Lindenwood        no edge                               no edge               
+         Northwestern      Michigan          no edge                               no edge               
+         Dartmouth         New Hampshire     no edge                               no edge               
+         Southern Utah     San Jose St.      no edge                               no edge               
+         USC Upstate       Davidson          no edge                               no edge               
+         East Tennessee St Jacksonville St.  no edge                               no edge               
+         Missouri St.      Tarleton St.      no edge                               no edge               
+         Winthrop          Utah St.          no edge                               no edge               
+         Wisconsin         Villanova         no edge                               no edge               
+         Gonzaga           Creighton         no edge                               no edge               
+         Florida           Georgia Tech      no edge                               no edge               
+         Miami OH          High Point        no edge                               no edge               
+         Southeastern Loui Hawaii            no edge                               no edge               
