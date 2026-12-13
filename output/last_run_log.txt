@@ -52,16 +52,16 @@ Results log: 1627 games graded (2026-11-05 to 2026-12-12)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      28 games
+  Bart Torvik       0 games
+      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
   Haslametrics     28 games
-  Massey           29 games
+  Massey           28 games
   Talisman Red     28 games
-      Dunkel loader: 3 clicks, 10 cards, last Sunday: 13 December | 09:00, stopped: nothing new loaded
-  Dunkel            2 games
-  Sasser            0 games
-      (263 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more Get Hoops Gear Shop College Gear Read Ghost Books CBB Predictions Sunday, December 13 · Today's games Try New Games No game projections for today Check back when today's slate is
-  Market (ESPN/DK)   28 games
+      Dunkel loader: 3 clicks, 10 cards, last Sunday: 13 December | 12:00, stopped: nothing new loaded
+  Dunkel            9 games
+  Sasser           24 games
+  Market (ESPN/DK)   19 games
+  Kept 37 lines from today's earlier run that are no longer posted (games started/finished)
 
 28 games -> cbb_consensus_20261213.csv, cbb_consensus_20261213.html
 
@@ -70,31 +70,31 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-9:00 AM  Alcorn St.        Florida Gulf Coas no edge                               no edge               
-9:00 AM  Western Carolina  Virginia          no edge                               no edge               
-10:00 AM Radford           Virginia Tech     no edge                               no edge               
-10:00 AM East Carolina     Appalachian St.   no edge                               no edge               
-10:00 AM Navy              West Florida      no edge                               no edge               
-11:00 AM Alabama A&M       Georgia           no edge                               no edge               
-11:00 AM Monmouth          Robert Morris     no edge                               no edge               
-11:00 AM American          Maryland Eastern  no edge                               no edge               
-11:00 AM USC               Texas Tech        no edge                               no edge               
-12:00 PM Abilene Christian Utah              no edge                               no edge               
 12:00 PM Coppin St.        West Virginia     no edge                               no edge               
 12:00 PM New Orleans       Grambling St.     no edge                               no edge               
+12:00 PM Abilene Christian Utah              no edge                               no edge               
 12:30 PM LSU               Houston           no edge                               no edge               
-1:00 PM  Eastern Washingto Portland          no edge                               no edge               
 1:00 PM  Alabama St.       Auburn            no edge                               no edge               
 1:00 PM  Northeastern      Vermont           no edge                               no edge               
+1:00 PM  Eastern Washingto Portland          no edge                               no edge               
 1:00 PM  Lipscomb          Eastern Kentucky  no edge                               no edge               
 1:00 PM  Drexel            NJIT              no edge                               no edge               
 1:30 PM  Texas St.         North Texas       no edge                               no edge               
-2:00 PM  Pepperdine        Sacramento St.    no edge                               no edge               
 2:00 PM  North Dakota St.  Illinois St.      no edge                               no edge               
+2:00 PM  Pepperdine        Sacramento St.    no edge                               no edge               
 2:00 PM  UT Arlington      Arkansas          no edge                               no edge               
-2:00 PM  Le Moyne          Fairfield         no edge                               no edge               
 2:00 PM  Central Connectic Loyola MD         no edge                               no edge               
-3:00 PM  North Carolina Ce Iowa St.          no edge                               no edge               
+2:00 PM  Le Moyne          Fairfield         no edge                               no edge               
 3:00 PM  Western Illinois  Iowa              no edge                               no edge               
+3:00 PM  North Carolina Ce Iowa St.          no edge                               no edge               
 4:00 PM  Loyola Marymount  McNeese           no edge                               no edge               
 5:00 PM  UCLA              Washington        no edge                               no edge               
+         Radford           Virginia Tech     no edge                               no edge               
+         East Carolina     Appalachian St.   no edge                               no edge               
+         Alabama A&M       Georgia           no edge                               no edge               
+         Navy              West Florida      no edge                               no edge               
+         American          Maryland Eastern  no edge                               no edge               
+         Monmouth          Robert Morris     no edge                               no edge               
+         Alcorn St.        Florida Gulf Coas no edge                               no edge               
+         Western Carolina  Virginia          no edge                               no edge               
+         USC               Texas Tech        no edge                               no edge               
