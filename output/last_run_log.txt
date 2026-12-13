@@ -58,8 +58,9 @@ Results log: 1536 games graded (2026-11-05 to 2026-12-11)
   Talisman Red     91 games
       Dunkel loader: 3 clicks, 10 cards, last Saturday: 12 December | 11:00, stopped: nothing new loaded
   Dunkel           10 games
-  Sasser           78 games
-  Kept 96 lines from today's earlier run that are no longer posted (games started/finished)
+  Sasser            0 games
+      (263 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more college and pro sports Sports projections subscription Weekly projections CBB Predictions Sunday, December 13 · Today's games Upcoming game previews No game projections for today
+  Kept 183 lines from today's earlier run that are no longer posted (games started/finished)
 
 91 games -> cbb_consensus_20261212.csv, cbb_consensus_20261212.html
 
@@ -83,7 +84,7 @@ Start    Away              Home              Spread pick                   Flag 
          Siena             Albany            no edge                               no edge               
          Elon              Richmond          no edge                               no edge               
          Tennessee Tech    Arizona           no edge                               no edge               
-         Santa Clara       Murray St.        no edge                               no edge               
+         Murray St.        Santa Clara       no edge                               no edge               
          Campbell          Gardner Webb      no edge                               no edge               
          Northern Illinois Lindenwood        no edge                               no edge               
          Northwestern      Michigan          no edge                               no edge               
@@ -96,5 +97,5 @@ Start    Away              Home              Spread pick                   Flag 
          Wisconsin         Villanova         no edge                               no edge               
          Gonzaga           Creighton         no edge                               no edge               
          Florida           Georgia Tech      no edge                               no edge               
-         Miami OH          High Point        no edge                               no edge               
+         High Point        Miami OH          no edge                               no edge               
          Southeastern Loui Hawaii            no edge                               no edge               
