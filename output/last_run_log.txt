@@ -59,19 +59,16 @@ Results log: 1655 games graded (2026-11-05 to 2026-12-13)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik      11 games
-  Haslametrics   FAILED to load: Page.goto: Timeout 45000ms exceeded.
-Call log:
-  - navigating to "https://haslametrics.com/", waiting until "domcontentloaded"
-
+  Bart Torvik       0 games
+      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
+  Haslametrics     11 games
   Massey           11 games
   Talisman Red     11 games
       Dunkel loader: 3 clicks, 10 cards, last Monday: 14 December | 19:00, stopped: nothing new loaded
   Dunkel           10 games
-  Sasser            0 games
-      (263 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more Sports Prediction Model Betting Probability Calculator Sports Analytics Platform CBB Predictions Monday, December 14 · Today's games Try New Games No game projections for today C
-  Market (ESPN/DK)   11 games
-  Kept 11 lines from today's earlier run that are no longer posted (games started/finished)
+  Sasser            9 games
+  Market (ESPN/DK)   10 games
+  Kept 12 lines from today's earlier run that are no longer posted (games started/finished)
 
 11 games -> cbb_consensus_20261214.csv, cbb_consensus_20261214.html
 
@@ -80,14 +77,14 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-8:00 AM  Queens            Sacred Heart      no edge                               no edge               
 4:00 PM  Towson            Howard            no edge                               no edge               
-4:00 PM  Northwestern St.  Tennessee Martin  no edge                               no edge               
 4:00 PM  Stetson           Cincinnati        no edge                               no edge               
+4:00 PM  Northwestern St.  Tennessee Martin  no edge                               no edge               
 4:30 PM  Charleston        Belmont           no edge                               no edge               
 5:30 PM  Winthrop          Wyoming           no edge                               no edge               
-6:00 PM  Denver            Utah Tech         no edge                               no edge               
 6:00 PM  Santa Clara       McNeese           no edge                               no edge               
 6:00 PM  Cal Baptist       UC Davis          no edge                               no edge               
+6:00 PM  Denver            Utah Tech         no edge                               no edge               
 7:00 PM  Northern Colorado Stanford          no edge                               no edge               
 7:00 PM  Arizona St.       Oregon St.        no edge                               no edge               
+         Queens            Sacred Heart      no edge                               no edge               
