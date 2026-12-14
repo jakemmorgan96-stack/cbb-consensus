@@ -735,6 +735,29 @@ BET_PROB = 0.545          # flag a bet only when the cover / over-under chance i
 WATCH_START = "2026-11-14"     # Torvik watch rule frozen on this date; only later games test it
 ROADDOG_START = "2026-11-25"   # road-dog rule found in data through Nov 24; only later games test it
 ROADDOG14_START = "2026-11-29" # ...and its spread <= 14 part (★), found in data through Nov 27
+PLAYS_START = "2026-12-15"     # play tiers below frozen on Dec 14 (from data through Dec 13); graded from here on
+
+
+def play_tier(ml, tl, msl, ol):
+    """Bet rules, all on road underdogs of 14 or less (home spreads: negative = home favored).
+    Built from 1,655 games through Dec 13:
+      A    Torvik AND Massey both 1.5+ pts under the line, and the line hasn't moved 2+ toward
+           the favorite since it opened: 39-17 (70%), 21-10 / 18-7 by half.
+      B    otherwise, the line has moved toward the dog since it opened: 141-104 (58%).
+      SKIP the line moved 2+ toward the favorite: 50-57 (47%), and 7-20 over the last 10 days.
+    Returns "A", "B", "SKIP" or ""."""
+    f = lambda x: None if x in ("", None) else float(x)
+    ml, tl, msl, ol = f(ml), f(tl), f(msl), f(ol)
+    if ml is None or not (-14 <= ml < 0):
+        return ""
+    moved = None if ol is None else ol - ml          # >0: line moved toward the home favorite
+    if moved is not None and moved >= 2:
+        return "SKIP"
+    if tl is not None and msl is not None and tl - ml >= 1.5 and msl - ml >= 1.5:
+        return "A"
+    if moved is not None and moved < 0:
+        return "B"
+    return ""
 WATCH_GAP = (3.0, 5.0)         # Torvik vs opening line, points
 WATCH_MAX_LINE = 20.0          # skip games with a market spread of 20+ (big gaps on huge favorites lose)
 MIN_GAMES_FOR_BETS = 300  # before this many graded games, strong picks show as "lean", not "BET"
@@ -1069,6 +1092,13 @@ def summarize(g: Game, sites: list[str], W: dict | None = None) -> dict:
     row["torvik_roaddog"] = ""
     if te not in ("", 0) and abs(te) >= 3 and te < 0 and row["mkt_line"] != "" and row["mkt_line"] < 0:
         row["torvik_roaddog"] = f"{g.away} {-row['mkt_line']:+g}" + (" ★" if row["mkt_line"] >= -14 else "")
+    # Bet tiers (see play_tier)
+    tier = play_tier(row["mkt_line"], row.get("torvik_line"), row.get("massey_line"), row.get("open_line"))
+    row["play"] = {"A": f"A: {g.away} {-row['mkt_line']:+g}", "B": f"B: {g.away} {-row['mkt_line']:+g}",
+                   "SKIP": f"skip {g.away} (line moved to {g.home})"}.get(tier, "")
+    # Totals test: Torvik 3+ under the market total (54% through Dec 13); tracking only
+    tt_, mt_ = g.totals.get("torvik"), row.get("mkt_total")
+    row["torvik_under"] = f"Under {mt_:g}" if tt_ not in (None, "") and mt_ not in (None, "") and mt_ - tt_ >= 3 else ""
     # Blended prediction from the calibrated weights
     b = blend(g, mk, W or load_weights())
     row.update(b)
@@ -1101,7 +1131,7 @@ def out_columns(sites):
              ("blend_line", "Blended spread"), ("mkt_line", "Market spread"), ("cover_pct", "Pick / cover %"), ("bspread_flag", "Spread bet?"),
              ("blend_total", "Blended total"), ("mkt_total", "Market total"), ("ou_pct", "Pick / O-U %"), ("btotal_flag", "Total bet?"),
              ("cons_line", "Model avg spread"), ("spread_edge", "Avg spread edge"), ("lean", "Avg spread lean"),
-             ("torvik_edge_pts", "Torvik edge"), ("torvik_lean", "Torvik lean"), ("torvik_watch", "Torvik watch (test)"), ("torvik_roaddog", "Road-dog test"),
+             ("torvik_edge_pts", "Torvik edge"), ("torvik_lean", "Torvik lean"), ("torvik_watch", "Torvik watch (test)"), ("torvik_roaddog", "Road-dog test"), ("play", "Play"), ("torvik_under", "Torvik under (test)"),
              ("cons_total", "Model avg total"), ("total_edge_pts", "Avg total edge"), ("total_lean", "Avg total lean"),
              ("model_spread_sd", "Model disagreement (SD)"), ("n_models", "# models"),
              ("open_line", "Open spread"), ("open_total", "Open total")]
@@ -1461,6 +1491,36 @@ def results_summary(sites: list[str]) -> str:
     fmt = lambda w, l: f"{w}-{l} ({100 * w / (w + l):.0f}%)" if w + l else "no graded games yet"
     out += ["", f"  Road-dog test (Torvik 3+ off, taking the road underdog; since {ROADDOG_START}): {fmt(w_, l_)}  - needs ~150 bets",
             f"    ★ spread 14 or less only (since {ROADDOG14_START}): {fmt(w14, l14)}"]
+    # Play tiers: forward record from PLAYS_START, plus the 14-day health check on road dogs
+    import datetime as _dt
+    tw_ = {"A": [0, 0], "B": [0, 0], "SKIP": [0, 0]}
+    hw = hl = 0
+    cutoff = (_dt.date.fromisoformat(max(r["date"] for r in rows)) - _dt.timedelta(days=13)).isoformat() if rows else ""
+    uw = ul = 0
+    for r in rows:
+        if not (r.get("mkt_line") and r.get("home_score")):
+            continue
+        ml = float(r["mkt_line"]); res = float(r["home_score"]) - float(r["away_score"]) + ml
+        if -14 <= ml < 0 and res != 0 and r["date"] >= cutoff:
+            hw += res < 0; hl += res > 0
+        if r["date"] >= PLAYS_START:
+            t = play_tier(r["mkt_line"], r.get("torvik_line"), r.get("massey_line"), r.get("open_line"))
+            if t and res != 0:
+                tw_[t][0] += res < 0; tw_[t][1] += res > 0
+            if r.get("torvik_total") and r.get("mkt_total"):
+                mt, tt = float(r["mkt_total"]), float(r["torvik_total"])
+                tot = float(r["home_score"]) + float(r["away_score"])
+                if mt - tt >= 3 and tot != mt:
+                    uw += tot < mt; ul += tot > mt
+    out += ["", f"  PLAYS since {PLAYS_START} (road dogs of 14 or less):",
+            f"    A (both models 1.5+ under, line not against): {fmt(*tw_['A'])}   [backtest 39-17, 70%]",
+            f"    B (line moved toward the dog):               {fmt(*tw_['B'])}   [backtest 141-104, 58%]",
+            f"    skipped (line moved 2+ to the favorite):      {fmt(*tw_['SKIP'])}   [backtest 50-57, 47%]",
+            f"    Torvik 3+ under the total (tracking):        {fmt(uw, ul)}   [backtest 183-155, 54%]"]
+    if hw + hl >= 40:
+        pct = 100 * hw / (hw + hl)
+        flag = "  <-- below break-even: road-dog edge may be gone, cut or stop B plays" if pct < 52.4 else ""
+        out.append(f"    health check, ALL road dogs of 14 or less, last 14 days: {hw}-{hl} ({pct:.0f}%){flag}")
     # Torvik watch: forward test only (games on/after WATCH_START)
     tw = [r for r in rows if r["date"] >= WATCH_START and r.get("open_line") and r.get("torvik_line") and r.get("mkt_line")]
     if tw:

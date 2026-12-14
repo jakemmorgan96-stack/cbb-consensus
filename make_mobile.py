@@ -34,7 +34,12 @@ def main():
         elif f"{base} (not in avg)" in hdr:
             models.append((f"{base} (not in avg)", short + "*"))
     cards, n_watch, n_bet = [], 0, 0
+    plays = {"A": [], "B": [], "skip": []}
     for r in rows:
+        pl = (r.get("Play") or "").strip()
+        if pl:
+            plays["A" if pl.startswith("A:") else "B" if pl.startswith("B:") else "skip"].append(
+                (r.get("Start") or "", pl.split(": ", 1)[-1], f"{r['Away']} @ {r['Home']}"))
         watch = (r.get("Torvik watch (test)") or "").strip()
         rdog = (r.get("Road-dog test") or "").strip()
         bet_s, bet_t = (r.get("Spread bet?") or "").strip(), (r.get("Total bet?") or "").strip()
@@ -42,7 +47,7 @@ def main():
         n_bet += bool(bet_s) + bool(bet_t)
         edge = num(r.get("Avg spread edge")) or 0
         tedge = num(r.get("Torvik edge")) or 0
-        cls = "card" + (" watch" if watch else "") + (" bet" if bet_s or bet_t else "")
+        cls = "card" + (" watch" if watch else "") + (" bet" if bet_s or bet_t or pl.startswith(("A:", "B:")) else "")
         tags = ""
         if bet_s:
             tags += f'<span class="tag b">SPREAD {e(bet_s)}: {e(r.get("Pick / cover %"))}</span>'
@@ -50,8 +55,15 @@ def main():
             tags += f'<span class="tag b">TOTAL {e(bet_t)}: {e(r.get("Pick / O-U %"))}</span>'
         if watch:
             tags += f'<span class="tag w">Torvik watch: {e(watch)}</span>'
-        if rdog:
-            tags += f'<span class="tag r">Road-dog test: {e(rdog)}</span>'
+        if pl.startswith("A:"):
+            tags += f'<span class="tag pa">PLAY A: {e(pl[3:])}</span>'
+        elif pl.startswith("B:"):
+            tags += f'<span class="tag pb">PLAY B: {e(pl[3:])}</span>'
+        elif pl:
+            tags += f'<span class="tag sk">{e(pl)}</span>'
+        tu = (r.get("Torvik under (test)") or "").strip()
+        if tu:
+            tags += f'<span class="tag r">Torvik under test: {e(tu)}</span>'
         mrows = ""
         for col, short in models:
             base = col.replace(" (not in avg)", "")
@@ -83,6 +95,13 @@ def main():
   <div class="models">{mline}</div>
 </div>""")
 
+    def plist(items):
+        return "".join(f"<div>{e(t)} &nbsp;<b>{e(p)}</b> <span class='s'>{e(m)}</span></div>" for t, p, m in items) or "<div class='s'>none today</div>"
+    plays_html = (f"<div class='plays'><h2>Play A (best bets)</h2>{plist(plays['A'])}"
+                  f"<h2>Play B (smaller stake)</h2>{plist(plays['B'])}"
+                  + (f"<h2>Skip (line moved to the favorite)</h2>{plist(plays['skip'])}" if plays['skip'] else "")
+                  + "<div class='s' style='margin-top:6px'>Road dogs of 14 or less only. A = Torvik and Massey both 1.5+ under the line. "
+                    "B = line has moved toward the dog. Times Pacific.</div></div>")
     page = f"""<!DOCTYPE html><html><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CBB {day:%b %-d}</title>
@@ -94,7 +113,8 @@ def main():
  .top{{display:flex;justify-content:space-between;font-size:12px;color:#777}} .t{{font-weight:600;color:#333}}
  .teams{{font-size:17px;font-weight:600;margin:4px 0 6px}} .at{{color:#999;font-weight:400}}
  .tag{{display:inline-block;font-size:12px;font-weight:600;padding:3px 8px;border-radius:6px;margin:0 4px 6px 0}}
- .tag.w{{background:#fff4d6;color:#7a5600}} .tag.r{{background:#e3edff;color:#1d4ea8}} .tag.b{{background:#dff5e8;color:#11683a}}
+ .tag.w{{background:#fff4d6;color:#7a5600}} .tag.pa{{background:#1f9d55;color:#fff}} .tag.pb{{background:#dff5e8;color:#11683a}} .tag.sk{{background:#f3e3e3;color:#8a2a2a}}
+ .plays{{background:#fff;border-radius:12px;padding:10px 12px;margin-bottom:10px;font-size:14px;line-height:1.5}} .plays h2{{font-size:15px;margin:6px 0 2px}} .plays .s{{color:#888;font-size:12px}} .tag.r{{background:#e3edff;color:#1d4ea8}} .tag.b{{background:#dff5e8;color:#11683a}}
  table{{width:100%;border-collapse:collapse;font-size:14px}} th{{text-align:left;font-size:11px;color:#888;font-weight:500}}
  td{{padding:3px 0;border-top:1px solid #f0f0f0}} td:first-child{{color:#777;width:28%}}
  td.big{{font-weight:700}} small{{color:#999}}
@@ -104,12 +124,13 @@ def main():
  body.showall .card.hidden .hide{{background:#444;color:#fff}}
  .bar{{position:sticky;top:0;background:inherit;padding:6px 0 8px;z-index:2;display:flex;gap:8px}}
  .bar button{{font-size:13px;padding:6px 12px;border-radius:14px;border:1px solid #ccc;background:#fff;color:#333}}
- @media (prefers-color-scheme:dark){{body{{background:#111;color:#eee}}.card{{background:#1d1d1f}}td{{border-color:#2a2a2a}}
+ @media (prefers-color-scheme:dark){{body{{background:#111;color:#eee}}.card,.plays{{background:#1d1d1f}}td{{border-color:#2a2a2a}}
    .t{{color:#ddd}}.tag.w{{background:#3a2e00;color:#ffd666}}.hide,.bar button{{background:#2a2a2c;color:#ddd;border-color:#444}}.tag.b{{background:#0f3321;color:#7ee2a8}}}}
 </style></head><body>
 <h1>CBB · {day:%a %b %-d}</h1>
 <div class="sub">{len(rows)} games · {n_bet} bets · {n_watch} Torvik-watch games (forward test, not bets).<br>
 Yellow edge = Torvik watch · green = bet. Edge in (points) vs market; bold = 3+. Model totals show (+/–) vs the market total. * = not in the average.</div>
+{plays_html}
 <div class="bar"><button id="sh" onclick="document.body.classList.toggle('showall');upd()"></button>
 <button onclick="if(confirm('Unhide all games?')){{hidden.clear();save();apply()}}">Unhide all</button></div>
 {''.join(cards)}
