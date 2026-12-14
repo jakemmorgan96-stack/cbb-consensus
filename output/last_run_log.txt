@@ -36,6 +36,13 @@ Results log: 1655 games graded (2026-11-05 to 2026-12-13)
   Road-dog test (Torvik 3+ off, taking the road underdog; since 2026-11-25): 56-49 (53%)  - needs ~150 bets
     ★ spread 14 or less only (since 2026-11-29): 12-12 (50%)
 
+  PLAYS since 2026-12-15 (road dogs of 14 or less):
+    A (both models 1.5+ under, line not against): no graded games yet   [backtest 39-17, 70%]
+    B (line moved toward the dog):               no graded games yet   [backtest 141-104, 58%]
+    skipped (line moved 2+ to the favorite):      no graded games yet   [backtest 50-57, 47%]
+    Torvik 3+ under the total (tracking):        no graded games yet   [backtest 183-155, 54%]
+    health check, ALL road dogs of 14 or less, last 14 days: 157-137 (53%)
+
   Torvik watch (forward test since 2026-11-14): vs opening line 99-93 (52%), vs morning line 97-95 (51%)  - needs ~150 bets before it means much
 
   Trend - last 7 days (243 games) vs season (1655), own side at 3+ pts / avg miss:
@@ -52,7 +59,6 @@ Results log: 1655 games graded (2026-11-05 to 2026-12-13)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik    using the page fetched earlier in this run
   Bart Torvik      11 games
   Haslametrics   FAILED to load: Page.goto: Timeout 45000ms exceeded.
 Call log:
@@ -62,7 +68,8 @@ Call log:
   Talisman Red     11 games
       Dunkel loader: 3 clicks, 10 cards, last Monday: 14 December | 19:00, stopped: nothing new loaded
   Dunkel           10 games
-  Sasser         not posted yet (usually around midday CT) - re-run this afternoon to add it
+  Sasser            0 games
+      (263 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more Sports Prediction Model Betting Probability Calculator Sports Analytics Platform CBB Predictions Monday, December 14 · Today's games Try New Games No game projections for today C
   Market (ESPN/DK)   11 games
   Kept 11 lines from today's earlier run that are no longer posted (games started/finished)
 
@@ -74,9 +81,9 @@ The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
 8:00 AM  Queens            Sacred Heart      no edge                               no edge               
+4:00 PM  Towson            Howard            no edge                               no edge               
 4:00 PM  Northwestern St.  Tennessee Martin  no edge                               no edge               
 4:00 PM  Stetson           Cincinnati        no edge                               no edge               
-4:00 PM  Towson            Howard            no edge                               no edge               
 4:30 PM  Charleston        Belmont           no edge                               no edge               
 5:30 PM  Winthrop          Wyoming           no edge                               no edge               
 6:00 PM  Denver            Utah Tech         no edge                               no edge               

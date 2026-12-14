@@ -9,7 +9,8 @@
  .top{display:flex;justify-content:space-between;font-size:12px;color:#777} .t{font-weight:600;color:#333}
  .teams{font-size:17px;font-weight:600;margin:4px 0 6px} .at{color:#999;font-weight:400}
  .tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 8px;border-radius:6px;margin:0 4px 6px 0}
- .tag.w{background:#fff4d6;color:#7a5600} .tag.r{background:#e3edff;color:#1d4ea8} .tag.b{background:#dff5e8;color:#11683a}
+ .tag.w{background:#fff4d6;color:#7a5600} .tag.pa{background:#1f9d55;color:#fff} .tag.pb{background:#dff5e8;color:#11683a} .tag.sk{background:#f3e3e3;color:#8a2a2a}
+ .plays{background:#fff;border-radius:12px;padding:10px 12px;margin-bottom:10px;font-size:14px;line-height:1.5} .plays h2{font-size:15px;margin:6px 0 2px} .plays .s{color:#888;font-size:12px} .tag.r{background:#e3edff;color:#1d4ea8} .tag.b{background:#dff5e8;color:#11683a}
  table{width:100%;border-collapse:collapse;font-size:14px} th{text-align:left;font-size:11px;color:#888;font-weight:500}
  td{padding:3px 0;border-top:1px solid #f0f0f0} td:first-child{color:#777;width:28%}
  td.big{font-weight:700} small{color:#999}
@@ -19,12 +20,13 @@
  body.showall .card.hidden .hide{background:#444;color:#fff}
  .bar{position:sticky;top:0;background:inherit;padding:6px 0 8px;z-index:2;display:flex;gap:8px}
  .bar button{font-size:13px;padding:6px 12px;border-radius:14px;border:1px solid #ccc;background:#fff;color:#333}
- @media (prefers-color-scheme:dark){body{background:#111;color:#eee}.card{background:#1d1d1f}td{border-color:#2a2a2a}
+ @media (prefers-color-scheme:dark){body{background:#111;color:#eee}.card,.plays{background:#1d1d1f}td{border-color:#2a2a2a}
    .t{color:#ddd}.tag.w{background:#3a2e00;color:#ffd666}.hide,.bar button{background:#2a2a2c;color:#ddd;border-color:#444}.tag.b{background:#0f3321;color:#7ee2a8}}
 </style></head><body>
 <h1>CBB · Mon Dec 14</h1>
 <div class="sub">11 games · 0 bets · 2 Torvik-watch games (forward test, not bets).<br>
 Yellow edge = Torvik watch · green = bet. Edge in (points) vs market; bold = 3+. Model totals show (+/–) vs the market total. * = not in the average.</div>
+<div class='plays'><h2>Play A (best bets)</h2><div class='s'>none today</div><h2>Play B (smaller stake)</h2><div>4:00 PM &nbsp;<b>Northwestern St. +8.5</b> <span class='s'>Northwestern St. @ Tennessee Martin</span></div><div>6:00 PM &nbsp;<b>Denver +1.5</b> <span class='s'>Denver @ Utah Tech</span></div><h2>Skip (line moved to the favorite)</h2><div>7:00 PM &nbsp;<b>skip Arizona St. (line moved to Oregon St.)</b> <span class='s'>Arizona St. @ Oregon St.</span></div><div class='s' style='margin-top:6px'>Road dogs of 14 or less only. A = Torvik and Massey both 1.5+ under the line. B = line has moved toward the dog. Times Pacific.</div></div>
 <div class="bar"><button id="sh" onclick="document.body.classList.toggle('showall');upd()"></button>
 <button onclick="if(confirm('Unhide all games?')){hidden.clear();save();apply()}">Unhide all</button></div>
 
@@ -36,48 +38,14 @@ Yellow edge = Torvik watch · green = bet. Edge in (points) vs market; bold = 3+
   
   <table>
     <tr><th></th><th>Spread</th><th>Total</th></tr>
-    <tr><td>Market</td><td>Queens -6.5</td><td>166.5</td></tr>
+    <tr><td>Market</td><td>Queens -6.5</td><td>164.5</td></tr>
     <tr><td>Open</td><td>Queens -4.5</td><td>165.5</td></tr>
     <tr><td>Model avg</td><td>Queens -4.3</td><td>169.8</td></tr>
     <tr><td>Torvik lean</td><td class="" colspan="2">Sacred Heart +6.5 <small>(1.3)</small></td></tr>
     <tr><td>Avg lean <small>(weaker)</small></td><td class="">Sacred Heart +6.5 <small>(2.2)</small></td>
-        <td>Over 166.5 <small>(3.3)</small></td></tr>
+        <td>Over 164.5 <small>(5.3)</small></td></tr>
   </table>
-  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Queens -5.2</td><td>168.0 <small>(+1.5)</small></td></tr><tr><td>Massey</td><td>Queens -3.5</td><td>166.5 <small>(+0.0)</small></td></tr><tr><td>Hasla*</td><td>Queens -8.1</td><td>176.3 <small>(+9.8)</small></td></tr><tr><td>Talisman*</td><td>Queens -4.2</td><td>174.8 <small>(+8.3)</small></td></tr><tr><td>Dunkel*</td><td>Queens -15</td><td>153.0 <small>(-13.5)</small></td></tr></table></div>
-</div>
-<div class="card watch" data-id="Northwestern St.@Tennessee Martin">
-  <div class="top"><span class="t">4:00 PM</span>
-    <span class="m">2 models · SD 0.6
-    <button class="hide" onclick="toggle(this)">Hide</button></span></div>
-  <div class="teams">Northwestern St. <span class="at">@</span> Tennessee Martin</div>
-  <span class="tag w">Torvik watch: Northwestern St. +9.5 (opened Tennessee Martin -10.5)</span>
-  <table>
-    <tr><th></th><th>Spread</th><th>Total</th></tr>
-    <tr><td>Market</td><td>Tennessee Martin -9.5</td><td>130.5</td></tr>
-    <tr><td>Open</td><td>Tennessee Martin -10.5</td><td>128.5</td></tr>
-    <tr><td>Model avg</td><td>Tennessee Martin -7</td><td>133.2</td></tr>
-    <tr><td>Torvik lean</td><td class="" colspan="2">Northwestern St. +9.5 <small>(2.1)</small></td></tr>
-    <tr><td>Avg lean <small>(weaker)</small></td><td class="">Northwestern St. +9.5 <small>(2.5)</small></td>
-        <td>Over 130.5 <small>(2.7)</small></td></tr>
-  </table>
-  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Tennessee Martin -7.4</td><td>128.0 <small>(-2.5)</small></td></tr><tr><td>Massey</td><td>Tennessee Martin -6.5</td><td>138.5 <small>(+8.0)</small></td></tr><tr><td>Hasla*</td><td>Tennessee Martin -11.3</td><td>127.4 <small>(-3.1)</small></td></tr><tr><td>Talisman*</td><td>Tennessee Martin -10.2</td><td>133.1 <small>(+2.6)</small></td></tr><tr><td>Dunkel*</td><td>Tennessee Martin -6</td><td>140.0 <small>(+9.5)</small></td></tr></table></div>
-</div>
-<div class="card" data-id="Stetson@Cincinnati">
-  <div class="top"><span class="t">4:00 PM</span>
-    <span class="m">2 models · SD 0.1
-    <button class="hide" onclick="toggle(this)">Hide</button></span></div>
-  <div class="teams">Stetson <span class="at">@</span> Cincinnati</div>
-  
-  <table>
-    <tr><th></th><th>Spread</th><th>Total</th></tr>
-    <tr><td>Market</td><td>Cincinnati -30.5</td><td>147.5</td></tr>
-    <tr><td>Open</td><td>Cincinnati -30.5</td><td>144.5</td></tr>
-    <tr><td>Model avg</td><td>Cincinnati -28.4</td><td>147.2</td></tr>
-    <tr><td>Torvik lean</td><td class="" colspan="2">Stetson +30.5 <small>(2.1)</small></td></tr>
-    <tr><td>Avg lean <small>(weaker)</small></td><td class="">Stetson +30.5 <small>(2.1)</small></td>
-        <td>Under 147.5 <small>(0.3)</small></td></tr>
-  </table>
-  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Cincinnati -28.4</td><td>150.0 <small>(+2.5)</small></td></tr><tr><td>Massey</td><td>Cincinnati -28.5</td><td>146.5 <small>(-1.0)</small></td></tr><tr><td>Hasla*</td><td>Cincinnati -31.3</td><td>151.5 <small>(+4.0)</small></td></tr><tr><td>Talisman*</td><td>Cincinnati -28.1</td><td>145.1 <small>(-2.4)</small></td></tr><tr><td>Dunkel*</td><td>Cincinnati -27</td><td>141.0 <small>(-6.5)</small></td></tr></table></div>
+  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Queens -5.2</td><td>168.0 <small>(+3.5)</small></td></tr><tr><td>Massey</td><td>Queens -3.5</td><td>166.5 <small>(+2.0)</small></td></tr><tr><td>Hasla*</td><td>Queens -8.1</td><td>176.3 <small>(+11.8)</small></td></tr><tr><td>Talisman*</td><td>Queens -4.2</td><td>174.8 <small>(+10.3)</small></td></tr><tr><td>Dunkel*</td><td>Queens -15</td><td>153.0 <small>(-11.5)</small></td></tr></table></div>
 </div>
 <div class="card watch" data-id="Towson@Howard">
   <div class="top"><span class="t">4:00 PM</span>
@@ -87,14 +55,48 @@ Yellow edge = Torvik watch · green = bet. Edge in (points) vs market; bold = 3+
   <span class="tag w">Torvik watch: Howard +1.5 (opened Towson -1.5)</span>
   <table>
     <tr><th></th><th>Spread</th><th>Total</th></tr>
-    <tr><td>Market</td><td>Towson -1.5</td><td>137.5</td></tr>
+    <tr><td>Market</td><td>Towson -1.5</td><td>136.5</td></tr>
     <tr><td>Open</td><td>Towson -1.5</td><td>137.5</td></tr>
     <tr><td>Model avg</td><td>Towson -0.3</td><td>139.3</td></tr>
     <tr><td>Torvik lean</td><td class="big" colspan="2">Howard +1.5 <small>(3.3)</small></td></tr>
     <tr><td>Avg lean <small>(weaker)</small></td><td class="">Howard +1.5 <small>(1.2)</small></td>
-        <td>Over 137.5 <small>(1.8)</small></td></tr>
+        <td>Over 136.5 <small>(2.8)</small></td></tr>
   </table>
-  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Howard -1.8</td><td>134.0 <small>(-3.5)</small></td></tr><tr><td>Massey</td><td>Towson -2.5</td><td>141.5 <small>(+4.0)</small></td></tr><tr><td>Hasla*</td><td>Towson -3.5</td><td>133.3 <small>(-4.2)</small></td></tr><tr><td>Talisman*</td><td>Towson -0.5</td><td>142.3 <small>(+4.8)</small></td></tr><tr><td>Dunkel*</td><td>Towson -5</td><td>141.0 <small>(+3.5)</small></td></tr></table></div>
+  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Howard -1.8</td><td>134.0 <small>(-2.5)</small></td></tr><tr><td>Massey</td><td>Towson -2.5</td><td>141.5 <small>(+5.0)</small></td></tr><tr><td>Hasla*</td><td>Towson -3.5</td><td>133.3 <small>(-3.2)</small></td></tr><tr><td>Talisman*</td><td>Towson -0.5</td><td>142.3 <small>(+5.8)</small></td></tr><tr><td>Dunkel*</td><td>Towson -5</td><td>141.0 <small>(+4.5)</small></td></tr></table></div>
+</div>
+<div class="card watch bet" data-id="Northwestern St.@Tennessee Martin">
+  <div class="top"><span class="t">4:00 PM</span>
+    <span class="m">2 models · SD 0.6
+    <button class="hide" onclick="toggle(this)">Hide</button></span></div>
+  <div class="teams">Northwestern St. <span class="at">@</span> Tennessee Martin</div>
+  <span class="tag w">Torvik watch: Northwestern St. +8.5 (opened Tennessee Martin -10.5)</span><span class="tag pb">PLAY B: Northwestern St. +8.5</span><span class="tag r">Torvik under test: Under 131.5</span>
+  <table>
+    <tr><th></th><th>Spread</th><th>Total</th></tr>
+    <tr><td>Market</td><td>Tennessee Martin -8.5</td><td>131.5</td></tr>
+    <tr><td>Open</td><td>Tennessee Martin -10.5</td><td>128.5</td></tr>
+    <tr><td>Model avg</td><td>Tennessee Martin -7</td><td>133.2</td></tr>
+    <tr><td>Torvik lean</td><td class="" colspan="2">Northwestern St. +8.5 <small>(1.1)</small></td></tr>
+    <tr><td>Avg lean <small>(weaker)</small></td><td class="">Northwestern St. +8.5 <small>(1.5)</small></td>
+        <td>Over 131.5 <small>(1.7)</small></td></tr>
+  </table>
+  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Tennessee Martin -7.4</td><td>128.0 <small>(-3.5)</small></td></tr><tr><td>Massey</td><td>Tennessee Martin -6.5</td><td>138.5 <small>(+7.0)</small></td></tr><tr><td>Hasla*</td><td>Tennessee Martin -11.3</td><td>127.4 <small>(-4.1)</small></td></tr><tr><td>Talisman*</td><td>Tennessee Martin -10.2</td><td>133.1 <small>(+1.6)</small></td></tr><tr><td>Dunkel*</td><td>Tennessee Martin -6</td><td>140.0 <small>(+8.5)</small></td></tr></table></div>
+</div>
+<div class="card" data-id="Stetson@Cincinnati">
+  <div class="top"><span class="t">4:00 PM</span>
+    <span class="m">2 models · SD 0.1
+    <button class="hide" onclick="toggle(this)">Hide</button></span></div>
+  <div class="teams">Stetson <span class="at">@</span> Cincinnati</div>
+  
+  <table>
+    <tr><th></th><th>Spread</th><th>Total</th></tr>
+    <tr><td>Market</td><td>Cincinnati -29.5</td><td>147.5</td></tr>
+    <tr><td>Open</td><td>Cincinnati -30.5</td><td>144.5</td></tr>
+    <tr><td>Model avg</td><td>Cincinnati -28.4</td><td>147.2</td></tr>
+    <tr><td>Torvik lean</td><td class="" colspan="2">Stetson +29.5 <small>(1.1)</small></td></tr>
+    <tr><td>Avg lean <small>(weaker)</small></td><td class="">Stetson +29.5 <small>(1.1)</small></td>
+        <td>Under 147.5 <small>(0.3)</small></td></tr>
+  </table>
+  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Cincinnati -28.4</td><td>150.0 <small>(+2.5)</small></td></tr><tr><td>Massey</td><td>Cincinnati -28.5</td><td>146.5 <small>(-1.0)</small></td></tr><tr><td>Hasla*</td><td>Cincinnati -31.3</td><td>151.5 <small>(+4.0)</small></td></tr><tr><td>Talisman*</td><td>Cincinnati -28.1</td><td>145.1 <small>(-2.4)</small></td></tr><tr><td>Dunkel*</td><td>Cincinnati -27</td><td>141.0 <small>(-6.5)</small></td></tr></table></div>
 </div>
 <div class="card" data-id="Charleston@Belmont">
   <div class="top"><span class="t">4:30 PM</span>
@@ -104,21 +106,21 @@ Yellow edge = Torvik watch · green = bet. Edge in (points) vs market; bold = 3+
   
   <table>
     <tr><th></th><th>Spread</th><th>Total</th></tr>
-    <tr><td>Market</td><td>Charleston -1.5</td><td>154.5</td></tr>
+    <tr><td>Market</td><td>Charleston -1.5</td><td>152.5</td></tr>
     <tr><td>Open</td><td>Belmont -1.5</td><td>155.5</td></tr>
     <tr><td>Model avg</td><td>Belmont -4</td><td>151.2</td></tr>
     <tr><td>Torvik lean</td><td class="big" colspan="2">Belmont +1.5 <small>(5.1)</small></td></tr>
     <tr><td>Avg lean <small>(weaker)</small></td><td class="big">Belmont +1.5 <small>(5.5)</small></td>
-        <td>Under 154.5 <small>(3.3)</small></td></tr>
+        <td>Under 152.5 <small>(1.3)</small></td></tr>
   </table>
-  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Belmont -3.6</td><td>153.0 <small>(-1.5)</small></td></tr><tr><td>Massey</td><td>Belmont -4.5</td><td>152.5 <small>(-2.0)</small></td></tr><tr><td>Hasla*</td><td>Belmont -5.1</td><td>150.9 <small>(-3.6)</small></td></tr><tr><td>Talisman*</td><td>Belmont -4</td><td>148.0 <small>(-6.5)</small></td></tr><tr><td>Dunkel*</td><td>Charleston -21</td><td>147.0 <small>(-7.5)</small></td></tr></table></div>
+  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Belmont -3.6</td><td>153.0 <small>(+0.5)</small></td></tr><tr><td>Massey</td><td>Belmont -4.5</td><td>152.5 <small>(+0.0)</small></td></tr><tr><td>Hasla*</td><td>Belmont -5.1</td><td>150.9 <small>(-1.6)</small></td></tr><tr><td>Talisman*</td><td>Belmont -4</td><td>148.0 <small>(-4.5)</small></td></tr><tr><td>Dunkel*</td><td>Charleston -21</td><td>147.0 <small>(-5.5)</small></td></tr></table></div>
 </div>
 <div class="card" data-id="Winthrop@Wyoming">
   <div class="top"><span class="t">5:30 PM</span>
     <span class="m">2 models · SD 5.9
     <button class="hide" onclick="toggle(this)">Hide</button></span></div>
   <div class="teams">Winthrop <span class="at">@</span> Wyoming</div>
-  
+  <span class="tag r">Torvik under test: Under 162.5</span>
   <table>
     <tr><th></th><th>Spread</th><th>Total</th></tr>
     <tr><td>Market</td><td>Wyoming -22.5</td><td>162.5</td></tr>
@@ -130,12 +132,12 @@ Yellow edge = Torvik watch · green = bet. Edge in (points) vs market; bold = 3+
   </table>
   <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Wyoming -22.8</td><td>159.0 <small>(-3.5)</small></td></tr><tr><td>Massey</td><td>Wyoming -14.5</td><td>161.5 <small>(-1.0)</small></td></tr><tr><td>Hasla*</td><td>Wyoming -24.3</td><td>164.5 <small>(+2.0)</small></td></tr><tr><td>Talisman*</td><td>Wyoming -18.3</td><td>171.3 <small>(+8.8)</small></td></tr><tr><td>Dunkel*</td><td>Wyoming -18</td><td>154.0 <small>(-8.5)</small></td></tr></table></div>
 </div>
-<div class="card" data-id="Denver@Utah Tech">
+<div class="card bet" data-id="Denver@Utah Tech">
   <div class="top"><span class="t">6:00 PM</span>
     <span class="m">2 models · SD 1.8
     <button class="hide" onclick="toggle(this)">Hide</button></span></div>
   <div class="teams">Denver <span class="at">@</span> Utah Tech</div>
-  
+  <span class="tag pb">PLAY B: Denver +1.5</span><span class="tag r">Torvik under test: Under 145.5</span>
   <table>
     <tr><th></th><th>Spread</th><th>Total</th></tr>
     <tr><td>Market</td><td>Utah Tech -1.5</td><td>145.5</td></tr>
@@ -155,11 +157,11 @@ Yellow edge = Torvik watch · green = bet. Edge in (points) vs market; bold = 3+
   
   <table>
     <tr><th></th><th>Spread</th><th>Total</th></tr>
-    <tr><td>Market</td><td>Santa Clara -4.5</td><td>153.5</td></tr>
+    <tr><td>Market</td><td>Santa Clara -3.5</td><td>153.5</td></tr>
     <tr><td>Open</td><td>Santa Clara -4.5</td><td>153.5</td></tr>
     <tr><td>Model avg</td><td>Santa Clara -5.8</td><td>156.9</td></tr>
-    <tr><td>Torvik lean</td><td class="" colspan="2">McNeese +4.5 <small>(0.5)</small></td></tr>
-    <tr><td>Avg lean <small>(weaker)</small></td><td class="">Santa Clara -4.5 <small>(1.3)</small></td>
+    <tr><td>Torvik lean</td><td class="" colspan="2">Santa Clara -3.5 <small>(0.5)</small></td></tr>
+    <tr><td>Avg lean <small>(weaker)</small></td><td class="">Santa Clara -3.5 <small>(2.3)</small></td>
         <td>Over 153.5 <small>(3.4)</small></td></tr>
   </table>
   <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Santa Clara -4</td><td>154.0 <small>(+0.5)</small></td></tr><tr><td>Massey</td><td>Santa Clara -7.5</td><td>155.5 <small>(+2.0)</small></td></tr><tr><td>Hasla*</td><td>Santa Clara -5.4</td><td>154.3 <small>(+0.8)</small></td></tr><tr><td>Talisman*</td><td>Santa Clara -6.2</td><td>161.3 <small>(+7.8)</small></td></tr><tr><td>Dunkel*</td><td>Santa Clara -1</td><td>159.0 <small>(+5.5)</small></td></tr></table></div>
@@ -169,7 +171,7 @@ Yellow edge = Torvik watch · green = bet. Edge in (points) vs market; bold = 3+
     <span class="m">2 models · SD 2.6
     <button class="hide" onclick="toggle(this)">Hide</button></span></div>
   <div class="teams">Cal Baptist <span class="at">@</span> UC Davis</div>
-  
+  <span class="tag r">Torvik under test: Under 142.5</span>
   <table>
     <tr><th></th><th>Spread</th><th>Total</th></tr>
     <tr><td>Market</td><td>UC Davis -2.5</td><td>142.5</td></tr>
@@ -186,7 +188,7 @@ Yellow edge = Torvik watch · green = bet. Edge in (points) vs market; bold = 3+
     <span class="m">2 models · SD 2.8
     <button class="hide" onclick="toggle(this)">Hide</button></span></div>
   <div class="teams">Northern Colorado <span class="at">@</span> Stanford</div>
-  <span class="tag r">Road-dog test: Northern Colorado +21.5</span>
+  <span class="tag r">Torvik under test: Under 140.5</span>
   <table>
     <tr><th></th><th>Spread</th><th>Total</th></tr>
     <tr><td>Market</td><td>Stanford -21.5</td><td>140.5</td></tr>
@@ -203,17 +205,17 @@ Yellow edge = Torvik watch · green = bet. Edge in (points) vs market; bold = 3+
     <span class="m">2 models · SD 3.5
     <button class="hide" onclick="toggle(this)">Hide</button></span></div>
   <div class="teams">Arizona St. <span class="at">@</span> Oregon St.</div>
-  
+  <span class="tag sk">skip Arizona St. (line moved to Oregon St.)</span>
   <table>
     <tr><th></th><th>Spread</th><th>Total</th></tr>
-    <tr><td>Market</td><td>Oregon St. -1.5</td><td>154.5</td></tr>
+    <tr><td>Market</td><td>Oregon St. -1.5</td><td>155.5</td></tr>
     <tr><td>Open</td><td>Arizona St. -1.5</td><td>151.5</td></tr>
     <tr><td>Model avg</td><td>Oregon St. -1</td><td>158.6</td></tr>
     <tr><td>Torvik lean</td><td class="" colspan="2">Oregon St. -1.5 <small>(2.0)</small></td></tr>
     <tr><td>Avg lean <small>(weaker)</small></td><td class="">Arizona St. +1.5 <small>(0.5)</small></td>
-        <td>Over 154.5 <small>(4.1)</small></td></tr>
+        <td>Over 155.5 <small>(3.1)</small></td></tr>
   </table>
-  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Oregon St. -3.5</td><td>153.0 <small>(-1.5)</small></td></tr><tr><td>Massey</td><td>Arizona St. -1.5</td><td>155.5 <small>(+1.0)</small></td></tr><tr><td>Hasla*</td><td>Oregon St. -1.6</td><td>155.2 <small>(+0.7)</small></td></tr><tr><td>Talisman*</td><td>Oregon St. -0.5</td><td>167.3 <small>(+12.8)</small></td></tr><tr><td>Dunkel*</td><td>Arizona St. -3</td><td>147.0 <small>(-7.5)</small></td></tr></table></div>
+  <div class="models"><table class="mt"><tr><th>Model</th><th>Spread</th><th>Total <small>(vs mkt)</small></th></tr><tr><td>Torvik</td><td>Oregon St. -3.5</td><td>153.0 <small>(-2.5)</small></td></tr><tr><td>Massey</td><td>Arizona St. -1.5</td><td>155.5 <small>(+0.0)</small></td></tr><tr><td>Hasla*</td><td>Oregon St. -1.6</td><td>155.2 <small>(-0.3)</small></td></tr><tr><td>Talisman*</td><td>Oregon St. -0.5</td><td>167.3 <small>(+11.8)</small></td></tr><tr><td>Dunkel*</td><td>Arizona St. -3</td><td>147.0 <small>(-8.5)</small></td></tr></table></div>
 </div>
 <script>
 const KEY = "cbb_hidden_20261214";
