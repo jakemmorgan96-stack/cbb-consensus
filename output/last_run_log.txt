@@ -59,7 +59,6 @@ Results log: 1666 games graded (2026-11-05 to 2026-12-14)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik    using the page fetched earlier in this run
   Bart Torvik      35 games
   Haslametrics     35 games
   Massey           36 games
@@ -79,30 +78,30 @@ Start    Away              Home              Spread pick                   Flag 
 2:00 PM  Siena             Monmouth          no edge                               no edge               
 2:00 PM  North Alabama     Morehead St.      no edge                               no edge               
 3:00 PM  Stony Brook       Ohio St.          no edge                               no edge               
+4:00 PM  North Carolina    N.C. State        no edge                               no edge               
 4:00 PM  Iona              Charlotte         no edge                               no edge               
 4:00 PM  Northern Kentucky East Tennessee St no edge                               no edge               
-4:00 PM  North Carolina    N.C. State        no edge                               no edge               
 4:00 PM  Indiana St.       Illinois Chicago  no edge                               no edge               
-4:00 PM  North Carolina Ce High Point        no edge                               no edge               
-4:00 PM  Delaware          Duquesne          no edge                               no edge               
 4:00 PM  Delaware St.      Connecticut       no edge                               no edge               
+4:00 PM  North Carolina Ce High Point        no edge                               no edge               
 4:00 PM  UNC Greensboro    Seton Hall        no edge                               no edge               
-4:00 PM  Central Connectic VCU               no edge                               no edge               
+4:00 PM  Delaware          Duquesne          no edge                               no edge               
 4:00 PM  Youngstown St.    Mississippi       no edge                               no edge               
 4:00 PM  Drexel            Pittsburgh        no edge                               no edge               
-4:00 PM  Campbell          Duke              no edge                               no edge               
+4:00 PM  Central Connectic VCU               no edge                               no edge               
 4:00 PM  UT Rio Grande Val Dayton            no edge                               no edge               
+4:00 PM  Campbell          Duke              no edge                               no edge               
 4:30 PM  East Texas A&M    Central Arkansas  no edge                               no edge               
-4:30 PM  Incarnate Word    Texas Tech        no edge                               no edge               
 4:30 PM  Mississippi Valle Mississippi St.   no edge                               no edge               
+4:30 PM  Incarnate Word    Texas Tech        no edge                               no edge               
 5:00 PM  Middle Tennessee  Auburn            no edge                               no edge               
 5:00 PM  Florida A&M       Saint Louis       no edge                               no edge               
-5:00 PM  Milwaukee         Little Rock       no edge                               no edge               
 5:00 PM  Mount St. Mary's  Creighton         no edge                               no edge               
 5:00 PM  Morgan St.        Maryland          no edge                               no edge               
+5:00 PM  Milwaukee         Little Rock       no edge                               no edge               
 5:00 PM  Jackson St.       Tulsa             no edge                               no edge               
 5:00 PM  UC San Diego      St. Thomas        no edge                               no edge               
 5:00 PM  Drake             Evansville        no edge                               no edge               
-5:30 PM  Pacific           New Mexico St.    no edge                               no edge               
 5:45 PM  Sam Houston St.   Nebraska Omaha    no edge                               no edge               
+6:00 PM  Pacific           New Mexico St.    no edge                               no edge               
 6:00 PM  Weber St.         BYU               no edge                               no edge               
