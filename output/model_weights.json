@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-14",
-  "n": 1655,
+  "updated": "2026-12-15",
+  "n": 1666,
   "method": "cover",
   "spread": {
     "weights": {},
     "bias": {},
     "cap": null,
-    "n": 1654,
+    "n": 1665,
     "baseline_logloss": 0.6931,
-    "cv_logloss": 0.6937,
+    "cv_logloss": 0.693,
     "cv_strong_picks": 0,
     "cv_strong_hit": null
   },
   "total": {
     "weights": {},
     "bias": {
-      "torvik": 0.06,
-      "haslametrics": 2.04,
-      "massey": 0.59,
-      "talismanred": 0.75,
-      "dunkel": -0.2,
-      "sasser": 0.08
+      "torvik": -0.0,
+      "haslametrics": 1.98,
+      "massey": 0.56,
+      "talismanred": 0.72,
+      "dunkel": -0.27,
+      "sasser": 0.04
     },
     "cap": null,
-    "n": 1655,
+    "n": 1666,
     "baseline_logloss": 0.6931,
-    "cv_logloss": 0.6935,
-    "cv_strong_picks": 0,
+    "cv_logloss": 0.6931,
+    "cv_strong_picks": 11,
     "cv_strong_hit": null
   }
 }
