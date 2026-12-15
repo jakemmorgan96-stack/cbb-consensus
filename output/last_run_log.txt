@@ -59,16 +59,16 @@ Results log: 1666 games graded (2026-11-05 to 2026-12-14)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      35 games
+  Bart Torvik       0 games
+      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
   Haslametrics     35 games
   Massey           36 games
   Talisman Red     35 games
       Dunkel loader: 3 clicks, 10 cards, last Tuesday: 15 December | 16:00, stopped: nothing new loaded
-  Dunkel            4 games
-  Sasser            0 games
-      (119 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon CBB Predictions Tuesday, December 15 · Today's games Try New Games No game projections for today Check back when today's slate is available. © 2026 David Sasser Portfolio 
+  Dunkel            5 games
+  Sasser         not posted yet (usually around midday CT) - re-run this afternoon to add it
   Market (ESPN/DK)   35 games
+  Kept 35 lines from today's earlier run that are no longer posted (games started/finished)
 
 35 games -> cbb_consensus_20261215.csv, cbb_consensus_20261215.html
 
@@ -80,9 +80,9 @@ Start    Away              Home              Spread pick                   Flag 
 2:00 PM  Siena             Monmouth          no edge                               no edge               
 2:00 PM  North Alabama     Morehead St.      no edge                               no edge               
 3:00 PM  Stony Brook       Ohio St.          no edge                               no edge               
+4:00 PM  Northern Kentucky East Tennessee St no edge                               no edge               
 4:00 PM  Iona              Charlotte         no edge                               no edge               
 4:00 PM  North Carolina    N.C. State        no edge                               no edge               
-4:00 PM  Northern Kentucky East Tennessee St no edge                               no edge               
 4:00 PM  Indiana St.       Illinois Chicago  no edge                               no edge               
 4:00 PM  North Carolina Ce High Point        no edge                               no edge               
 4:00 PM  Delaware St.      Connecticut       no edge                               no edge               
