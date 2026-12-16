@@ -60,8 +60,8 @@ Results log: 1701 games graded (2026-11-05 to 2026-12-15)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik       0 games
-      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
+  Bart Torvik    using the page fetched earlier in this run
+  Bart Torvik      44 games
   Haslametrics     44 games
   Massey           45 games
   Talisman Red     44 games
@@ -69,7 +69,7 @@ Results log: 1701 games graded (2026-11-05 to 2026-12-15)
   Dunkel           10 games
   Sasser           44 games
   Market (ESPN/DK)   44 games
-  Kept 45 lines from today's earlier run that are no longer posted (games started/finished)
+  Kept 1 lines from today's earlier run that are no longer posted (games started/finished)
 
 44 games -> cbb_consensus_20261216.csv, cbb_consensus_20261216.html
 
@@ -89,20 +89,20 @@ Start    Away              Home              Spread pick                   Flag 
 4:00 PM  Alabama St.       West Florida      no edge                               no edge               
 4:00 PM  Canisius          Syracuse          no edge                               no edge               
 4:00 PM  Miami OH          Bowling Green     no edge                               no edge               
-4:00 PM  Charleston Southe North Florida     no edge                               no edge               
-4:00 PM  Georgia St.       James Madison     no edge                               no edge               
 4:00 PM  Coastal Carolina  Georgia Southern  no edge                               no edge               
-4:00 PM  Northern Arizona  West Virginia     no edge                               no edge               
+4:00 PM  Charleston Southe North Florida     no edge                               no edge               
 4:00 PM  Alcorn St.        Miami FL          no edge                               no edge               
+4:00 PM  Northern Arizona  West Virginia     no edge                               no edge               
 4:00 PM  USC Upstate       Butler            no edge                               no edge               
-4:00 PM  UNC Asheville     Queens            no edge                               no edge               
 4:00 PM  Ohio              Ball St.          no edge                               no edge               
+4:00 PM  Georgia St.       James Madison     no edge                               no edge               
 4:00 PM  Jacksonville      Florida St.       no edge                               no edge               
-4:00 PM  Stetson           Wright St.        no edge                               no edge               
 4:00 PM  Alabama           South Florida     no edge                               no edge               
-4:00 PM  FIU               UCF               no edge                               no edge               
-4:00 PM  Oakland           Toledo            no edge                               no edge               
 4:00 PM  Albany            St. Bonaventure   no edge                               no edge               
+4:00 PM  Oakland           Toledo            no edge                               no edge               
+4:00 PM  Stetson           Wright St.        no edge                               no edge               
+4:00 PM  FIU               UCF               no edge                               no edge               
+4:00 PM  UNC Asheville     Queens            no edge                               no edge               
 4:00 PM  Longwood          Elon              no edge                               no edge               
 4:00 PM  Maryland Eastern  Saint Joseph's    no edge                               no edge               
 4:30 PM  Lipscomb          Western Kentucky  no edge                               no edge               
