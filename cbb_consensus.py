@@ -756,7 +756,8 @@ def play_tier(ml, tl, msl, ol):
     if tl is not None and msl is not None and tl - ml >= 1.5 and msl - ml >= 1.5:
         return "A"
     if moved is not None and moved < 0:
-        return "B"
+        # B- (added Dec 16): Torvik leans 1.5+ toward the favorite: 62-48 (56%) vs 87-58 (60%) otherwise
+        return "B-" if tl is not None and tl - ml <= -1.5 else "B"
     return ""
 WATCH_GAP = (3.0, 5.0)         # Torvik vs opening line, points
 WATCH_MAX_LINE = 20.0          # skip games with a market spread of 20+ (big gaps on huge favorites lose)
@@ -1095,6 +1096,7 @@ def summarize(g: Game, sites: list[str], W: dict | None = None) -> dict:
     # Bet tiers (see play_tier)
     tier = play_tier(row["mkt_line"], row.get("torvik_line"), row.get("massey_line"), row.get("open_line"))
     row["play"] = {"A": f"A: {g.away} {-row['mkt_line']:+g}", "B": f"B: {g.away} {-row['mkt_line']:+g}",
+                   "B-": f"B-: {g.away} {-row['mkt_line']:+g}",
                    "SKIP": f"skip {g.away} (line moved to {g.home})"}.get(tier, "")
     # Totals test: Torvik 3+ under the market total (54% through Dec 13); tracking only
     tt_, mt_ = g.totals.get("torvik"), row.get("mkt_total")
@@ -1493,7 +1495,7 @@ def results_summary(sites: list[str]) -> str:
             f"    ★ spread 14 or less only (since {ROADDOG14_START}): {fmt(w14, l14)}"]
     # Play tiers: forward record from PLAYS_START, plus the 14-day health check on road dogs
     import datetime as _dt
-    tw_ = {"A": [0, 0], "B": [0, 0], "SKIP": [0, 0]}
+    tw_ = {"A": [0, 0], "B": [0, 0], "B-": [0, 0], "SKIP": [0, 0]}
     hw = hl = 0
     cutoff = (_dt.date.fromisoformat(max(r["date"] for r in rows)) - _dt.timedelta(days=13)).isoformat() if rows else ""
     uw = ul = 0
@@ -1514,7 +1516,8 @@ def results_summary(sites: list[str]) -> str:
                     uw += tot < mt; ul += tot > mt
     out += ["", f"  PLAYS since {PLAYS_START} (road dogs of 14 or less):",
             f"    A (both models 1.5+ under, line not against): {fmt(*tw_['A'])}   [backtest 39-17, 70%]",
-            f"    B (line moved toward the dog):               {fmt(*tw_['B'])}   [backtest 141-104, 58%]",
+            f"    B (line moved toward the dog):               {fmt(*tw_['B'])}   [backtest 87-58, 60%]",
+            f"    B- (same, Torvik leans to the favorite):     {fmt(*tw_['B-'])}   [backtest 62-48, 56%]",
             f"    skipped (line moved 2+ to the favorite):      {fmt(*tw_['SKIP'])}   [backtest 50-57, 47%]",
             f"    Torvik 3+ under the total (tracking):        {fmt(uw, ul)}   [backtest 183-155, 54%]"]
     if hw + hl >= 40:
