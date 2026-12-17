@@ -63,6 +63,9 @@ def main():
             tags += f'<span class="tag pb">B- (small): {e(pl[4:])}</span>'
         elif pl:
             tags += f'<span class="tag sk">{e(pl)}</span>'
+        bu = (r.get("Blowout under (test)") or "").strip()
+        if bu:
+            tags += f'<span class="tag r">Blowout under test: {e(bu)}</span>'
         tu = (r.get("Torvik under (test)") or "").strip()
         if tu:
             tags += f'<span class="tag r">Torvik under test: {e(tu)}</span>'

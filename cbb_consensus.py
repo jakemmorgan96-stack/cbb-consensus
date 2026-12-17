@@ -735,7 +735,8 @@ BET_PROB = 0.545          # flag a bet only when the cover / over-under chance i
 WATCH_START = "2026-11-14"     # Torvik watch rule frozen on this date; only later games test it
 ROADDOG_START = "2026-11-25"   # road-dog rule found in data through Nov 24; only later games test it
 ROADDOG14_START = "2026-11-29" # ...and its spread <= 14 part (★), found in data through Nov 27
-PLAYS_START = "2026-12-15"     # play tiers below frozen on Dec 14 (from data through Dec 13); graded from here on
+PLAYS_START = "2026-12-15"
+BLOWOUT_UNDER_START = "2026-12-18"  # totals test frozen Dec 17: under when the spread is 20+     # play tiers below frozen on Dec 14 (from data through Dec 13); graded from here on
 
 
 def play_tier(ml, tl, msl, ol):
@@ -1101,6 +1102,9 @@ def summarize(g: Game, sites: list[str], W: dict | None = None) -> dict:
     # Totals test: Torvik 3+ under the market total (54% through Dec 13); tracking only
     tt_, mt_ = g.totals.get("torvik"), row.get("mkt_total")
     row["torvik_under"] = f"Under {mt_:g}" if tt_ not in (None, "") and mt_ not in (None, "") and mt_ - tt_ >= 3 else ""
+    # Blowout under: spread 20+ -> under (201-156, 56% through Dec 16; positive in both halves)
+    row["blowout_under"] = (f"Under {mt_:g}" if mt_ not in (None, "") and row["mkt_line"] != ""
+                            and abs(row["mkt_line"]) >= 20 else "")
     # Blended prediction from the calibrated weights
     b = blend(g, mk, W or load_weights())
     row.update(b)
@@ -1133,7 +1137,7 @@ def out_columns(sites):
              ("blend_line", "Blended spread"), ("mkt_line", "Market spread"), ("cover_pct", "Pick / cover %"), ("bspread_flag", "Spread bet?"),
              ("blend_total", "Blended total"), ("mkt_total", "Market total"), ("ou_pct", "Pick / O-U %"), ("btotal_flag", "Total bet?"),
              ("cons_line", "Model avg spread"), ("spread_edge", "Avg spread edge"), ("lean", "Avg spread lean"),
-             ("torvik_edge_pts", "Torvik edge"), ("torvik_lean", "Torvik lean"), ("torvik_watch", "Torvik watch (test)"), ("torvik_roaddog", "Road-dog test"), ("play", "Play"), ("torvik_under", "Torvik under (test)"),
+             ("torvik_edge_pts", "Torvik edge"), ("torvik_lean", "Torvik lean"), ("torvik_watch", "Torvik watch (test)"), ("torvik_roaddog", "Road-dog test"), ("play", "Play"), ("blowout_under", "Blowout under (test)"), ("torvik_under", "Torvik under (test)"),
              ("cons_total", "Model avg total"), ("total_edge_pts", "Avg total edge"), ("total_lean", "Avg total lean"),
              ("model_spread_sd", "Model disagreement (SD)"), ("n_models", "# models"),
              ("open_line", "Open spread"), ("open_total", "Open total")]
@@ -1498,7 +1502,7 @@ def results_summary(sites: list[str]) -> str:
     tw_ = {"A": [0, 0], "B": [0, 0], "B-": [0, 0], "SKIP": [0, 0]}
     hw = hl = 0
     cutoff = (_dt.date.fromisoformat(max(r["date"] for r in rows)) - _dt.timedelta(days=13)).isoformat() if rows else ""
-    uw = ul = 0
+    uw = ul = bw = bl = 0
     for r in rows:
         if not (r.get("mkt_line") and r.get("home_score")):
             continue
@@ -1509,6 +1513,10 @@ def results_summary(sites: list[str]) -> str:
             t = play_tier(r["mkt_line"], r.get("torvik_line"), r.get("massey_line"), r.get("open_line"))
             if t and res != 0:
                 tw_[t][0] += res < 0; tw_[t][1] += res > 0
+            if r["date"] >= BLOWOUT_UNDER_START and r.get("mkt_total") and abs(ml) >= 20:
+                tot_ = float(r["home_score"]) + float(r["away_score"]); mt_ = float(r["mkt_total"])
+                if tot_ != mt_:
+                    bw += tot_ < mt_; bl += tot_ > mt_
             if r.get("torvik_total") and r.get("mkt_total"):
                 mt, tt = float(r["mkt_total"]), float(r["torvik_total"])
                 tot = float(r["home_score"]) + float(r["away_score"])
@@ -1519,7 +1527,8 @@ def results_summary(sites: list[str]) -> str:
             f"    B (line moved toward the dog):               {fmt(*tw_['B'])}   [backtest 87-58, 60%]",
             f"    B- (same, Torvik leans to the favorite):     {fmt(*tw_['B-'])}   [backtest 62-48, 56%]",
             f"    skipped (line moved 2+ to the favorite):      {fmt(*tw_['SKIP'])}   [backtest 50-57, 47%]",
-            f"    Torvik 3+ under the total (tracking):        {fmt(uw, ul)}   [backtest 183-155, 54%]"]
+            f"    Torvik 3+ under the total (tracking):        {fmt(uw, ul)}   [backtest 183-155, 54%]",
+            f"    Blowout under, spread 20+ (since {BLOWOUT_UNDER_START}): {fmt(bw, bl)}   [backtest 201-156, 56%]"]
     if hw + hl >= 40:
         pct = 100 * hw / (hw + hl)
         flag = "  <-- below break-even: road-dog edge may be gone, cut or stop B plays" if pct < 52.4 else ""
