@@ -69,7 +69,8 @@ Results log: 1745 games graded (2026-11-05 to 2026-12-16)
       Dunkel loader: 3 clicks, 10 cards, last Thursday: 17 December | 17:30, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           14 games
-  Market (ESPN/DK)   14 games
+  Market (ESPN/DK)   10 games
+  Kept 4 lines from today's earlier run that are no longer posted (games started/finished)
 
 14 games -> cbb_consensus_20261217.csv, cbb_consensus_20261217.html
 
@@ -78,11 +79,7 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-3:00 PM  Illinois St.      Murray St.        no edge                               no edge               
-4:00 PM  Holy Cross        Texas A&M         no edge                               no edge               
 4:00 PM  Coppin St.        Liberty           no edge                               no edge               
-4:00 PM  Manhattan         Wagner            no edge                               no edge               
-4:00 PM  Mount St. Mary's  Nebraska          no edge                               no edge               
 4:30 PM  Middle Tennessee  UAB               no edge                               no edge               
 5:00 PM  Green Bay         North Dakota      no edge                               no edge               
 5:00 PM  Grambling St.     Duke              no edge                               no edge               
@@ -92,3 +89,7 @@ Start    Away              Home              Spread pick                   Flag 
 6:00 PM  Idaho St.         UC Davis          no edge                               no edge               
 6:00 PM  Bethune Cookman   Iowa              no edge                               no edge               
 6:30 PM  Cleveland St.     Oregon St.        no edge                               no edge               
+         Holy Cross        Texas A&M         no edge                               no edge               
+         Illinois St.      Murray St.        no edge                               no edge               
+         Manhattan         Wagner            no edge                               no edge               
+         Mount St. Mary's  Nebraska          no edge                               no edge               
