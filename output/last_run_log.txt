@@ -1,4 +1,3 @@
-  Graded 14 finished games.
 Results log: 1759 games graded (2026-11-05 to 2026-12-17)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
@@ -63,15 +62,15 @@ Results log: 1759 games graded (2026-11-05 to 2026-12-17)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
   Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      32 games
+  Bart Torvik      33 games
   Haslametrics     32 games
   Massey           33 games
   Talisman Red     32 games
-      Dunkel loader: 3 clicks, 10 cards, last Friday: 18 December | 15:00, stopped: nothing new loaded
-  Dunkel            6 games
-  Sasser            0 games
-      (263 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more College Basketball Bets Sports Prediction Model DraftKings Sportsbook Review CBB Predictions Friday, December 18 · Today's games Try New Games No game projections for today Check
-  Market (ESPN/DK)   32 games
+      Dunkel loader: 3 clicks, 10 cards, last Friday: 18 December | 16:00, stopped: nothing new loaded
+  Dunkel            9 games
+  Sasser           26 games
+  Market (ESPN/DK)   31 games
+  Kept 1 lines from today's earlier run that are no longer posted (games started/finished)
 
 32 games -> cbb_consensus_20261218.csv, cbb_consensus_20261218.html
 
@@ -80,7 +79,6 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-9:00 AM  Charlotte         Illinois Chicago  no edge                               no edge               
 11:00 AM Florida Atlantic  Loyola Chicago    no edge                               no edge               
 1:30 PM  Colorado St.      Nevada            no edge                               no edge               
 2:00 PM  Southern Indiana  Vanderbilt        no edge                               no edge               
@@ -92,11 +90,11 @@ Start    Away              Home              Spread pick                   Flag 
 4:00 PM  Northern Colorado Charleston        no edge                               no edge               
 4:00 PM  Campbell          East Carolina     no edge                               no edge               
 4:00 PM  William & Mary    Richmond          no edge                               no edge               
-4:00 PM  Fairleigh Dickins Loyola MD         no edge                               no edge               
-4:00 PM  South Dakota St.  Eastern Kentucky  no edge                               no edge               
 4:00 PM  Georgia St.       Pittsburgh        no edge                               no edge               
-4:00 PM  Drake             Davidson          no edge                               no edge               
+4:00 PM  South Dakota St.  Eastern Kentucky  no edge                               no edge               
+4:00 PM  Fairleigh Dickins Loyola MD         no edge                               no edge               
 4:00 PM  Le Moyne          Saint Peter's     no edge                               no edge               
+4:00 PM  Drake             Davidson          no edge                               no edge               
 4:30 PM  Mississippi Valle Tulane            no edge                               no edge               
 4:30 PM  South Carolina St Wichita St.       no edge                               no edge               
 5:00 PM  Northern Iowa     Southern Illinois no edge                               no edge               
@@ -110,3 +108,4 @@ Start    Away              Home              Spread pick                   Flag 
 6:30 PM  Iowa St.          Missouri St.      no edge                               no edge               
 7:00 PM  Iona              Saint Mary's      no edge                               no edge               
 7:00 PM  New Mexico        UC Irvine         no edge                               no edge               
+7:00 PM  San Jose St.      Stanford          no edge                               no edge               
