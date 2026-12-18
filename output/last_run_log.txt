@@ -69,8 +69,8 @@ Results log: 1759 games graded (2026-11-05 to 2026-12-17)
       Dunkel loader: 3 clicks, 10 cards, last Friday: 18 December | 16:00, stopped: nothing new loaded
   Dunkel            9 games
   Sasser           26 games
-  Market (ESPN/DK)   31 games
-  Kept 1 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)   30 games
+  Kept 2 lines from today's earlier run that are no longer posted (games started/finished)
 
 32 games -> cbb_consensus_20261218.csv, cbb_consensus_20261218.html
 
@@ -79,21 +79,20 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-11:00 AM Florida Atlantic  Loyola Chicago    no edge                               no edge               
 1:30 PM  Colorado St.      Nevada            no edge                               no edge               
 2:00 PM  Southern Indiana  Vanderbilt        no edge                               no edge               
 2:30 PM  Missouri          Indiana           no edge                               no edge               
 3:00 PM  Grand Canyon      Florida           no edge                               no edge               
 3:30 PM  Binghamton        Niagara           no edge                               no edge               
 3:30 PM  New Haven         Stony Brook       no edge                               no edge               
+4:00 PM  Fairleigh Dickins Loyola MD         no edge                               no edge               
 4:00 PM  SIUE              Valparaiso        no edge                               no edge               
 4:00 PM  Northern Colorado Charleston        no edge                               no edge               
 4:00 PM  Campbell          East Carolina     no edge                               no edge               
-4:00 PM  William & Mary    Richmond          no edge                               no edge               
-4:00 PM  Georgia St.       Pittsburgh        no edge                               no edge               
-4:00 PM  South Dakota St.  Eastern Kentucky  no edge                               no edge               
-4:00 PM  Fairleigh Dickins Loyola MD         no edge                               no edge               
 4:00 PM  Le Moyne          Saint Peter's     no edge                               no edge               
+4:00 PM  Georgia St.       Pittsburgh        no edge                               no edge               
+4:00 PM  William & Mary    Richmond          no edge                               no edge               
+4:00 PM  South Dakota St.  Eastern Kentucky  no edge                               no edge               
 4:00 PM  Drake             Davidson          no edge                               no edge               
 4:30 PM  Mississippi Valle Tulane            no edge                               no edge               
 4:30 PM  South Carolina St Wichita St.       no edge                               no edge               
@@ -109,3 +108,4 @@ Start    Away              Home              Spread pick                   Flag 
 7:00 PM  Iona              Saint Mary's      no edge                               no edge               
 7:00 PM  New Mexico        UC Irvine         no edge                               no edge               
 7:00 PM  San Jose St.      Stanford          no edge                               no edge               
+8:00 PM  Southern          Pacific           no edge                               no edge               
