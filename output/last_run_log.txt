@@ -68,8 +68,8 @@ Results log: 1791 games graded (2026-11-05 to 2026-12-18)
       Dunkel loader: 3 clicks, 10 cards, last Saturday: 19 December | 10:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           67 games
-  Market (ESPN/DK)   21 games
-  Kept 62 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)   12 games
+  Kept 71 lines from today's earlier run that are no longer posted (games started/finished)
 
 83 games -> cbb_consensus_20261219.csv, cbb_consensus_20261219.html
 
@@ -78,15 +78,6 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-2:30 PM  Old Dominion      South Alabama     no edge                               no edge               
-2:30 PM  Stephen F. Austin UT Rio Grande Val no edge                               no edge               
-2:30 PM  Colorado          Purdue            no edge                               no edge               
-3:00 PM  Dayton            Liberty           no edge                               no edge               
-3:00 PM  San Francisco     George Washington no edge                               no edge               
-3:00 PM  Southeastern Loui East Texas A&M    no edge                               no edge               
-3:00 PM  North Florida     UT Arlington      no edge                               no edge               
-3:30 PM  Arkansas          Arizona           no edge                               no edge               
-3:30 PM  Xavier            Marquette         no edge                               no edge               
 4:00 PM  N.C. State        Mississippi       no edge                               no edge               
 4:00 PM  Sam Houston St.   Utah              no edge                               no edge               
 4:30 PM  Washington St.    Seattle           no edge                               no edge               
@@ -100,6 +91,7 @@ Start    Away              Home              Spread pick                   Flag 
 7:00 PM  BYU               San Diego St.     no edge                               no edge               
 7:00 PM  Baylor            Washington        no edge                               no edge               
          Tennessee Tech    The Citadel       no edge                               no edge               
+         Old Dominion      South Alabama     no edge                               no edge               
          Eastern Illinois  Northern Illinois no edge                               no edge               
          Murray St.        Indiana St.       no edge                               no edge               
          Syracuse          Providence        no edge                               no edge               
@@ -107,4 +99,12 @@ Start    Away              Home              Spread pick                   Flag 
          Alabama A&M       Tennessee St.     no edge                               no edge               
          Lamar             Texas A&M Corpus  no edge                               no edge               
          Chicago St.       South Dakota      no edge                               no edge               
+         Arizona           Arkansas          no edge                               no edge               
          Virginia Tech     UCF               no edge                               no edge               
+         Ball St.          Miami OH          no edge                               no edge               
+         Xavier            Marquette         no edge                               no edge               
+         Nicholls          Incarnate Word    no edge                               no edge               
+         Wofford           Samford           no edge                               no edge               
+         Quinnipiac        UCLA              no edge                               no edge               
+         Western Carolina  Furman            no edge                               no edge               
+         Stephen F. Austin UT Rio Grande Val no edge                               no edge               
