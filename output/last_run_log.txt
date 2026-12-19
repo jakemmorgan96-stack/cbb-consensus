@@ -1,4 +1,3 @@
-  Graded 32 finished games.
 Results log: 1791 games graded (2026-11-05 to 2026-12-18)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
@@ -62,15 +61,14 @@ Results log: 1791 games graded (2026-11-05 to 2026-12-18)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only); best test hit rate 49%
 
-  Bart Torvik       0 games
-      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
+  Bart Torvik      83 games (from manual/torvik_20261219.csv)
   Haslametrics     83 games
   Massey           84 games
   Talisman Red     83 games
       Dunkel loader: 3 clicks, 10 cards, last Saturday: 19 December | 09:00, stopped: nothing new loaded
   Dunkel            3 games
   Sasser            0 games
-      (186 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon CBB Predictions Saturday, December 19 · Today's games Try New Games No game projections for today Check back when today's slate is available. © 2026 David Sasser Portfolio College Basketball B
+      (263 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more College Basketball Bets Sports Prediction Model DraftKings Sportsbook Review CBB Predictions Saturday, December 19 · Today's games Try New Games No game projections for today Che
   Market (ESPN/DK)   83 games
 
 83 games -> cbb_consensus_20261219.csv, cbb_consensus_20261219.html
@@ -82,31 +80,31 @@ The model-average and Torvik columns in the sheet are still there for tracking.
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
 9:00 AM  Syracuse          Providence        no edge                               no edge               
 9:00 AM  Chicago St.       South Dakota      no edge                               no edge               
-9:00 AM  Mercyhurst        St. Bonaventure   no edge                               no edge               
 9:00 AM  Seton Hall        Georgetown        no edge                               no edge               
+9:00 AM  Mercyhurst        St. Bonaventure   no edge                               no edge               
 9:00 AM  Kansas            Ohio St.          no edge                               no edge               
-10:00 AM Murray St.        Indiana St.       no edge                               no edge               
 10:00 AM Tennessee Tech    The Citadel       no edge                               no edge               
+10:00 AM Murray St.        Indiana St.       no edge                               no edge               
 10:00 AM Stonehill         Massachusetts     no edge                               no edge               
 10:00 AM Ball St.          Miami OH          no edge                               no edge               
 10:00 AM Monmouth          Penn              no edge                               no edge               
 10:00 AM South Carolina    Maryland          no edge                               no edge               
 10:00 AM Rhode Island      Northeastern      no edge                               no edge               
 10:30 AM Eastern Michigan  Louisville        no edge                               no edge               
-11:00 AM Bowling Green     Akron             no edge                               no edge               
-11:00 AM Presbyterian      Navy              no edge                               no edge               
 11:00 AM Wright St.        Temple            no edge                               no edge               
-11:00 AM Maryland Eastern  Hampton           no edge                               no edge               
-11:00 AM Kennesaw St.      South Florida     no edge                               no edge               
-11:00 AM Buffalo           Ohio              no edge                               no edge               
+11:00 AM Bowling Green     Akron             no edge                               no edge               
 11:00 AM Radford           UNC Wilmington    no edge                               no edge               
-11:00 AM Coppin St.        Saint Joseph's    no edge                               no edge               
-11:00 AM West Florida      West Georgia      no edge                               no edge               
 11:00 AM Abilene Christian Stetson           no edge                               no edge               
+11:00 AM West Florida      West Georgia      no edge                               no edge               
+11:00 AM Buffalo           Ohio              no edge                               no edge               
+11:00 AM Presbyterian      Navy              no edge                               no edge               
+11:00 AM Coppin St.        Saint Joseph's    no edge                               no edge               
 11:00 AM Mercer            Chattanooga       no edge                               no edge               
+11:00 AM Kennesaw St.      South Florida     no edge                               no edge               
 11:00 AM Tarleton St.      Florida Gulf Coas no edge                               no edge               
+11:00 AM Maryland Eastern  Hampton           no edge                               no edge               
 11:30 AM Lafayette         Penn St.          no edge                               no edge               
 11:30 AM Texas Southern    Texas St.         no edge                               no edge               
 11:30 AM North Carolina    Kentucky          no edge                               no edge               
+12:00 PM Georgia Southern  Arkansas St.      no edge                               no edge               
 12:00 PM Rice              Denver            no edge                               no edge               
-12:00 PM VCU               Mississippi St.   no edge                               no edge               
