@@ -68,8 +68,8 @@ Results log: 1791 games graded (2026-11-05 to 2026-12-18)
       Dunkel loader: 3 clicks, 10 cards, last Saturday: 19 December | 10:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           67 games
-  Market (ESPN/DK)   78 games
-  Kept 5 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)   71 games
+  Kept 12 lines from today's earlier run that are no longer posted (games started/finished)
 
 83 games -> cbb_consensus_20261219.csv, cbb_consensus_20261219.html
 
@@ -78,13 +78,6 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-10:00 AM Tennessee Tech    The Citadel       no edge                               no edge               
-10:00 AM Murray St.        Indiana St.       no edge                               no edge               
-10:00 AM Ball St.          Miami OH          no edge                               no edge               
-10:00 AM Stonehill         Massachusetts     no edge                               no edge               
-10:00 AM Rhode Island      Northeastern      no edge                               no edge               
-10:00 AM South Carolina    Maryland          no edge                               no edge               
-10:00 AM Monmouth          Penn              no edge                               no edge               
 10:30 AM Eastern Michigan  Louisville        no edge                               no edge               
 11:00 AM Presbyterian      Navy              no edge                               no edge               
 11:00 AM Wright St.        Temple            no edge                               no edge               
@@ -108,3 +101,10 @@ Start    Away              Home              Spread pick                   Flag 
 12:00 PM Morgan St.        Longwood          no edge                               no edge               
 12:00 PM Butler            Georgia Tech      no edge                               no edge               
 12:00 PM Lindenwood        Kansas City       no edge                               no edge               
+12:00 PM Bellarmine        Austin Peay       no edge                               no edge               
+12:00 PM James Madison     Southern Miss     no edge                               no edge               
+12:30 PM Alabama A&M       Tennessee St.     no edge                               no edge               
+12:30 PM Towson            George Mason      no edge                               no edge               
+12:30 PM SMU               UNLV              no edge                               no edge               
+12:45 PM West Virginia     Wake Forest       no edge                               no edge               
+1:00 PM  Appalachian St.   Louisiana Tech    no edge                               no edge               
