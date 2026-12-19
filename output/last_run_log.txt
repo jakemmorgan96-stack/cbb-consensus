@@ -68,8 +68,8 @@ Results log: 1791 games graded (2026-11-05 to 2026-12-18)
       Dunkel loader: 3 clicks, 10 cards, last Saturday: 19 December | 10:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           67 games
-  Market (ESPN/DK)   71 games
-  Kept 12 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)   55 games
+  Kept 28 lines from today's earlier run that are no longer posted (games started/finished)
 
 83 games -> cbb_consensus_20261219.csv, cbb_consensus_20261219.html
 
@@ -78,33 +78,33 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-10:30 AM Eastern Michigan  Louisville        no edge                               no edge               
-11:00 AM Presbyterian      Navy              no edge                               no edge               
-11:00 AM Wright St.        Temple            no edge                               no edge               
-11:00 AM Bowling Green     Akron             no edge                               no edge               
-11:00 AM Radford           UNC Wilmington    no edge                               no edge               
-11:00 AM Abilene Christian Stetson           no edge                               no edge               
-11:00 AM Buffalo           Ohio              no edge                               no edge               
-11:00 AM West Florida      West Georgia      no edge                               no edge               
-11:00 AM Tarleton St.      Florida Gulf Coas no edge                               no edge               
-11:00 AM Coppin St.        Saint Joseph's    no edge                               no edge               
-11:00 AM Kennesaw St.      South Florida     no edge                               no edge               
-11:00 AM Mercer            Chattanooga       no edge                               no edge               
-11:00 AM Maryland Eastern  Hampton           no edge                               no edge               
-11:30 AM Texas Southern    Texas St.         no edge                               no edge               
-11:30 AM Lafayette         Penn St.          no edge                               no edge               
-11:30 AM North Carolina    Kentucky          no edge                               no edge               
 12:00 PM Eastern Illinois  Northern Illinois no edge                               no edge               
-12:00 PM Georgia Southern  Arkansas St.      no edge                               no edge               
 12:00 PM Rice              Denver            no edge                               no edge               
-12:00 PM VCU               Mississippi St.   no edge                               no edge               
+12:00 PM Georgia Tech      Butler            no edge                               no edge               
 12:00 PM Morgan St.        Longwood          no edge                               no edge               
-12:00 PM Butler            Georgia Tech      no edge                               no edge               
-12:00 PM Lindenwood        Kansas City       no edge                               no edge               
+12:00 PM Georgia Southern  Arkansas St.      no edge                               no edge               
+12:00 PM VCU               Mississippi St.   no edge                               no edge               
 12:00 PM Bellarmine        Austin Peay       no edge                               no edge               
+12:00 PM Lindenwood        Kansas City       no edge                               no edge               
 12:00 PM James Madison     Southern Miss     no edge                               no edge               
 12:30 PM Alabama A&M       Tennessee St.     no edge                               no edge               
 12:30 PM Towson            George Mason      no edge                               no edge               
 12:30 PM SMU               UNLV              no edge                               no edge               
 12:45 PM West Virginia     Wake Forest       no edge                               no edge               
 1:00 PM  Appalachian St.   Louisiana Tech    no edge                               no edge               
+1:00 PM  Western Carolina  Furman            no edge                               no edge               
+1:00 PM  Wisconsin         Auburn            no edge                               no edge               
+1:00 PM  Queens            North Alabama     no edge                               no edge               
+1:00 PM  Albany            Drexel            no edge                               no edge               
+1:00 PM  UNC Greensboro    East Tennessee St no edge                               no edge               
+1:00 PM  Marshall          Louisiana         no edge                               no edge               
+1:30 PM  Lamar             Texas A&M Corpus  no edge                               no edge               
+1:30 PM  Virginia Tech     UCF               no edge                               no edge               
+1:30 PM  Quinnipiac        UCLA              no edge                               no edge               
+1:30 PM  Coastal Carolina  Troy              no edge                               no edge               
+1:30 PM  Sacramento St.    Fresno St.        no edge                               no edge               
+1:30 PM  New Orleans       Houston Christian no edge                               no edge               
+1:30 PM  Jacksonville      USC               no edge                               no edge               
+1:30 PM  McNeese           Northwestern St.  no edge                               no edge               
+1:30 PM  Morehead St.      UNC Asheville     no edge                               no edge               
+2:00 PM  Nicholls          Incarnate Word    no edge                               no edge               
