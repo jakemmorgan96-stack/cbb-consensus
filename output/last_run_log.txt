@@ -1,4 +1,3 @@
-  Graded 83 finished games.
 Results log: 1874 games graded (2026-11-05 to 2026-12-19)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
@@ -62,15 +61,16 @@ Results log: 1874 games graded (2026-11-05 to 2026-12-19)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only); best test hit rate 49%
 
-  Bart Torvik      33 games
+  Bart Torvik       0 games
+      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
   Haslametrics     33 games
   Massey           33 games
   Talisman Red     33 games
-      Dunkel loader: 3 clicks, 10 cards, last Sunday: 20 December | 10:00, stopped: nothing new loaded
-  Dunkel            5 games
-  Sasser            0 games
-      (263 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more College Basketball Bets Sports Prediction Model DraftKings Sportsbook Review CBB Predictions Sunday, December 20 · Today's games Try New Games No game projections for today Check
-  Market (ESPN/DK)   33 games
+      Dunkel loader: 3 clicks, 10 cards, last Sunday: 20 December | 11:00, stopped: nothing new loaded
+  Dunkel           10 games
+  Sasser           26 games
+  Market (ESPN/DK)   25 games
+  Kept 41 lines from today's earlier run that are no longer posted (games started/finished)
 
 33 games -> cbb_consensus_20261220.csv, cbb_consensus_20261220.html
 
@@ -79,20 +79,12 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-9:00 AM  Army              Rutgers           no edge                               no edge               
-9:00 AM  Siena             Colgate           no edge                               no edge               
-9:00 AM  New Haven         Boston College    no edge                               no edge               
-10:00 AM Northwestern      Oklahoma St.      no edge                               no edge               
-10:00 AM Boston University UMass Lowell      no edge                               no edge               
-10:00 AM Manhattan         New Hampshire     no edge                               no edge               
-10:00 AM Houston           Florida St.       no edge                               no edge               
-10:00 AM Delaware          Bryant            no edge                               no edge               
 11:00 AM Sacred Heart      Dartmouth         no edge                               no edge               
 11:00 AM Vermont           Robert Morris     no edge                               no edge               
-11:00 AM Alcorn St.        Minnesota         no edge                               no edge               
 11:00 AM Central Connectic Fordham           no edge                               no edge               
-11:00 AM Gardner Webb      Georgia           no edge                               no edge               
 11:00 AM Niagara           Duquesne          no edge                               no edge               
+11:00 AM Alcorn St.        Minnesota         no edge                               no edge               
+11:00 AM Gardner Webb      Georgia           no edge                               no edge               
 11:00 AM Lehigh            FIU               no edge                               no edge               
 11:00 AM Idaho St.         North Dakota St.  no edge                               no edge               
 12:00 PM Jackson St.       Saint Louis       no edge                               no edge               
@@ -106,6 +98,14 @@ Start    Away              Home              Spread pick                   Flag 
 2:00 PM  Utah Tech         Cal St. Fullerton no edge                               no edge               
 3:00 PM  North Dakota      Montana St.       no edge                               no edge               
 3:00 PM  Colorado St.      Florida Atlantic  no edge                               no edge               
-4:00 PM  San Diego         Arizona St.       no edge                               no edge               
 4:00 PM  Nebraska Omaha    Kent St.          no edge                               no edge               
+4:00 PM  San Diego         Arizona St.       no edge                               no edge               
 4:30 PM  Illinois          Missouri          no edge                               no edge               
+5:30 PM  Nevada            Loyola Chicago    no edge                               no edge               
+6:00 PM  Howard            UTEP              no edge                               no edge               
+7:00 PM  UC Irvine         Hawaii            no edge                               no edge               
+         Boston University UMass Lowell      no edge                               no edge               
+         Siena             Colgate           no edge                               no edge               
+         Northwestern      Oklahoma St.      no edge                               no edge               
+         Manhattan         New Hampshire     no edge                               no edge               
+         Houston           Florida St.       no edge                               no edge               
