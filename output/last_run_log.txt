@@ -61,16 +61,16 @@ Results log: 1874 games graded (2026-11-05 to 2026-12-19)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only); best test hit rate 49%
 
-  Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      34 games
+  Bart Torvik       0 games
+      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
   Haslametrics     33 games
   Massey           33 games
   Talisman Red     33 games
       Dunkel loader: 3 clicks, 10 cards, last Sunday: 20 December | 11:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           26 games
-  Market (ESPN/DK)   17 games
-  Kept 16 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)   14 games
+  Kept 52 lines from today's earlier run that are no longer posted (games started/finished)
 
 33 games -> cbb_consensus_20261220.csv, cbb_consensus_20261220.html
 
@@ -79,9 +79,6 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-12:00 PM Jackson St.       Saint Louis       no edge                               no edge               
-12:00 PM Southern          California        no edge                               no edge               
-12:00 PM Connecticut       Virginia          no edge                               no edge               
 1:00 PM  Marist            Tennessee         no edge                               no edge               
 1:00 PM  Northern Kentucky Harvard           no edge                               no edge               
 1:00 PM  Bethune Cookman   North Texas       no edge                               no edge               
@@ -100,7 +97,10 @@ Start    Away              Home              Spread pick                   Flag 
          Sacred Heart      Dartmouth         no edge                               no edge               
          Vermont           Robert Morris     no edge                               no edge               
          Siena             Colgate           no edge                               no edge               
+         Jackson St.       Saint Louis       no edge                               no edge               
+         Southern          California        no edge                               no edge               
          Central Connectic Fordham           no edge                               no edge               
+         Connecticut       Virginia          no edge                               no edge               
          Northwestern      Oklahoma St.      no edge                               no edge               
          Niagara           Duquesne          no edge                               no edge               
          Manhattan         New Hampshire     no edge                               no edge               
