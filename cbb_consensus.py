@@ -762,8 +762,8 @@ def play_tier(ml, tl, msl, ol):
         # Nov and Dec, vs 100-63 (61%) when neither does. Graded from Dec 22.
         if (tl is not None and tl - ml >= 1.5) != (msl is not None and msl - ml >= 1.5):
             return ""
-        # B- (added Dec 16): Torvik leans 1.5+ toward the favorite
-        return "B-" if tl is not None and tl - ml <= -1.5 else "B"
+        # B- (Torvik leans 1.5+ to the favorite) merged into B on Dec 21: 49-28 vs 51-35, no real difference
+        return "B"
     return ""
 WATCH_GAP = (3.0, 5.0)         # Torvik vs opening line, points
 WATCH_MAX_LINE = 20.0          # skip games with a market spread of 20+ (big gaps on huge favorites lose)
@@ -1621,7 +1621,7 @@ def results_summary(sites: list[str]) -> str:
                     uw += tot < mt; ul += tot > mt
     out += ["", f"  PLAYS since {PLAYS_START} (road dogs of 14 or less):",
             f"    A (both models 1.5+ under, line not against): {fmt(*tw_['A'])}   [backtest 39-17, 70%]",
-            f"    B (line moved toward the dog):               {fmt(*tw_['B'])}   [from Dec 22: neither model leans dog; backtest 51-35, 59%]",
+            f"    B (line moved toward the dog):               {fmt(*tw_['B'])}   [from Dec 22: neither model leans dog, B- merged in; backtest 100-63, 61%]",
             f"    B- (same, Torvik leans to the favorite):     {fmt(*tw_['B-'])}   [backtest 49-28, 64% with Dec 22 rule]",
             f"    skipped (line moved 2+ to the favorite):      {fmt(*tw_['SKIP'])}   [backtest 50-57, 47%]",
             f"    late adds (line moved into a play after the morning): {fmt(*tw_.get('ADD', [0, 0]))}",

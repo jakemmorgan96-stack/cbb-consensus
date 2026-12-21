@@ -22,9 +22,8 @@ OUT = ROOT / "output"
 SYSTEM = [
     ("A", "Road dog of 14 or less; Torvik AND Massey both 1.5+ pts on the dog; line hasn't moved 2+ to the favorite",
      "46-20 (70%)"),
-    ("B", "Road dog of 14 or less; line has moved toward the dog since it opened; neither model leans dog",
-     "51-35 (59%)"),
-    ("B-", "Same as B, but Torvik leans 1.5+ to the favorite. Smallest stake", "49-28 (64%)"),
+    ("B", "Road dog of 14 or less; line has moved toward the dog since it opened; no single model leans dog "
+     "(old B- merged in). Smaller stake than A", "100-63 (61%)"),
     ("Short dog", "Test: road dog of 3 or less, line not moved toward the favorite. Tracking, not a bet yet",
      "101-58 (64%)"),
     ("Late add", "Not a play in the morning; line moved into a play later in the day", "new"),
@@ -78,7 +77,7 @@ def last7(day: dt.date) -> dict:
             pts = e["pts"] if e["tier"] != "SKIP" else (-ml if e["dog"] == r["away"] else ml)
             m = sc[e["dog"]] - sc[opp] + pts
             if m:
-                tier = name or {"SKIP": "Skip"}.get(e["tier"], e["tier"])
+                tier = name or {"SKIP": "Skip", "B-": "B"}.get(e["tier"], e["tier"])
                 b = rec.setdefault(tier, [0, 0]); b[0] += m > 0; b[1] += m < 0
     return rec
 
@@ -111,6 +110,7 @@ def main(argv=None):
                 tier, txt = "Skip", pl[5:].split(" (line moved")[0]
             else:
                 tier, txt = pl.split(": ", 1)
+                tier = "B" if tier == "B-" else tier
             plays.append((tier, txt, r))
         elif sd:
             plays.append(("Short dog", sd, r))
