@@ -329,6 +329,18 @@
    "dog": "New Orleans",
    "pts": 1.5,
    "at": "8:42 AM AZ"
+  },
+  "Lamar|UT Rio Grande Valley": {
+   "tier": "B",
+   "dog": "Lamar",
+   "pts": 1.5,
+   "at": "1:01 PM AZ"
+  },
+  "UNC Asheville|UAB": {
+   "tier": "B",
+   "dog": "UNC Asheville",
+   "pts": 10.5,
+   "at": "1:01 PM AZ"
   }
  }
 }

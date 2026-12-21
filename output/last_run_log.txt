@@ -38,11 +38,14 @@ Results log: 1907 games graded (2026-11-05 to 2026-12-20)
 
   PLAYS since 2026-12-15 (road dogs of 14 or less):
     A (both models 1.5+ under, line not against): 7-3 (70%)   [backtest 39-17, 70%]
-    B (line moved toward the dog):               11-14 (44%)   [backtest 87-58, 60%]
-    B- (same, Torvik leans to the favorite):     5-2 (71%)   [backtest 62-48, 56%]
+    B (line moved toward the dog):               11-14 (44%)   [from Dec 22: neither model leans dog, B- merged in; backtest 100-63, 61%]
+    B- (old label, through Dec 21):              5-2 (71%)
+      B with Torvik leaning favorite (old B-, tracked inside B): 7-4 (64%)   [backtest 49-28, 64%; split back out if it stays clearly ahead by mid-Jan]
     skipped (line moved 2+ to the favorite):      3-8 (27%)   [backtest 50-57, 47%]
     late adds (line moved into a play after the morning): no graded games yet
+    Short-dog test, road dog 3 or less, line not against (since 2026-12-22): no graded games yet   [backtest 101-58, 64%]
     Torvik 3+ under the total (tracking):        31-41 (43%)   [backtest 183-155, 54%]
+    Consensus under, 3+ of 4 models 2+ under (since 2026-12-22): no graded games yet   [backtest 153-123, 55%]
     Blowout under, spread 20+ (since 2026-12-18): 9-9 (50%)   [backtest 201-156, 56%]
     health check, ALL road dogs of 14 or less, last 14 days: 121-109 (53%)
 
@@ -70,9 +73,9 @@ Results log: 1907 games graded (2026-11-05 to 2026-12-20)
       Dunkel loader: 3 clicks, 10 cards, last Monday: 21 December | 12:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           41 games
-  Market (ESPN/DK)   46 games
-  Kept 48 lines from today's earlier run that are no longer posted (games started/finished)
-  Plays locked at the morning run; late adds (line moved into a play): 1
+  Market (ESPN/DK)   40 games
+  Kept 54 lines from today's earlier run that are no longer posted (games started/finished)
+  Plays locked at the morning run; late adds (line moved into a play): 3
 
 48 games -> cbb_consensus_20261221.csv, cbb_consensus_20261221.html
 
@@ -81,16 +84,10 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-9:00 AM  New Orleans       Incarnate Word    no edge                               no edge               
-10:00 AM USC Upstate       Miami FL          no edge                               no edge               
-11:00 AM Appalachian St.   Grambling St.     no edge                               no edge               
-11:00 AM North Florida     Texas A&M         no edge                               no edge               
-11:00 AM Le Moyne          Notre Dame        no edge                               no edge               
-11:00 AM Merrimack         Maine             no edge                               no edge               
-12:00 PM Illinois Chicago  Missouri St.      no edge                               no edge               
 12:00 PM Eastern Kentucky  Air Force         no edge                               no edge               
-12:00 PM SIUE              Kansas City       no edge                               no edge               
+12:00 PM Illinois Chicago  Missouri St.      no edge                               no edge               
 12:00 PM UNC Asheville     UAB               no edge                               no edge               
+12:00 PM SIUE              Kansas City       no edge                               no edge               
 1:00 PM  Detroit Mercy     Michigan          no edge                               no edge               
 1:00 PM  Tulsa             San Francisco     no edge                               no edge               
 2:00 PM  Milwaukee         Vanderbilt        no edge                               no edge               
@@ -102,12 +99,18 @@ Start    Away              Home              Spread pick                   Flag 
 4:00 PM  Quinnipiac        Pepperdine        no edge                               no edge               
 4:00 PM  Alabama           Iowa              no edge                               no edge               
 4:00 PM  West Florida      North Alabama     no edge                               no edge               
-4:00 PM  Abilene Christian Florida Gulf Coas no edge                               no edge               
 4:00 PM  Cleveland St.     Pittsburgh        no edge                               no edge               
 4:00 PM  Jacksonville St.  Wichita St.       no edge                               no edge               
-4:00 PM  Florida A&M       Florida           no edge                               no edge               
+4:00 PM  Abilene Christian Florida Gulf Coas no edge                               no edge               
 4:00 PM  Loyola MD         High Point        no edge                               no edge               
 4:00 PM  Bucknell          Hofstra           no edge                               no edge               
-4:00 PM  Tarleton St.      Stetson           no edge                               no edge               
+4:00 PM  Lafayette         Richmond          no edge                               no edge               
+4:00 PM  Florida A&M       Florida           no edge                               no edge               
 4:00 PM  South Carolina St West Virginia     no edge                               no edge               
+4:00 PM  Tarleton St.      Stetson           no edge                               no edge               
 4:00 PM  Bradley           Northern Iowa     no edge                               no edge               
+4:00 PM  Texas Tech        Duke              no edge                               no edge               
+4:00 PM  Queens            West Georgia      no edge                               no edge               
+4:00 PM  Cornell           Monmouth          no edge                               no edge               
+4:30 PM  Lamar             UT Rio Grande Val no edge                               no edge               
+4:30 PM  McNeese           East Texas A&M    no edge                               no edge               
