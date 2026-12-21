@@ -38,9 +38,10 @@ Results log: 1907 games graded (2026-11-05 to 2026-12-20)
 
   PLAYS since 2026-12-15 (road dogs of 14 or less):
     A (both models 1.5+ under, line not against): 7-3 (70%)   [backtest 39-17, 70%]
-    B (line moved toward the dog):               13-14 (48%)   [backtest 87-58, 60%]
-    B- (same, Torvik leans to the favorite):     8-7 (53%)   [backtest 62-48, 56%]
-    skipped (line moved 2+ to the favorite):      6-10 (38%)   [backtest 50-57, 47%]
+    B (line moved toward the dog):               11-14 (44%)   [backtest 87-58, 60%]
+    B- (same, Torvik leans to the favorite):     5-2 (71%)   [backtest 62-48, 56%]
+    skipped (line moved 2+ to the favorite):      3-8 (27%)   [backtest 50-57, 47%]
+    late adds (line moved into a play after the morning): no graded games yet
     Torvik 3+ under the total (tracking):        31-41 (43%)   [backtest 183-155, 54%]
     Blowout under, spread 20+ (since 2026-12-18): 9-9 (50%)   [backtest 201-156, 56%]
     health check, ALL road dogs of 14 or less, last 14 days: 121-109 (53%)
@@ -61,8 +62,8 @@ Results log: 1907 games graded (2026-11-05 to 2026-12-20)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only); best test hit rate 46%
 
-  Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      48 games
+  Bart Torvik       0 games
+      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
   Haslametrics     48 games
   Massey           50 games
   Talisman Red     48 games
@@ -70,6 +71,8 @@ Results log: 1907 games graded (2026-11-05 to 2026-12-20)
   Dunkel           10 games
   Sasser           41 games
   Market (ESPN/DK)   46 games
+  Kept 48 lines from today's earlier run that are no longer posted (games started/finished)
+  Plays locked at the morning run; late adds (line moved into a play): 1
 
 48 games -> cbb_consensus_20261221.csv, cbb_consensus_20261221.html
 
@@ -97,14 +100,14 @@ Start    Away              Home              Spread pick                   Flag 
 3:00 PM  Northern Arizona  Iowa St.          no edge                               no edge               
 3:30 PM  Utah St.          George Washington no edge                               no edge               
 4:00 PM  Quinnipiac        Pepperdine        no edge                               no edge               
-4:00 PM  West Florida      North Alabama     no edge                               no edge               
 4:00 PM  Alabama           Iowa              no edge                               no edge               
+4:00 PM  West Florida      North Alabama     no edge                               no edge               
+4:00 PM  Abilene Christian Florida Gulf Coas no edge                               no edge               
 4:00 PM  Cleveland St.     Pittsburgh        no edge                               no edge               
 4:00 PM  Jacksonville St.  Wichita St.       no edge                               no edge               
-4:00 PM  Abilene Christian Florida Gulf Coas no edge                               no edge               
 4:00 PM  Florida A&M       Florida           no edge                               no edge               
 4:00 PM  Loyola MD         High Point        no edge                               no edge               
 4:00 PM  Bucknell          Hofstra           no edge                               no edge               
+4:00 PM  Tarleton St.      Stetson           no edge                               no edge               
 4:00 PM  South Carolina St West Virginia     no edge                               no edge               
 4:00 PM  Bradley           Northern Iowa     no edge                               no edge               
-4:00 PM  Lafayette         Richmond          no edge                               no edge               

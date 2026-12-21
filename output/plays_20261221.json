@@ -323,5 +323,12 @@
    "at": "07:12 PT (backfill)"
   }
  },
- "adds": {}
+ "adds": {
+  "New Orleans|Incarnate Word": {
+   "tier": "B",
+   "dog": "New Orleans",
+   "pts": 1.5,
+   "at": "8:42 AM AZ"
+  }
+ }
 }
