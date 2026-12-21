@@ -1607,6 +1607,11 @@ def results_summary(sites: list[str]) -> str:
                         b_ = bucket or e_["tier"]
                         tw_.setdefault(b_, [0, 0])
                         tw_[b_][0] += m_ > 0; tw_[b_][1] += m_ < 0
+                        # B sub-label: Torvik leans 1.5+ to the favorite (the old B-), tracked inside B
+                        if b_ in ("B", "B-") and e_["dog"] == r["away"] and r.get("torvik_line") \
+                                and float(r["torvik_line"]) - ml <= -1.5:
+                            tw_.setdefault("Bsub", [0, 0])
+                            tw_["Bsub"][0] += m_ > 0; tw_["Bsub"][1] += m_ < 0
             ol_ = float(r["open_line"]) if r.get("open_line") else None
             if r["date"] >= SHORTDOG_START and -3 <= ml < 0 and (ol_ is None or ol_ - ml <= 0) and res != 0:
                 sw_ += res < 0; sl_ += res > 0
@@ -1622,7 +1627,9 @@ def results_summary(sites: list[str]) -> str:
     out += ["", f"  PLAYS since {PLAYS_START} (road dogs of 14 or less):",
             f"    A (both models 1.5+ under, line not against): {fmt(*tw_['A'])}   [backtest 39-17, 70%]",
             f"    B (line moved toward the dog):               {fmt(*tw_['B'])}   [from Dec 22: neither model leans dog, B- merged in; backtest 100-63, 61%]",
-            f"    B- (same, Torvik leans to the favorite):     {fmt(*tw_['B-'])}   [backtest 49-28, 64% with Dec 22 rule]",
+            f"    B- (old label, through Dec 21):              {fmt(*tw_['B-'])}",
+            f"      B with Torvik leaning favorite (old B-, tracked inside B): {fmt(*tw_.get('Bsub', [0, 0]))}"
+                f"   [backtest 49-28, 64%; split back out if it stays clearly ahead by mid-Jan]",
             f"    skipped (line moved 2+ to the favorite):      {fmt(*tw_['SKIP'])}   [backtest 50-57, 47%]",
             f"    late adds (line moved into a play after the morning): {fmt(*tw_.get('ADD', [0, 0]))}",
             f"    Short-dog test, road dog 3 or less, line not against (since {SHORTDOG_START}): {fmt(sw_, sl_)}   [backtest 101-58, 64%]",

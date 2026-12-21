@@ -79,6 +79,9 @@ def last7(day: dt.date) -> dict:
             if m:
                 tier = name or {"SKIP": "Skip", "B-": "B"}.get(e["tier"], e["tier"])
                 b = rec.setdefault(tier, [0, 0]); b[0] += m > 0; b[1] += m < 0
+                if tier == "B" and e["dog"] == r["away"] and r.get("torvik_line") \
+                        and float(r["torvik_line"]) - ml <= -1.5:
+                    b = rec.setdefault("Bsub", [0, 0]); b[0] += m > 0; b[1] += m < 0
     return rec
 
 
@@ -172,6 +175,10 @@ def main(argv=None):
         w_, l_ = l7.get(n, (0, 0))
         d.text((scol[3], y + 13), f"{w_}-{l_} ({100 * w_ / (w_ + l_):.0f}%)" if w_ + l_ else "–",
                font=F(n == "A", 22), fill="#333")
+        if n == "B" and l7.get("Bsub"):
+            sw, sl = l7["Bsub"]
+            d.text((scol[3], y + 43), f"Torvik-vs: {sw}-{sl}", font=F(False, 19), fill="#777")
+            d.text((scol[2], y + 43), "Torvik-vs: 49-28", font=F(False, 19), fill="#777")
         y += h
     d.text((pad, y + 18), "Backtest: all graded games through Dec 20 at the morning line. Last 7 days: plays as sent "
            "each morning. Need 52.4% to profit at -110.", font=F(False, 19), fill="#888")
