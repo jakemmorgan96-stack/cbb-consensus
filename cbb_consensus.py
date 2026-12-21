@@ -1005,6 +1005,68 @@ def combine(projs: list[Proj], market: dict) -> list[Game]:
     return list(games.values())
 
 
+def _dog_from_play(play: str):
+    """'A: Team +4.5' -> ('A', 'Team', 4.5); 'skip Team (...)' -> ('SKIP', 'Team', None)."""
+    if not play:
+        return "", None, None
+    if play.startswith("skip "):
+        return "SKIP", play[5:].split(" (line moved")[0], None
+    tier, rest = play.split(": ", 1)
+    team, _, pts = rest.rpartition(" ")
+    return tier, team, float(pts)
+
+
+_LOCK_CACHE: dict = {}
+
+
+def _locks(date: str):
+    """Locked plays for a date ('YYYY-MM-DD'), keyed by frozenset of the two teams; None if no file."""
+    if date not in _LOCK_CACHE:
+        p = OUT / f"plays_{date.replace('-', '')}.json"
+        if not p.exists():
+            _LOCK_CACHE[date] = None
+        else:
+            d = json.loads(p.read_text())
+            _LOCK_CACHE[date] = {part: {frozenset(k.split("|")): v for k, v in d.get(part, {}).items()}
+                                 for part in ("locked", "adds")}
+    return _LOCK_CACHE[date]
+
+
+def apply_locks(rows: list[dict], day: dt.date) -> int:
+    """Lock each game's play at the first run that has Torvik for it (the morning sheet), so later
+    runs can't change or drop it. A game that wasn't a play at lock time but whose line later moves
+    into one is shown as a late add ('ADD B: Team +x (line moved, 12:47)') and kept from then on.
+    Saved in output/plays_YYYYMMDD.json; the tracker grades locked plays and late adds from it."""
+    p = OUT / f"plays_{day:%Y%m%d}.json"
+    lk = json.loads(p.read_text()) if p.exists() else {"locked": {}, "adds": {}}
+    try:
+        from zoneinfo import ZoneInfo
+        now = dt.datetime.now(ZoneInfo("America/Phoenix")).strftime("%-I:%M %p AZ")
+    except Exception:
+        now = dt.datetime.now().strftime("%H:%M")
+    n_add = 0
+    for r in rows:
+        k = f"{r['away']}|{r['home']}"
+        cur = r.get("play", "")
+        if k not in lk["locked"]:
+            if r.get("torvik_line") in ("", None) or r.get("mkt_line") in ("", None):
+                continue                      # not lockable yet: keep showing the live tier
+            t, dog, pts = _dog_from_play(cur)
+            lk["locked"][k] = {"tier": t, "dog": dog, "pts": pts, "play": cur, "at": now}
+        L = lk["locked"][k]
+        play = L["play"]
+        t, dog, pts = _dog_from_play(cur)
+        if L["tier"] in ("", "SKIP") and t in ("A", "B", "B-") and k not in lk["adds"]:
+            lk["adds"][k] = {"tier": t, "dog": dog, "pts": pts, "at": now}
+        if k in lk["adds"]:
+            a = lk["adds"][k]
+            play = f"ADD {a['tier']}: {a['dog']} {a['pts']:+g} (line moved, {a['at']})"
+            n_add += 1
+        r["play"] = play
+    p.write_text(json.dumps(lk, indent=1))
+    return n_add
+
+
 def fill_from_earlier(games: list[Game], day: dt.date) -> int:
     """Re-running later in the day (e.g. a GitHub run that starts late, after tip-off) finds
     games already underway: ESPN drops their lines and some sites drop them. Keep whatever the
@@ -1513,9 +1575,28 @@ def results_summary(sites: list[str]) -> str:
         if -14 <= ml < 0 and res != 0 and r["date"] >= cutoff:
             hw += res < 0; hl += res > 0
         if r["date"] >= PLAYS_START:
-            t = play_tier(r["mkt_line"], r.get("torvik_line"), r.get("massey_line"), r.get("open_line"))
-            if t and res != 0:
-                tw_[t][0] += res < 0; tw_[t][1] += res > 0
+            lk = _locks(r["date"])
+            if lk is None:                     # no lock file: recompute from the graded line
+                t = play_tier(r["mkt_line"], r.get("torvik_line"), r.get("massey_line"), r.get("open_line"))
+                if t and res != 0:
+                    tw_[t][0] += res < 0; tw_[t][1] += res > 0
+            else:
+                key = frozenset((r["away"], r["home"]))
+                sc = {r["home"]: float(r["home_score"]), r["away"]: float(r["away_score"])}
+                for src, bucket in ((lk["locked"], None), (lk["adds"], "ADD")):
+                    e_ = src.get(key)
+                    if not e_ or not e_.get("tier") or e_.get("dog") not in sc:
+                        continue
+                    opp = next(t_ for t_ in sc if t_ != e_["dog"])
+                    if e_["tier"] == "SKIP":       # skipped dog graded at the graded line
+                        dpts = -ml if e_["dog"] == r["away"] else ml
+                    else:
+                        dpts = e_["pts"]
+                    m_ = sc[e_["dog"]] - sc[opp] + dpts
+                    if m_ != 0:
+                        b_ = bucket or e_["tier"]
+                        tw_.setdefault(b_, [0, 0])
+                        tw_[b_][0] += m_ > 0; tw_[b_][1] += m_ < 0
             if r["date"] >= BLOWOUT_UNDER_START and r.get("mkt_total") and abs(ml) >= 20:
                 tot_ = float(r["home_score"]) + float(r["away_score"]); mt_ = float(r["mkt_total"])
                 if tot_ != mt_:
@@ -1530,6 +1611,7 @@ def results_summary(sites: list[str]) -> str:
             f"    B (line moved toward the dog):               {fmt(*tw_['B'])}   [backtest 87-58, 60%]",
             f"    B- (same, Torvik leans to the favorite):     {fmt(*tw_['B-'])}   [backtest 62-48, 56%]",
             f"    skipped (line moved 2+ to the favorite):      {fmt(*tw_['SKIP'])}   [backtest 50-57, 47%]",
+            f"    late adds (line moved into a play after the morning): {fmt(*tw_.get('ADD', [0, 0]))}",
             f"    Torvik 3+ under the total (tracking):        {fmt(uw, ul)}   [backtest 183-155, 54%]",
             f"    Blowout under, spread 20+ (since {BLOWOUT_UNDER_START}): {fmt(bw, bl)}   [backtest 201-156, 56%]"]
     if hw + hl >= 40:
@@ -1850,6 +1932,8 @@ def main(argv=None):
     if not rows:
         print("No games with enough model projections. Run with --dump and check the cache/ pages.")
         return
+    n_add = apply_locks(rows, day)
+    print(f"  Plays locked at the morning run; late adds (line moved into a play): {n_add}")
     csv_path, html_path = write_outputs(rows, sites, day)
     print(f"\n{len(rows)} games -> {csv_path.name}, {html_path.name}\n")
     if not W["spread"].get("weights") and not W["total"].get("weights"):

@@ -1,0 +1,103 @@
+{
+ "locked": {
+  "Illinois St.|Murray St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:39 PT (backfill)"
+  },
+  "Coppin St.|Liberty": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:39 PT (backfill)"
+  },
+  "Manhattan|Wagner": {
+   "tier": "B",
+   "dog": "Manhattan",
+   "pts": 1.5,
+   "play": "B: Manhattan +1.5",
+   "at": "05:39 PT (backfill)"
+  },
+  "Holy Cross|Texas A&M": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:39 PT (backfill)"
+  },
+  "Mount St. Mary's|Nebraska": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:39 PT (backfill)"
+  },
+  "Middle Tennessee|UAB": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:39 PT (backfill)"
+  },
+  "Green Bay|North Dakota": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:39 PT (backfill)"
+  },
+  "Grambling St.|Duke": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:39 PT (backfill)"
+  },
+  "North Carolina A&T|Howard": {
+   "tier": "SKIP",
+   "dog": "North Carolina A&T",
+   "pts": null,
+   "play": "skip North Carolina A&T (line moved to Howard)",
+   "at": "05:39 PT (backfill)"
+  },
+  "Nicholls|Houston Christian": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:39 PT (backfill)"
+  },
+  "Idaho St.|UC Davis": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:39 PT (backfill)"
+  },
+  "Bethune Cookman|Iowa": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:39 PT (backfill)"
+  },
+  "Jackson St.|Oklahoma": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:39 PT (backfill)"
+  },
+  "Cleveland St.|Oregon St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:39 PT (backfill)"
+  }
+ },
+ "adds": {}
+}

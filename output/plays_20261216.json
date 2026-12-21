@@ -1,0 +1,313 @@
+{
+ "locked": {
+  "Alabama St.|West Florida": {
+   "tier": "A",
+   "dog": "Alabama St.",
+   "pts": 4.5,
+   "play": "A: Alabama St. +4.5",
+   "at": "01:09 PT (backfill)"
+  },
+  "Norfolk St.|Columbia": {
+   "tier": "B",
+   "dog": "Norfolk St.",
+   "pts": 10.5,
+   "play": "B: Norfolk St. +10.5",
+   "at": "01:09 PT (backfill)"
+  },
+  "West Georgia|Georgia": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Dartmouth|Temple": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Tennessee Martin|Penn St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Sacred Heart|Georgetown": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Saint Peter's|Rutgers": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Akron|Buffalo": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Old Dominion|Marshall": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "USC Upstate|Butler": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Miami OH|Bowling Green": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Canisius|Syracuse": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Alcorn St.|Miami FL": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Georgia St.|James Madison": {
+   "tier": "B",
+   "dog": "Georgia St.",
+   "pts": 7.5,
+   "play": "B: Georgia St. +7.5",
+   "at": "01:09 PT (backfill)"
+  },
+  "Stetson|Wright St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Coastal Carolina|Georgia Southern": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Longwood|Elon": {
+   "tier": "B",
+   "dog": "Longwood",
+   "pts": 1.5,
+   "play": "B: Longwood +1.5",
+   "at": "01:09 PT (backfill)"
+  },
+  "Charleston Southern|North Florida": {
+   "tier": "B",
+   "dog": "Charleston Southern",
+   "pts": 3.5,
+   "play": "B: Charleston Southern +3.5",
+   "at": "01:09 PT (backfill)"
+  },
+  "UNC Asheville|Queens": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Jacksonville|Florida St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Maryland Eastern Shore|Saint Joseph's": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Northern Arizona|West Virginia": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Oakland|Toledo": {
+   "tier": "B",
+   "dog": "Oakland",
+   "pts": 5.5,
+   "play": "B: Oakland +5.5",
+   "at": "01:09 PT (backfill)"
+  },
+  "FIU|UCF": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Albany|St. Bonaventure": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Alabama|South Florida": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Ohio|Ball St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Lipscomb|Western Kentucky": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "South Carolina St.|Chattanooga": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Mercyhurst|Northwestern": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Oral Roberts|Oklahoma St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Morehead St.|Tennessee": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Louisiana Monroe|Louisiana": {
+   "tier": "B",
+   "dog": "Louisiana Monroe",
+   "pts": 8.5,
+   "play": "B: Louisiana Monroe +8.5",
+   "at": "01:09 PT (backfill)"
+  },
+  "South Alabama|Arkansas St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Winthrop|North Texas": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Bellarmine|Southern Indiana": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Louisiana Tech|Troy": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "San Francisco|Texas St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Texas Southern|Minnesota": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Utah Valley|Boise St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Memphis|Texas": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "LIU|Louisville": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Portland|Utah": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  },
+  "Southern|Oregon": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "01:09 PT (backfill)"
+  }
+ },
+ "adds": {}
+}

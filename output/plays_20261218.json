@@ -1,0 +1,229 @@
+{
+ "locked": {
+  "Charlotte|Illinois Chicago": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "Florida Atlantic|Loyola Chicago": {
+   "tier": "A",
+   "dog": "Florida Atlantic",
+   "pts": 2.5,
+   "play": "A: Florida Atlantic +2.5",
+   "at": "05:53 PT (backfill)"
+  },
+  "Colorado St.|Nevada": {
+   "tier": "B",
+   "dog": "Colorado St.",
+   "pts": 4.5,
+   "play": "B: Colorado St. +4.5",
+   "at": "05:53 PT (backfill)"
+  },
+  "Southern Indiana|Vanderbilt": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "Missouri|Indiana": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "Grand Canyon|Florida": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "Binghamton|Niagara": {
+   "tier": "B",
+   "dog": "Binghamton",
+   "pts": 1.5,
+   "play": "B: Binghamton +1.5",
+   "at": "05:53 PT (backfill)"
+  },
+  "New Haven|Stony Brook": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "SIUE|Valparaiso": {
+   "tier": "A",
+   "dog": "SIUE",
+   "pts": 12.5,
+   "play": "A: SIUE +12.5",
+   "at": "05:53 PT (backfill)"
+  },
+  "Northern Colorado|Charleston": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "Campbell|East Carolina": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "William & Mary|Richmond": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "Fairleigh Dickinson|Loyola MD": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "South Dakota St.|Eastern Kentucky": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "Georgia St.|Pittsburgh": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "Drake|Davidson": {
+   "tier": "B",
+   "dog": "Drake",
+   "pts": 3.5,
+   "play": "B: Drake +3.5",
+   "at": "05:53 PT (backfill)"
+  },
+  "Le Moyne|Saint Peter's": {
+   "tier": "SKIP",
+   "dog": "Le Moyne",
+   "pts": null,
+   "play": "skip Le Moyne (line moved to Saint Peter's)",
+   "at": "05:53 PT (backfill)"
+  },
+  "Mississippi Valley St.|Tulane": {
+   "tier": "B",
+   "dog": "Mississippi Valley St.",
+   "pts": 12.5,
+   "play": "B: Mississippi Valley St. +12.5",
+   "at": "05:53 PT (backfill)"
+  },
+  "South Carolina St.|Wichita St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "Northern Iowa|Southern Illinois": {
+   "tier": "A",
+   "dog": "Northern Iowa",
+   "pts": 8.5,
+   "play": "A: Northern Iowa +8.5",
+   "at": "05:53 PT (backfill)"
+  },
+  "Utah Tech|UC Riverside": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "Little Rock|Kansas St.": {
+   "tier": "B",
+   "dog": "Little Rock",
+   "pts": 13.5,
+   "play": "B: Little Rock +13.5",
+   "at": "05:53 PT (backfill)"
+  },
+  "Belmont|Bradley": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "High Point|LSU": {
+   "tier": "B-",
+   "dog": "High Point",
+   "pts": 7.5,
+   "play": "B-: High Point +7.5",
+   "at": "05:53 PT (backfill)"
+  },
+  "Alabama St.|Air Force": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "Pepperdine|Montana": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "Weber St.|UC Santa Barbara": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "Iowa St.|Missouri St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "Iona|Saint Mary's": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "New Mexico|UC Irvine": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "San Jose St.|Stanford": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  },
+  "Southern|Pacific": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:53 PT (backfill)"
+  }
+ },
+ "adds": {}
+}

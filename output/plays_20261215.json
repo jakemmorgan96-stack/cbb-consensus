@@ -1,0 +1,250 @@
+{
+ "locked": {
+  "Siena|Monmouth": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "North Alabama|Morehead St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Stony Brook|Ohio St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Iona|Charlotte": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Delaware St.|Connecticut": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Northern Kentucky|East Tennessee St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Indiana St.|Illinois Chicago": {
+   "tier": "A",
+   "dog": "Indiana St.",
+   "pts": 11.5,
+   "play": "A: Indiana St. +11.5",
+   "at": "03:11 PT (backfill)"
+  },
+  "North Carolina Central|High Point": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "North Carolina|N.C. State": {
+   "tier": "SKIP",
+   "dog": "North Carolina",
+   "pts": null,
+   "play": "skip North Carolina (line moved to N.C. State)",
+   "at": "03:11 PT (backfill)"
+  },
+  "Delaware|Duquesne": {
+   "tier": "A",
+   "dog": "Delaware",
+   "pts": 8.5,
+   "play": "A: Delaware +8.5",
+   "at": "03:11 PT (backfill)"
+  },
+  "Youngstown St.|Mississippi": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Campbell|Duke": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Drexel|Pittsburgh": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Central Connecticut|VCU": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "UT Rio Grande Valley|Dayton": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "UNC Greensboro|Seton Hall": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "East Texas A&M|Central Arkansas": {
+   "tier": "B",
+   "dog": "East Texas A&M",
+   "pts": 12.5,
+   "play": "B: East Texas A&M +12.5",
+   "at": "03:11 PT (backfill)"
+  },
+  "Incarnate Word|Texas Tech": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Mississippi Valley St.|Mississippi St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Middle Tennessee|Auburn": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Florida A&M|Saint Louis": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Milwaukee|Little Rock": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Mount St. Mary's|Creighton": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Morgan St.|Maryland": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Jackson St.|Tulsa": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "UC San Diego|St. Thomas": {
+   "tier": "B",
+   "dog": "UC San Diego",
+   "pts": 5.5,
+   "play": "B: UC San Diego +5.5",
+   "at": "03:11 PT (backfill)"
+  },
+  "Drake|Evansville": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Pacific|New Mexico St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Sam Houston St.|Nebraska Omaha": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Weber St.|BYU": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Mercer|New Mexico": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Gardner Webb|Wake Forest": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Cal Poly|Colorado": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  },
+  "Clemson|South Carolina": {
+   "tier": "B",
+   "dog": "Clemson",
+   "pts": 3.5,
+   "play": "B: Clemson +3.5",
+   "at": "03:11 PT (backfill)"
+  },
+  "Austin Peay|Seattle": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "03:11 PT (backfill)"
+  }
+ },
+ "adds": {}
+}

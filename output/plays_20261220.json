@@ -1,0 +1,236 @@
+{
+ "locked": {
+  "Army|Rutgers": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Siena|Colgate": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "New Haven|Boston College": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Northwestern|Oklahoma St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Boston University|UMass Lowell": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Manhattan|New Hampshire": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Houston|Florida St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Delaware|Bryant": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Sacred Heart|Dartmouth": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Vermont|Robert Morris": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Alcorn St.|Minnesota": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Central Connecticut|Fordham": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Gardner Webb|Georgia": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Niagara|Duquesne": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Lehigh|FIU": {
+   "tier": "B",
+   "dog": "Lehigh",
+   "pts": 10.5,
+   "play": "B: Lehigh +10.5",
+   "at": "05:57 PT (backfill)"
+  },
+  "Idaho St.|North Dakota St.": {
+   "tier": "B",
+   "dog": "Idaho St.",
+   "pts": 7.5,
+   "play": "B: Idaho St. +7.5",
+   "at": "05:57 PT (backfill)"
+  },
+  "Jackson St.|Saint Louis": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Southern|California": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Connecticut|Virginia": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Northern Kentucky|Harvard": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Marist|Tennessee": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Bethune Cookman|North Texas": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Fairleigh Dickinson|Nebraska": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Portland St.|Oregon": {
+   "tier": "B",
+   "dog": "Portland St.",
+   "pts": 13.5,
+   "play": "B: Portland St. +13.5",
+   "at": "05:57 PT (backfill)"
+  },
+  "Utah Tech|Cal St. Fullerton": {
+   "tier": "SKIP",
+   "dog": "Utah Tech",
+   "pts": null,
+   "play": "skip Utah Tech (line moved to Cal St. Fullerton)",
+   "at": "05:57 PT (backfill)"
+  },
+  "North Dakota|Montana St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Colorado St.|Florida Atlantic": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "San Diego|Arizona St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Nebraska Omaha|Kent St.": {
+   "tier": "A",
+   "dog": "Nebraska Omaha",
+   "pts": 9.5,
+   "play": "A: Nebraska Omaha +9.5",
+   "at": "05:57 PT (backfill)"
+  },
+  "Illinois|Missouri": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Nevada|Loyola Chicago": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "Howard|UTEP": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  },
+  "UC Irvine|Hawaii": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "05:57 PT (backfill)"
+  }
+ },
+ "adds": {}
+}
