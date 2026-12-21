@@ -55,6 +55,9 @@ def main():
             tags += f'<span class="tag b">TOTAL {e(bet_t)}: {e(r.get("Pick / O-U %"))}</span>'
         if watch:
             tags += f'<span class="tag w">Torvik watch: {e(watch)}</span>'
+        sd_ = (r.get("Short-dog test") or "").strip()
+        if sd_:
+            tags += f'<span class="tag r">Short-dog test: {e(sd_)}</span>'
         if pl.startswith("ADD"):
             tags += f'<span class="tag pa">LATE {e(pl)}</span>'
         elif pl.startswith("A:"):
