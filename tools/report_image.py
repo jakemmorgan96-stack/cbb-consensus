@@ -31,6 +31,25 @@ SYSTEM = [
 ]
 
 
+def home_pts(s: str, home: str):
+    """'Team -4.5' -> home spread (negative = home favored); None if blank."""
+    s = (s or "").strip()
+    if not s:
+        return None
+    team, _, v = s.rpartition(" ")
+    try:
+        v = float(v)
+    except ValueError:
+        return 0.0 if "PK" in s.upper() else None
+    return v if team == home else -v
+
+
+def torvik_vs(r: dict) -> bool:
+    """B play where Torvik leans 1.5+ toward the home favorite vs the market (the old B-)."""
+    ml, tl = home_pts(r.get("Market spread"), r["Home"]), home_pts(r.get("Bart Torvik"), r["Home"])
+    return ml is not None and tl is not None and tl - ml <= -1.5
+
+
 def font(bold: bool, size: int):
     for p in ("/usr/share/fonts/truetype/dejavu/DejaVuSans%s.ttf" % ("-Bold" if bold else ""),
               "/usr/share/fonts/dejavu/DejaVuSans%s.ttf" % ("-Bold" if bold else "")):
@@ -151,6 +170,10 @@ def main(argv=None):
         dog = txt if tier == "Skip" else txt.rpartition(" ")[0]
         opp = r["Home"] if dog == r["Away"] else r["Away"]
         d.text((cols[1], y + 13), txt, font=F(tier == "A", 26), fill="#111")
+        if tier == "B" and torvik_vs(r):
+            x0 = cols[1] + d.textlength(txt, font=F(False, 26)) + 14
+            d.rounded_rectangle((x0, y + 14, x0 + 118, y + 44), radius=7, fill="#fde8d8")
+            d.text((x0 + 8, y + 18), "Torvik-vs", font=F(True, 18), fill="#9a3412")
         d.text((cols[2], y + 15), ("at " if dog == r["Away"] else "vs ") + opp, font=F(False, 24), fill="#444")
         d.text((cols[3], y + 15), az(r.get("Start") or ""), font=F(False, 24), fill="#444")
 

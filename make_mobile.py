@@ -67,6 +67,12 @@ def main():
             tags += f'<span class="tag pa">PLAY A: {e(pl[3:])}</span>'
         elif pl.startswith("B:"):
             tags += f'<span class="tag pb">PLAY B: {e(pl[3:])}</span>'
+            try:
+                import sys as _s; _s.path.insert(0, "tools"); from report_image import torvik_vs
+                if torvik_vs(r):
+                    tags += '<span class="tag w">Torvik-vs</span>'
+            except Exception:
+                pass
         elif pl.startswith("B-:"):
             tags += f'<span class="tag pb">B- (small): {e(pl[4:])}</span>'
         elif pl:
