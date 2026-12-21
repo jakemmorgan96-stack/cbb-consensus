@@ -737,6 +737,7 @@ ROADDOG_START = "2026-11-25"   # road-dog rule found in data through Nov 24; onl
 ROADDOG14_START = "2026-11-29" # ...and its spread <= 14 part (★), found in data through Nov 27
 PLAYS_START = "2026-12-15"
 SHORTDOG_START = "2026-12-22"
+CONS_UNDER_START = "2026-12-22"
 BLOWOUT_UNDER_START = "2026-12-18"  # totals test frozen Dec 17: under when the spread is 20+     # play tiers below frozen on Dec 14 (from data through Dec 13); graded from here on
 
 
@@ -1174,6 +1175,12 @@ def summarize(g: Game, sites: list[str], W: dict | None = None) -> dict:
     ml_, ol_ = row["mkt_line"], row.get("open_line", "")
     row["short_dog"] = (f"{g.away} {-ml_:+g}" if ml_ != "" and -3 <= ml_ < 0
                         and (ol_ == "" or ol_ - ml_ <= 0) else "")
+    # Consensus-under test: 3+ of Torvik/Haslametrics/Massey/Talisman 2+ pts under the market total
+    # (153-123, 55% through Dec 20; 55% Nov, 57% Dec). Tracked from CONS_UNDER_START.
+    mt0 = row.get("mkt_total")
+    n_under = sum(1 for s_ in ("torvik", "haslametrics", "massey", "talismanred")
+                  if g.totals.get(s_) not in (None, "") and mt0 not in (None, "") and mt0 - g.totals[s_] >= 2)
+    row["cons_under"] = f"Under {mt0:g} ({n_under} of 4 models)" if n_under >= 3 else ""
     # Totals test: Torvik 3+ under the market total (54% through Dec 13); tracking only
     tt_, mt_ = g.totals.get("torvik"), row.get("mkt_total")
     row["torvik_under"] = f"Under {mt_:g}" if tt_ not in (None, "") and mt_ not in (None, "") and mt_ - tt_ >= 3 else ""
@@ -1212,7 +1219,7 @@ def out_columns(sites):
              ("blend_line", "Blended spread"), ("mkt_line", "Market spread"), ("cover_pct", "Pick / cover %"), ("bspread_flag", "Spread bet?"),
              ("blend_total", "Blended total"), ("mkt_total", "Market total"), ("ou_pct", "Pick / O-U %"), ("btotal_flag", "Total bet?"),
              ("cons_line", "Model avg spread"), ("spread_edge", "Avg spread edge"), ("lean", "Avg spread lean"),
-             ("torvik_edge_pts", "Torvik edge"), ("torvik_lean", "Torvik lean"), ("torvik_watch", "Torvik watch (test)"), ("torvik_roaddog", "Road-dog test"), ("play", "Play"), ("short_dog", "Short-dog test"), ("blowout_under", "Blowout under (test)"), ("torvik_under", "Torvik under (test)"),
+             ("torvik_edge_pts", "Torvik edge"), ("torvik_lean", "Torvik lean"), ("torvik_watch", "Torvik watch (test)"), ("torvik_roaddog", "Road-dog test"), ("play", "Play"), ("short_dog", "Short-dog test"), ("cons_under", "Consensus under (test)"), ("blowout_under", "Blowout under (test)"), ("torvik_under", "Torvik under (test)"),
              ("cons_total", "Model avg total"), ("total_edge_pts", "Avg total edge"), ("total_lean", "Avg total lean"),
              ("model_spread_sd", "Model disagreement (SD)"), ("n_models", "# models"),
              ("open_line", "Open spread"), ("open_total", "Open total")]
@@ -1577,7 +1584,7 @@ def results_summary(sites: list[str]) -> str:
     tw_ = {"A": [0, 0], "B": [0, 0], "B-": [0, 0], "SKIP": [0, 0]}
     hw = hl = 0
     cutoff = (_dt.date.fromisoformat(max(r["date"] for r in rows)) - _dt.timedelta(days=13)).isoformat() if rows else ""
-    uw = ul = bw = bl = sw_ = sl_ = 0
+    uw = ul = bw = bl = sw_ = sl_ = cw_ = cl_ = 0
     for r in rows:
         if not (r.get("mkt_line") and r.get("home_score")):
             continue
@@ -1615,6 +1622,13 @@ def results_summary(sites: list[str]) -> str:
             ol_ = float(r["open_line"]) if r.get("open_line") else None
             if r["date"] >= SHORTDOG_START and -3 <= ml < 0 and (ol_ is None or ol_ - ml <= 0) and res != 0:
                 sw_ += res < 0; sl_ += res > 0
+            if r["date"] >= CONS_UNDER_START and r.get("mkt_total"):
+                mt1 = float(r["mkt_total"])
+                nu = sum(1 for c_ in ("torvik_total", "haslametrics_total", "massey_total", "talismanred_total")
+                         if r.get(c_) and mt1 - float(r[c_]) >= 2)
+                tot1 = float(r["home_score"]) + float(r["away_score"])
+                if nu >= 3 and tot1 != mt1:
+                    cw_ += tot1 < mt1; cl_ += tot1 > mt1
             if r["date"] >= BLOWOUT_UNDER_START and r.get("mkt_total") and abs(ml) >= 20:
                 tot_ = float(r["home_score"]) + float(r["away_score"]); mt_ = float(r["mkt_total"])
                 if tot_ != mt_:
@@ -1634,6 +1648,7 @@ def results_summary(sites: list[str]) -> str:
             f"    late adds (line moved into a play after the morning): {fmt(*tw_.get('ADD', [0, 0]))}",
             f"    Short-dog test, road dog 3 or less, line not against (since {SHORTDOG_START}): {fmt(sw_, sl_)}   [backtest 101-58, 64%]",
             f"    Torvik 3+ under the total (tracking):        {fmt(uw, ul)}   [backtest 183-155, 54%]",
+            f"    Consensus under, 3+ of 4 models 2+ under (since {CONS_UNDER_START}): {fmt(cw_, cl_)}   [backtest 153-123, 55%]",
             f"    Blowout under, spread 20+ (since {BLOWOUT_UNDER_START}): {fmt(bw, bl)}   [backtest 201-156, 56%]"]
     if hw + hl >= 40:
         pct = 100 * hw / (hw + hl)

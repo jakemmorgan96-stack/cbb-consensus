@@ -55,6 +55,9 @@ def main():
             tags += f'<span class="tag b">TOTAL {e(bet_t)}: {e(r.get("Pick / O-U %"))}</span>'
         if watch:
             tags += f'<span class="tag w">Torvik watch: {e(watch)}</span>'
+        cu_ = (r.get("Consensus under (test)") or "").strip()
+        if cu_:
+            tags += f'<span class="tag r">Consensus under test: {e(cu_)}</span>'
         sd_ = (r.get("Short-dog test") or "").strip()
         if sd_:
             tags += f'<span class="tag r">Short-dog test: {e(sd_)}</span>'
