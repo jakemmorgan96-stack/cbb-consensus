@@ -1096,9 +1096,12 @@ def summarize(g: Game, sites: list[str], W: dict | None = None) -> dict:
         row["torvik_roaddog"] = f"{g.away} {-row['mkt_line']:+g}" + (" ★" if row["mkt_line"] >= -14 else "")
     # Bet tiers (see play_tier)
     tier = play_tier(row["mkt_line"], row.get("torvik_line"), row.get("massey_line"), row.get("open_line"))
-    row["play"] = {"A": f"A: {g.away} {-row['mkt_line']:+g}", "B": f"B: {g.away} {-row['mkt_line']:+g}",
-                   "B-": f"B-: {g.away} {-row['mkt_line']:+g}",
-                   "SKIP": f"skip {g.away} (line moved to {g.home})"}.get(tier, "")
+    if tier == "SKIP":
+        row["play"] = f"skip {g.away} (line moved to {g.home})"
+    elif tier in ("A", "B", "B-") and row["mkt_line"] != "":
+        row["play"] = f"{tier}: {g.away} {-row['mkt_line']:+g}"
+    else:
+        row["play"] = ""
     # Totals test: Torvik 3+ under the market total (54% through Dec 13); tracking only
     tt_, mt_ = g.totals.get("torvik"), row.get("mkt_total")
     row["torvik_under"] = f"Under {mt_:g}" if tt_ not in (None, "") and mt_ not in (None, "") and mt_ - tt_ >= 3 else ""
