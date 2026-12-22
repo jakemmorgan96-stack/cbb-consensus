@@ -10,6 +10,15 @@ from pathlib import Path
 OUT = Path(__file__).resolve().parent / "output"
 
 
+
+def az(start: str) -> str:
+    """Sheet times are Pacific; show Arizona (PT + 1 hour in winter)."""
+    import datetime as _dt
+    try:
+        return (_dt.datetime.strptime(start.strip(), "%I:%M %p") + _dt.timedelta(hours=1)).strftime("%-I:%M %p")
+    except ValueError:
+        return start
+
 def num(x):
     try:
         return float(x)
@@ -39,7 +48,7 @@ def main():
         pl = (r.get("Play") or "").strip()
         if pl:
             plays["add" if pl.startswith("ADD") else "A" if pl.startswith("A:") else "B" if pl.startswith(("B:", "B-:")) else "skip"].append(
-                (r.get("Start") or "", pl.split(": ", 1)[-1], f"{r['Away']} @ {r['Home']}"))
+                (az(r.get("Start") or ""), pl.split(": ", 1)[-1], f"{r['Away']} @ {r['Home']}"))
         watch = (r.get("Torvik watch (test)") or "").strip()
         rdog = (r.get("Road-dog test") or "").strip()
         bet_s, bet_t = (r.get("Spread bet?") or "").strip(), (r.get("Total bet?") or "").strip()
@@ -97,7 +106,7 @@ def main():
         gid = e(f"{r['Away']}@{r['Home']}")
         cards.append(f"""
 <div class="{cls}" data-id="{gid}">
-  <div class="top"><span class="t">{e(r.get('Start')) or 'TBD'}</span>
+  <div class="top"><span class="t">{e(az(r.get('Start') or '')) or 'TBD'}</span>
     <span class="m">{e(r.get('# models'))} models · SD {e(r.get('Model disagreement (SD)')) or '–'}
     <button class="hide" onclick="toggle(this)">Hide</button></span></div>
   <div class="teams">{e(r['Away'])} <span class="at">@</span> {e(r['Home'])}</div>
@@ -122,7 +131,7 @@ def main():
                   + (f"<h2>Late adds (line moved into a play after the morning)</h2>{plist(plays['add'])}" if plays['add'] else "")
                   + (f"<h2>Skip (line moved to the favorite)</h2>{plist(plays['skip'])}" if plays['skip'] else "")
                   + "<div class='s' style='margin-top:6px'>Road dogs of 14 or less only. A = Torvik and Massey both 1.5+ under the line. "
-                    "B = line has moved toward the dog. Times Pacific.</div></div>")
+                    "B = line has moved toward the dog. Times Arizona.</div></div>")
     page = f"""<!DOCTYPE html><html><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CBB {day:%b %-d}</title>
