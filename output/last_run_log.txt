@@ -65,16 +65,16 @@ Results log: 1955 games graded (2026-11-05 to 2026-12-21)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only); best test hit rate 44%
 
-  Bart Torvik       0 games
-      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
+  Bart Torvik    using the page fetched earlier in this run
+  Bart Torvik      76 games
   Haslametrics     75 games
   Massey           75 games
   Talisman Red     75 games
       Dunkel loader: 3 clicks, 10 cards, last Tuesday: 22 December | 11:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           70 games
-  Market (ESPN/DK)   65 games
-  Kept 85 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)   62 games
+  Kept 13 lines from today's earlier run that are no longer posted (games started/finished)
   Plays locked at the morning run; late adds (line moved into a play): 1
 
 75 games -> cbb_consensus_20261222.csv, cbb_consensus_20261222.html
@@ -84,12 +84,9 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-12:00 PM North Dakota      Colorado          no edge                               no edge               
-12:00 PM Coppin St.        James Madison     no edge                               no edge               
-12:00 PM Jackson St.       Louisiana Tech    no edge                               no edge               
-1:00 PM  Southern Miss     Mississippi       no edge                               no edge               
 1:00 PM  Cal St. Bakersfie San Diego         no edge                               no edge               
 1:00 PM  Binghamton        Syracuse          no edge                               no edge               
+1:00 PM  Southern Miss     Mississippi       no edge                               no edge               
 1:00 PM  Presbyterian      Wake Forest       no edge                               no edge               
 1:00 PM  Mississippi Valle Ohio St.          no edge                               no edge               
 1:00 PM  North Carolina Ce South Carolina    no edge                               no edge               
@@ -114,3 +111,6 @@ Start    Away              Home              Spread pick                   Flag 
 4:00 PM  Marist            Cincinnati        no edge                               no edge               
 4:00 PM  Samford           Chattanooga       no edge                               no edge               
 4:00 PM  Saint Joseph's    Penn St.          no edge                               no edge               
+4:00 PM  Central Michigan  Arkansas          no edge                               no edge               
+4:00 PM  Southern Illinois Drake             no edge                               no edge               
+4:00 PM  Wright St.        Miami OH          no edge                               no edge               
