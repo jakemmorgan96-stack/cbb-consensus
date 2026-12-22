@@ -526,5 +526,12 @@
    "at": "7:32 AM AZ"
   }
  },
- "adds": {}
+ "adds": {
+  "Norfolk St.|Drexel": {
+   "tier": "B",
+   "dog": "Norfolk St.",
+   "pts": 7.5,
+   "at": "1:01 PM AZ"
+  }
+ }
 }
