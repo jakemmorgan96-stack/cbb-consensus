@@ -65,16 +65,16 @@ Results log: 1907 games graded (2026-11-05 to 2026-12-20)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only); best test hit rate 46%
 
-  Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      49 games
+  Bart Torvik       0 games
+      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
   Haslametrics     48 games
   Massey           50 games
   Talisman Red     48 games
       Dunkel loader: 3 clicks, 10 cards, last Monday: 21 December | 12:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           41 games
-  Market (ESPN/DK)   31 games
-  Kept 17 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)    3 games
+  Kept 93 lines from today's earlier run that are no longer posted (games started/finished)
   Plays locked at the morning run; late adds (line moved into a play): 3
 
 48 games -> cbb_consensus_20261221.csv, cbb_consensus_20261221.html
@@ -84,33 +84,33 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-3:30 PM  Utah St.          George Washington no edge                               no edge               
-4:00 PM  Alabama           Iowa              no edge                               no edge               
-4:00 PM  Quinnipiac        Pepperdine        no edge                               no edge               
-4:00 PM  West Florida      North Alabama     no edge                               no edge               
-4:00 PM  Jacksonville St.  Wichita St.       no edge                               no edge               
-4:00 PM  Abilene Christian Florida Gulf Coas no edge                               no edge               
-4:00 PM  Bucknell          Hofstra           no edge                               no edge               
-4:00 PM  South Carolina St West Virginia     no edge                               no edge               
-4:00 PM  Cleveland St.     Pittsburgh        no edge                               no edge               
-4:00 PM  Lafayette         Richmond          no edge                               no edge               
-4:00 PM  Loyola MD         High Point        no edge                               no edge               
-4:00 PM  Florida A&M       Florida           no edge                               no edge               
-4:00 PM  Nebraska Omaha    Howard            no edge                               no edge               
-4:00 PM  Bradley           Northern Iowa     no edge                               no edge               
-4:00 PM  Tarleton St.      Stetson           no edge                               no edge               
-4:00 PM  Queens            West Georgia      no edge                               no edge               
-4:00 PM  Cornell           Monmouth          no edge                               no edge               
-4:00 PM  Texas Tech        Duke              no edge                               no edge               
-4:30 PM  Lamar             UT Rio Grande Val no edge                               no edge               
-4:30 PM  McNeese           East Texas A&M    no edge                               no edge               
-4:30 PM  Southeastern Loui Northwestern St.  no edge                               no edge               
-5:00 PM  Prairie View A&M  Texas             no edge                               no edge               
-5:00 PM  The Citadel       North Carolina    no edge                               no edge               
-5:00 PM  New Mexico        Oregon St.        no edge                               no edge               
-5:00 PM  Stephen F. Austin Texas A&M Corpus  no edge                               no edge               
-5:00 PM  Lipscomb          Austin Peay       no edge                               no edge               
-5:00 PM  Green Bay         South Dakota St.  no edge                               no edge               
-5:00 PM  Lindenwood        Kansas St.        no edge                               no edge               
 6:00 PM  Northern Illinois Arizona           no edge                               no edge               
 6:00 PM  Belmont           Illinois St.      no edge                               no edge               
+6:00 PM  Kent St.          UTEP              no edge                               no edge               
+         Eastern Kentucky  Air Force         no edge                               no edge               
+         Illinois Chicago  Missouri St.      no edge                               no edge               
+         Alabama           Iowa              no edge                               no edge               
+         Prairie View A&M  Texas             no edge                               no edge               
+         New Orleans       Incarnate Word    no edge                               no edge               
+         Quinnipiac        Pepperdine        no edge                               no edge               
+         USC Upstate       Miami FL          no edge                               no edge               
+         West Florida      North Alabama     no edge                               no edge               
+         VMI               Virginia Tech     no edge                               no edge               
+         Appalachian St.   Grambling St.     no edge                               no edge               
+         Jacksonville St.  Wichita St.       no edge                               no edge               
+         Abilene Christian Florida Gulf Coas no edge                               no edge               
+         Bucknell          Hofstra           no edge                               no edge               
+         South Carolina St West Virginia     no edge                               no edge               
+         Cleveland St.     Pittsburgh        no edge                               no edge               
+         Le Moyne          Notre Dame        no edge                               no edge               
+         Lafayette         Richmond          no edge                               no edge               
+         Lamar             UT Rio Grande Val no edge                               no edge               
+         The Citadel       North Carolina    no edge                               no edge               
+         North Florida     Texas A&M         no edge                               no edge               
+         Merrimack         Maine             no edge                               no edge               
+         Loyola MD         High Point        no edge                               no edge               
+         Florida A&M       Florida           no edge                               no edge               
+         Howard            Nebraska Omaha    no edge                               no edge               
+         New Mexico        Oregon St.        no edge                               no edge               
+         Bradley           Northern Iowa     no edge                               no edge               
+         Stephen F. Austin Texas A&M Corpus  no edge                               no edge               
