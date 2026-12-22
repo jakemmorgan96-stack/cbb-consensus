@@ -65,16 +65,16 @@ Results log: 1955 games graded (2026-11-05 to 2026-12-21)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only); best test hit rate 44%
 
-  Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      76 games
+  Bart Torvik       0 games
+      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
   Haslametrics     75 games
   Massey           75 games
   Talisman Red     75 games
       Dunkel loader: 3 clicks, 10 cards, last Tuesday: 22 December | 11:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           70 games
-  Market (ESPN/DK)   62 games
-  Kept 13 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)   53 games
+  Kept 97 lines from today's earlier run that are no longer posted (games started/finished)
   Plays locked at the morning run; late adds (line moved into a play): 1
 
 75 games -> cbb_consensus_20261222.csv, cbb_consensus_20261222.html
@@ -84,33 +84,33 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-1:00 PM  Cal St. Bakersfie San Diego         no edge                               no edge               
-1:00 PM  Binghamton        Syracuse          no edge                               no edge               
-1:00 PM  Southern Miss     Mississippi       no edge                               no edge               
-1:00 PM  Presbyterian      Wake Forest       no edge                               no edge               
-1:00 PM  Mississippi Valle Ohio St.          no edge                               no edge               
-1:00 PM  North Carolina Ce South Carolina    no edge                               no edge               
-1:00 PM  Stony Brook       Brown             no edge                               no edge               
-1:00 PM  UC Riverside      UCLA              no edge                               no edge               
-1:00 PM  Maryland Eastern  Liberty           no edge                               no edge               
 2:00 PM  Portland          Long Beach St.    no edge                               no edge               
 3:00 PM  Oakland           Michigan St.      no edge                               no edge               
 3:00 PM  Louisiana         LSU               no edge                               no edge               
-3:00 PM  Wyoming           Loyola Marymount  no edge                               no edge               
 3:00 PM  Northeastern      California        no edge                               no edge               
-3:00 PM  Buffalo           Rhode Island      no edge                               no edge               
+3:00 PM  Wyoming           Loyola Marymount  no edge                               no edge               
 3:00 PM  Norfolk St.       Drexel            no edge                               no edge               
-3:00 PM  Indiana St.       Kansas            no edge                               no edge               
 3:00 PM  Bethune Cookman   Florida St.       no edge                               no edge               
 3:00 PM  Western Carolina  Wofford           no edge                               no edge               
+3:00 PM  Buffalo           Rhode Island      no edge                               no edge               
+3:00 PM  Indiana St.       Kansas            no edge                               no edge               
 3:00 PM  LIU               San Diego St.     no edge                               no edge               
 3:00 PM  American          Penn              no edge                               no edge               
 3:00 PM  North Carolina A& Charlotte         no edge                               no edge               
 3:30 PM  Providence        Villanova         no edge                               no edge               
 4:00 PM  Elon              Radford           no edge                               no edge               
-4:00 PM  Marist            Cincinnati        no edge                               no edge               
 4:00 PM  Samford           Chattanooga       no edge                               no edge               
+4:00 PM  Marist            Cincinnati        no edge                               no edge               
 4:00 PM  Saint Joseph's    Penn St.          no edge                               no edge               
 4:00 PM  Central Michigan  Arkansas          no edge                               no edge               
 4:00 PM  Southern Illinois Drake             no edge                               no edge               
+4:00 PM  Stonehill         Boston College    no edge                               no edge               
+4:00 PM  UC Santa Barbara  Fresno St.        no edge                               no edge               
+4:00 PM  Temple            Princeton         no edge                               no edge               
+4:00 PM  Furman            East Tennessee St no edge                               no edge               
 4:00 PM  Wright St.        Miami OH          no edge                               no edge               
+4:00 PM  Bryant            George Mason      no edge                               no edge               
+4:00 PM  South Florida     Charleston        no edge                               no edge               
+4:00 PM  Longwood          Georgia Tech      no edge                               no edge               
+4:00 PM  Morgan St.        VCU               no edge                               no edge               
+4:00 PM  Fairleigh Dickins Indiana           no edge                               no edge               
