@@ -65,8 +65,8 @@ Results log: 2030 games graded (2026-11-05 to 2026-12-22)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only); best test hit rate 49%
 
-  Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik       9 games
+  Bart Torvik       0 games
+      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
   Haslametrics      9 games
   Massey            9 games
   Talisman Red      9 games
@@ -74,7 +74,7 @@ Results log: 2030 games graded (2026-11-05 to 2026-12-22)
   Dunkel            9 games
   Sasser            7 games
   Market (ESPN/DK)    7 games
-  Kept 2 lines from today's earlier run that are no longer posted (games started/finished)
+  Kept 11 lines from today's earlier run that are no longer posted (games started/finished)
   Plays locked at the morning run; late adds (line moved into a play): 0
 
 9 games -> cbb_consensus_20261223.csv, cbb_consensus_20261223.html
