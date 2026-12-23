@@ -65,16 +65,16 @@ Results log: 2030 games graded (2026-11-05 to 2026-12-22)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only); best test hit rate 49%
 
-  Bart Torvik       0 games
-      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
+  Bart Torvik    using the page fetched earlier in this run
+  Bart Torvik       9 games
   Haslametrics      9 games
   Massey            9 games
   Talisman Red      9 games
       Dunkel loader: 0 clicks, 9 cards, last Wednesday: 23 December | 17:00, stopped: no load-more button
   Dunkel            9 games
   Sasser            7 games
-  Market (ESPN/DK)    7 games
-  Kept 11 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)    5 games
+  Kept 4 lines from today's earlier run that are no longer posted (games started/finished)
   Plays locked at the morning run; late adds (line moved into a play): 0
 
 9 games -> cbb_consensus_20261223.csv, cbb_consensus_20261223.html
@@ -84,12 +84,12 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-12:00 PM Georgetown        Connecticut       no edge                               no edge               
-12:30 PM New Mexico        Boise St.         no edge                               no edge               
 3:00 PM  Santa Clara       Oregon St.        no edge                               no edge               
 3:00 PM  Marquette         Butler            no edge                               no edge               
 4:00 PM  Southeastern Loui Dayton            no edge                               no edge               
 5:00 PM  Idaho             Arizona St.       no edge                               no edge               
 5:00 PM  St. John's        Seton Hall        no edge                               no edge               
+         Georgetown        Connecticut       no edge                               no edge               
          NJIT              Wagner            no edge                               no edge               
+         New Mexico        Boise St.         no edge                               no edge               
          Ohio              Robert Morris     no edge                               no edge               
