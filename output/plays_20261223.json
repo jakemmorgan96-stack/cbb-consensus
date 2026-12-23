@@ -1,4 +1,68 @@
 {
- "locked": {},
+ "locked": {
+  "New Mexico|Boise St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "8:34 AM AZ"
+  },
+  "Santa Clara|Oregon St.": {
+   "tier": "A",
+   "dog": "Santa Clara",
+   "pts": 2.5,
+   "play": "A: Santa Clara +2.5",
+   "at": "8:34 AM AZ"
+  },
+  "St. John's|Seton Hall": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "8:34 AM AZ"
+  },
+  "Marquette|Butler": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "8:34 AM AZ"
+  },
+  "Georgetown|Connecticut": {
+   "tier": "B",
+   "dog": "Georgetown",
+   "pts": 13.5,
+   "play": "B: Georgetown +13.5",
+   "at": "8:34 AM AZ"
+  },
+  "Ohio|Robert Morris": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "8:34 AM AZ"
+  },
+  "Idaho|Arizona St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "8:34 AM AZ"
+  },
+  "NJIT|Wagner": {
+   "tier": "SKIP",
+   "dog": "NJIT",
+   "pts": null,
+   "play": "skip NJIT (line moved to Wagner)",
+   "at": "8:34 AM AZ"
+  },
+  "Southeastern Louisiana|Dayton": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "8:34 AM AZ"
+  }
+ },
  "adds": {}
 }

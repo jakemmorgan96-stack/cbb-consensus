@@ -1,4 +1,3 @@
-  Graded 75 finished games.
 Results log: 2030 games graded (2026-11-05 to 2026-12-22)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
@@ -66,16 +65,14 @@ Results log: 2030 games graded (2026-11-05 to 2026-12-22)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only); best test hit rate 49%
 
-  Bart Torvik       0 games
-      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
+  Bart Torvik    using the page fetched earlier in this run
+  Bart Torvik       9 games
   Haslametrics      9 games
   Massey            9 games
   Talisman Red      9 games
-      Dunkel loader: 3 clicks, 10 cards, last Tuesday: 22 December | 19:00, stopped: nothing new loaded
-      Dunkel loader: 3 clicks, 10 cards, last Wednesday: 23 December | 12:00, stopped: nothing new loaded
-  Dunkel         loaded on retry
-  Dunkel            3 games
-  Sasser         not posted yet (usually around midday CT) - re-run this afternoon to add it
+      Dunkel loader: 0 clicks, 10 cards, last Wednesday: 23 December | 17:00, stopped: no load-more button
+  Dunkel            9 games
+  Sasser            7 games
   Market (ESPN/DK)    9 games
   Plays locked at the morning run; late adds (line moved into a play): 0
 
