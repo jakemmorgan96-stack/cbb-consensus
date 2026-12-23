@@ -73,8 +73,8 @@ Results log: 1955 games graded (2026-11-05 to 2026-12-21)
       Dunkel loader: 3 clicks, 10 cards, last Tuesday: 22 December | 11:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           70 games
-  Market (ESPN/DK)   39 games
-  Kept 36 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)   21 games
+  Kept 54 lines from today's earlier run that are no longer posted (games started/finished)
   Plays locked at the morning run; late adds (line moved into a play): 1
 
 75 games -> cbb_consensus_20261222.csv, cbb_consensus_20261222.html
@@ -84,33 +84,33 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-4:00 PM  Samford           Chattanooga       no edge                               no edge               
-4:00 PM  Central Michigan  Arkansas          no edge                               no edge               
-4:00 PM  Marist            Cincinnati        no edge                               no edge               
-4:00 PM  Bryant            George Mason      no edge                               no edge               
-4:00 PM  Saint Joseph's    Penn St.          no edge                               no edge               
-4:00 PM  Elon              Radford           no edge                               no edge               
-4:00 PM  Stonehill         Boston College    no edge                               no edge               
-4:00 PM  Morgan St.        VCU               no edge                               no edge               
-4:00 PM  Longwood          Georgia Tech      no edge                               no edge               
-4:00 PM  South Florida     Charleston        no edge                               no edge               
-4:00 PM  Temple            Princeton         no edge                               no edge               
-4:00 PM  Furman            East Tennessee St no edge                               no edge               
-4:00 PM  Southern Illinois Drake             no edge                               no edge               
-4:00 PM  UC Santa Barbara  Fresno St.        no edge                               no edge               
-4:00 PM  Fairleigh Dickins Indiana           no edge                               no edge               
-4:00 PM  Wright St.        Miami OH          no edge                               no edge               
-4:30 PM  Mercer            Tennessee Tech    no edge                               no edge               
-4:30 PM  UC San Diego      San Jose St.      no edge                               no edge               
 5:00 PM  Canisius          DePaul            no edge                               no edge               
 5:00 PM  Purdue Fort Wayne Wisconsin         no edge                               no edge               
 5:00 PM  Houston Christian TCU               no edge                               no edge               
-5:00 PM  Chicago St.       Missouri          no edge                               no edge               
 5:00 PM  Little Rock       Memphis           no edge                               no edge               
+5:00 PM  Chicago St.       Missouri          no edge                               no edge               
 5:00 PM  St. Thomas        Stanford          no edge                               no edge               
 5:00 PM  UMBC              Grand Canyon      no edge                               no edge               
 5:30 PM  Oklahoma          SMU               no edge                               no edge               
-5:30 PM  Lehigh            Auburn            no edge                               no edge               
 5:30 PM  Creighton         Xavier            no edge                               no edge               
+5:30 PM  Lehigh            Auburn            no edge                               no edge               
 6:00 PM  Harvard           Saint Mary's      no edge                               no edge               
+6:00 PM  La Salle          BYU               no edge                               no edge               
 6:00 PM  Evansville        Valparaiso        no edge                               no edge               
+6:00 PM  Southern Utah     Utah              no edge                               no edge               
+7:00 PM  North Dakota St.  Cal St. Northridg no edge                               no edge               
+7:00 PM  Washington St.    Eastern Washingto no edge                               no edge               
+7:00 PM  Pacific           Sacramento St.    no edge                               no edge               
+7:00 PM  UC Davis          Seattle           no edge                               no edge               
+7:00 PM  Western Michigan  USC               no edge                               no edge               
+7:00 PM  Cal Poly          UNLV              no edge                               no edge               
+8:59 PM  Alabama St.       Hawaii            no edge                               no edge               
+         Oakland           Michigan St.      no edge                               no edge               
+         Samford           Chattanooga       no edge                               no edge               
+         Louisiana         LSU               no edge                               no edge               
+         Cal St. Bakersfie San Diego         no edge                               no edge               
+         Northeastern      California        no edge                               no edge               
+         Binghamton        Syracuse          no edge                               no edge               
+         Mississippi       Southern Miss     no edge                               no edge               
+         Presbyterian      Wake Forest       no edge                               no edge               
+         Mercer            Tennessee Tech    no edge                               no edge               
