@@ -37,11 +37,11 @@ Results log: 2030 games graded (2026-11-05 to 2026-12-22)
     ★ spread 14 or less only (since 2026-11-29): 20-15 (57%)
 
   PLAYS since 2026-12-15 (road dogs of 14 or less):
-    A (both models 1.5+ under, line not against): 8-5 (62%)   [backtest 39-17, 70%]
+    A (both models 1.5+ under, line not against): 9-4 (69%)   [backtest 46-20, 70%]
     B (line moved toward the dog):               13-17 (43%)   [from Dec 22: neither model leans dog, B- merged in; backtest 100-63, 61%]
     B- (old label, through Dec 21):              8-3 (73%)
       B with Torvik leaning favorite (old B-, tracked inside B): 10-6 (62%)   [backtest 49-28, 64%; split back out if it stays clearly ahead by mid-Jan]
-    skipped (line moved 2+ to the favorite):      3-9 (25%)   [backtest 50-57, 47%]
+    skipped (line moved 2+ to the favorite):      3-10 (23%)   [backtest 50-57, 47%]
     late adds (line moved into a play after the morning): 3-1 (75%)
     Short-dog test, road dog 3 or less, line not against (since 2026-12-22): 2-3 (40%)   [backtest 101-58, 64%]
     Torvik 3+ under the total (tracking):        44-53 (45%)   [backtest 183-155, 54%]
@@ -70,10 +70,11 @@ Results log: 2030 games graded (2026-11-05 to 2026-12-22)
   Haslametrics      9 games
   Massey            9 games
   Talisman Red      9 games
-      Dunkel loader: 0 clicks, 10 cards, last Wednesday: 23 December | 17:00, stopped: no load-more button
+      Dunkel loader: 0 clicks, 9 cards, last Wednesday: 23 December | 17:00, stopped: no load-more button
   Dunkel            9 games
   Sasser            7 games
-  Market (ESPN/DK)    9 games
+  Market (ESPN/DK)    7 games
+  Kept 2 lines from today's earlier run that are no longer posted (games started/finished)
   Plays locked at the morning run; late adds (line moved into a play): 0
 
 9 games -> cbb_consensus_20261223.csv, cbb_consensus_20261223.html
@@ -83,8 +84,6 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-10:00 AM NJIT              Wagner            no edge                               no edge               
-11:00 AM Ohio              Robert Morris     no edge                               no edge               
 12:00 PM Georgetown        Connecticut       no edge                               no edge               
 12:30 PM New Mexico        Boise St.         no edge                               no edge               
 3:00 PM  Santa Clara       Oregon St.        no edge                               no edge               
@@ -92,3 +91,5 @@ Start    Away              Home              Spread pick                   Flag 
 4:00 PM  Southeastern Loui Dayton            no edge                               no edge               
 5:00 PM  Idaho             Arizona St.       no edge                               no edge               
 5:00 PM  St. John's        Seton Hall        no edge                               no edge               
+         NJIT              Wagner            no edge                               no edge               
+         Ohio              Robert Morris     no edge                               no edge               
