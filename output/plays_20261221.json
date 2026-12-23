@@ -322,20 +322,6 @@
    "play": "",
    "at": "07:12 PT (backfill)"
   },
-  "San Francisco|Tulsa": {
-   "tier": "",
-   "dog": null,
-   "pts": null,
-   "play": "",
-   "at": "2:55 PM AZ"
-  },
-  "Boise St.|Santa Clara": {
-   "tier": "",
-   "dog": null,
-   "pts": null,
-   "play": "",
-   "at": "4:10 PM AZ"
-  },
   "Kent St.|UTEP": {
    "tier": "",
    "dog": null,
@@ -349,27 +335,6 @@
    "pts": null,
    "play": "",
    "at": "4:10 PM AZ"
-  },
-  "George Washington|Utah St.": {
-   "tier": "",
-   "dog": null,
-   "pts": null,
-   "play": "",
-   "at": "6:48 PM AZ"
-  },
-  "Duke|Texas Tech": {
-   "tier": "",
-   "dog": null,
-   "pts": null,
-   "play": "",
-   "at": "6:48 PM AZ"
-  },
-  "Howard|Nebraska Omaha": {
-   "tier": "",
-   "dog": null,
-   "pts": null,
-   "play": "",
-   "at": "6:48 PM AZ"
   }
  },
  "adds": {

@@ -1051,8 +1051,11 @@ def apply_locks(rows: list[dict], day: dt.date) -> int:
     except Exception:
         now = dt.datetime.now().strftime("%H:%M")
     n_add = 0
+    # Same game, either home/away order (neutral sites flip between feeds during the day)
+    by_pair = {frozenset(k_.split("|")): k_ for k_ in lk["locked"]}
     for r in rows:
         k = f"{r['away']}|{r['home']}"
+        k = by_pair.get(frozenset((r["away"], r["home"])), k)
         cur = r.get("play", "")
         if k not in lk["locked"]:
             if r.get("torvik_line") in ("", None) or r.get("mkt_line") in ("", None):
@@ -1639,7 +1642,7 @@ def results_summary(sites: list[str]) -> str:
                 if mt - tt >= 3 and tot != mt:
                     uw += tot < mt; ul += tot > mt
     out += ["", f"  PLAYS since {PLAYS_START} (road dogs of 14 or less):",
-            f"    A (both models 1.5+ under, line not against): {fmt(*tw_['A'])}   [backtest 39-17, 70%]",
+            f"    A (both models 1.5+ under, line not against): {fmt(*tw_['A'])}   [backtest 46-20, 70%]",
             f"    B (line moved toward the dog):               {fmt(*tw_['B'])}   [from Dec 22: neither model leans dog, B- merged in; backtest 100-63, 61%]",
             f"    B- (old label, through Dec 21):              {fmt(*tw_['B-'])}",
             f"      B with Torvik leaning favorite (old B-, tracked inside B): {fmt(*tw_.get('Bsub', [0, 0]))}"
