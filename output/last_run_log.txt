@@ -1,95 +1,85 @@
-Results log: 2030 games graded (2026-11-05 to 2026-12-22)
+  Graded 9 finished games.
+Results log: 2039 games graded (2026-11-05 to 2026-12-23)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
   Edge size (pts)       Spread record                       Total record
-  sp 0-2 / tot 0-3      610-544-0 (53%), avg CLV +0.1       542-546-0 (50%), avg CLV -0.0
-  sp 2-4 / tot 3-5      276-297-1 (48%), avg CLV +0.2       273-219-0 (55%), avg CLV +0.0
-  sp 4-6 / tot 5-8      98-101-0 (49%), avg CLV +0.2        149-171-0 (47%), avg CLV +0.1
+  sp 0-2 / tot 0-3      611-546-0 (53%), avg CLV +0.1       544-551-0 (50%), avg CLV -0.0
+  sp 2-4 / tot 3-5      278-299-1 (48%), avg CLV +0.2       275-219-0 (56%), avg CLV +0.0
+  sp 4-6 / tot 5-8      100-101-0 (50%), avg CLV +0.1       149-171-0 (47%), avg CLV +0.1
   sp 6-+ / tot 8-+      32-42-0 (43%), avg CLV +0.5         58-53-0 (52%), avg CLV +0.2
-  Spread edge 3+ with models agreeing (SD<=3): 169-151-0 (53%), avg CLV +0.2
+  Spread edge 3+ with models agreeing (SD<=3): 172-153-0 (53%), avg CLV +0.2
 
   Betting record of each model's own side when it differs from the market by 3+ pts (W-L, avg CLV):
-    Bart Torvik    spread 297-280 (51%) CLV +0.27    total 438-416 (51%) CLV +0.05
-    Haslametrics   spread 376-404 (48%) CLV +0.16    total 603-588 (51%) CLV -0.11
-    Massey         spread 480-474 (50%) CLV +0.10    total 632-643 (50%) CLV +0.03
-    Talisman Red   spread 450-465 (49%) CLV +0.16    total 699-653 (52%) CLV +0.13
-    Dunkel         spread 349-365 (49%) CLV +0.03    total 360-358 (50%) CLV -0.03
-    Sasser         spread 281-291 (49%) CLV +0.13    total 235-218 (52%) CLV -0.15
+    Bart Torvik    spread 299-282 (51%) CLV +0.26    total 439-416 (51%) CLV +0.05
+    Haslametrics   spread 379-407 (48%) CLV +0.16    total 604-591 (51%) CLV -0.11
+    Massey         spread 484-477 (50%) CLV +0.10    total 637-645 (50%) CLV +0.02
+    Talisman Red   spread 453-467 (49%) CLV +0.16    total 701-656 (52%) CLV +0.13
+    Dunkel         spread 352-369 (49%) CLV +0.03    total 361-364 (50%) CLV -0.04
+    Sasser         spread 284-293 (49%) CLV +0.13    total 236-219 (52%) CLV -0.15
 
   Background - average miss vs final margin / total (lower = more accurate, not the same as winning bets):
-    Bart Torvik    margin   9.6  total  13.5  (2030 games)
-    Haslametrics   margin   9.8  total  13.9  (2030 games)
-    Massey         margin   9.9  total  13.8  (1985 games)
-    Talisman Red   margin  10.0  total  14.4  (2030 games)
-    Dunkel         margin  11.2  total  14.4  (784 games)
-    Sasser         margin  10.1  total  13.5  (1232 games)
-    Market close   margin   9.3  (2030 games)
+    Bart Torvik    margin   9.5  total  13.5  (2039 games)
+    Haslametrics   margin   9.8  total  13.9  (2039 games)
+    Massey         margin   9.9  total  13.8  (1994 games)
+    Talisman Red   margin  10.0  total  14.4  (2039 games)
+    Dunkel         margin  11.1  total  14.4  (793 games)
+    Sasser         margin  10.1  total  13.5  (1239 games)
+    Market close   margin   9.3  (2039 games)
 
-  Same test against the OPENING line (2030 games) - if these beat 52.4% but the morning-line records don't, the edge is in betting earlier:
-    Bart Torvik    spread 326-250 (57%)    total 408-364 (53%)
-    Haslametrics   spread 386-376 (51%)    total 579-557 (51%)
-    Massey         spread 510-462 (52%)    total 621-578 (52%)
-    Talisman Red   spread 469-453 (51%)    total 717-640 (53%)
-    Dunkel         spread 353-360 (50%)    total 348-366 (49%)
-    Sasser         spread 306-288 (52%)    total 239-192 (55%)
+  Same test against the OPENING line (2039 games) - if these beat 52.4% but the morning-line records don't, the edge is in betting earlier:
+    Bart Torvik    spread 328-251 (57%)    total 411-365 (53%)
+    Haslametrics   spread 390-377 (51%)    total 581-561 (51%)
+    Massey         spread 515-463 (53%)    total 623-579 (52%)
+    Talisman Red   spread 472-453 (51%)    total 720-642 (53%)
+    Dunkel         spread 357-365 (49%)    total 348-374 (48%)
+    Sasser         spread 310-289 (52%)    total 240-194 (55%)
 
-  Road-dog test (Torvik 3+ off, taking the road underdog; since 2026-11-25): 85-67 (56%)  - needs ~150 bets
+  Road-dog test (Torvik 3+ off, taking the road underdog; since 2026-11-25): 86-67 (56%)  - needs ~150 bets
     ★ spread 14 or less only (since 2026-11-29): 20-15 (57%)
 
   PLAYS since 2026-12-15 (road dogs of 14 or less):
-    A (both models 1.5+ under, line not against): 9-4 (69%)   [backtest 46-20, 70%]
-    B (line moved toward the dog):               13-17 (43%)   [from Dec 22: neither model leans dog, B- merged in; backtest 100-63, 61%]
+    A (both models 1.5+ under, line not against): 10-4 (71%)   [backtest 46-20, 70%]
+    B (line moved toward the dog):               13-18 (42%)   [from Dec 22: neither model leans dog, B- merged in; backtest 100-63, 61%]
     B- (old label, through Dec 21):              8-3 (73%)
       B with Torvik leaning favorite (old B-, tracked inside B): 10-6 (62%)   [backtest 49-28, 64%; split back out if it stays clearly ahead by mid-Jan]
-    skipped (line moved 2+ to the favorite):      3-10 (23%)   [backtest 50-57, 47%]
+    skipped (line moved 2+ to the favorite):      4-10 (29%)   [backtest 50-57, 47%]
     late adds (line moved into a play after the morning): 3-1 (75%)
     Short-dog test, road dog 3 or less, line not against (since 2026-12-22): 2-3 (40%)   [backtest 101-58, 64%]
     Torvik 3+ under the total (tracking):        44-53 (45%)   [backtest 183-155, 54%]
-    Consensus under, 3+ of 4 models 2+ under (since 2026-12-22): 6-5 (55%)   [backtest 153-123, 55%]
-    Blowout under, spread 20+ (since 2026-12-18): 34-27 (56%)   [backtest 201-156, 56%]
-    health check, ALL road dogs of 14 or less, last 14 days: 124-128 (49%)  <-- below break-even: road-dog edge may be gone, cut or stop B plays
+    Consensus under, 3+ of 4 models 2+ under (since 2026-12-22): 6-6 (50%)   [backtest 153-123, 55%]
+    Blowout under, spread 20+ (since 2026-12-18): 35-27 (56%)   [backtest 201-156, 56%]
+    health check, ALL road dogs of 14 or less, last 14 days: 119-122 (49%)  <-- below break-even: road-dog edge may be gone, cut or stop B plays
 
-  Torvik watch (forward test since 2026-11-14): vs opening line 131-118 (53%), vs morning line 129-120 (52%)  - needs ~150 bets before it means much
+  Torvik watch (forward test since 2026-11-14): vs opening line 132-119 (53%), vs morning line 130-121 (52%)  - needs ~150 bets before it means much
 
-  Trend - last 7 days (329 games) vs season (2030), own side at 3+ pts / avg miss:
-    Bart Torvik    spread 42-31 (58%) CLV -0.04      (season 297-280 (51%))  miss 9.8 (season 9.6)
-    Haslametrics   spread 79-67 (54%) CLV +0.08      (season 376-404 (48%))  miss 10.2 (season 9.8)
-    Massey         spread 51-77 (40%) CLV -0.10      (season 480-474 (50%))  miss 10.5 (season 9.9)
-    Talisman Red   spread 45-60 (43%) CLV +0.06      (season 450-465 (49%))  miss 10.4 (season 10.0)
-    Dunkel         spread 32-33 (49%) CLV +0.12      (season 349-365 (49%))  miss 12.5 (season 11.2)
-    Sasser         spread 52-64 (45%) CLV +0.16      (season 281-291 (49%))  miss 10.8 (season 10.1)
-    Market line    miss 9.8
+  Trend - last 7 days (294 games) vs season (2039), own side at 3+ pts / avg miss:
+    Bart Torvik    spread 37-29 (56%) CLV -0.08      (season 299-282 (51%))  miss 9.9 (season 9.5)
+    Haslametrics   spread 72-62 (54%) CLV +0.07      (season 379-407 (48%))  miss 10.1 (season 9.8)
+    Massey         spread 47-71 (40%) CLV -0.09      (season 484-477 (50%))  miss 10.6 (season 9.9)
+    Talisman Red   spread 43-51 (46%) CLV +0.04      (season 453-467 (49%))  miss 10.3 (season 10.0)
+    Dunkel         spread 30-32 (48%) CLV +0.11      (season 352-369 (49%))  miss 12.7 (season 11.1)
+    Sasser         spread 51-56 (48%) CLV +0.14      (season 284-293 (49%))  miss 10.8 (season 10.1)
+    Market line    miss 9.9
     (3-day swings in W-L are mostly luck; the avg-miss trend and CLV are the steadier signals)
 
-  Calibration (from 2030 graded games, 2026-12-23), fitted on bet results:
+  Calibration (from 2039 graded games, 2026-12-24), fitted on bet results:
     spread: no model beats a coin flip out-of-sample yet (market only)
-    total:  no model beats a coin flip out-of-sample yet (market only); best test hit rate 49%
+    total:  no model beats a coin flip out-of-sample yet (market only); best test hit rate 45%
 
   Bart Torvik       0 games
       (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
-  Haslametrics      9 games
-  Massey            9 games
-  Talisman Red      9 games
-      Dunkel loader: 0 clicks, 9 cards, last Wednesday: 23 December | 17:00, stopped: no load-more button
-  Dunkel            9 games
-  Sasser            7 games
-  Market (ESPN/DK)    1 games
-  Kept 17 lines from today's earlier run that are no longer posted (games started/finished)
-  Plays locked at the morning run; late adds (line moved into a play): 0
-
-9 games -> cbb_consensus_20261223.csv, cbb_consensus_20261223.html
-
-Blended model = market only right now (no model's disagreement with the market has predicted bet
-results better than a coin flip in testing yet), so there are no picks.
-The model-average and Torvik columns in the sheet are still there for tracking.
-
-Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-5:00 PM  St. John's        Seton Hall        no edge                               no edge               
-         Idaho             Arizona St.       no edge                               no edge               
-         Georgetown        Connecticut       no edge                               no edge               
-         Santa Clara       Oregon St.        no edge                               no edge               
-         NJIT              Wagner            no edge                               no edge               
-         New Mexico        Boise St.         no edge                               no edge               
-         Ohio              Robert Morris     no edge                               no edge               
-         Marquette         Butler            no edge                               no edge               
-         Southeastern Loui Dayton            no edge                               no edge               
+  Haslametrics      0 games
+      (0 KB page) []
+  WARNING Massey: skipped a game where both teams read as 'Southern': 'Mon 12.28 | 3:00.PM.ET | Southern N.O. | @ Southern Univ | (8-3) | # 313 (2-11) | 0 | 0 | 64 | 100 | 1 % | 99 % | --- | '
+  Massey           18 games
+  Talisman Red      0 games
+      (5 KB page)  Talisman Red's College Basketball Computer Ratings Talisman Red's College Basketball Computer Ratings Division I Game Predictions Predictions listed here already include home advantage, where needed. A negative number means the team in the Away column is favored. If you would like the original text
+      Dunkel loader: 0 clicks, 0 cards, last -, stopped: no load-more button
+      Dunkel loader: 0 clicks, 0 cards, last -, stopped: no load-more button
+      Dunkel loader: 0 clicks, 0 cards, last -, stopped: no load-more button
+      Dunkel loader: 0 clicks, 0 cards, last -, stopped: no load-more button
+  Dunkel            0 games
+      (4 KB page) HOME PICKS RESULTS RANKINGS NEWS ABOUT US FAQ CONTACT NCAA PICKS & PREDICTIONS EXPERT COLLEGE BASKETBALL BETTING PREDICTIONS BET ON MARCH MADNESS View the best NCAA Basketball picks for free, as predicted by The Dunkel Index, widely considered the best in the business. Date ALL Sport BASKETBALL Leag
+  Sasser            0 games
+      (285 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more College Basketball Bets Model projections Sports Prediction Model CBB Predictions Thursday, December 24 · Today's games Game Projections No game projections for today Check back 
+No games with enough model projections. Run with --dump and check the cache/ pages.
