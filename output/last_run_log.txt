@@ -79,6 +79,5 @@ Results log: 2039 games graded (2026-11-05 to 2026-12-23)
       Dunkel loader: 0 clicks, 0 cards, last -, stopped: no load-more button
   Dunkel            0 games
       (4 KB page) HOME PICKS RESULTS RANKINGS NEWS ABOUT US FAQ CONTACT NCAA PICKS & PREDICTIONS EXPERT COLLEGE BASKETBALL BETTING PREDICTIONS BET ON MARCH MADNESS View the best NCAA Basketball picks for free, as predicted by The Dunkel Index, widely considered the best in the business. Date ALL Sport BASKETBALL Leag
-  Sasser            0 games
-      (200 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon CBB Predictions Thursday, December 24 · Today's games Game Projections No game projections for today Check back when today's slate is available. © 2026 David Sasser Portfolio College Basketbal
+  Sasser         not posted yet (usually around midday CT) - re-run this afternoon to add it
 No games with enough model projections. Run with --dump and check the cache/ pages.
