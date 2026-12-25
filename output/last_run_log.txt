@@ -61,9 +61,9 @@ Results log: 2039 games graded (2026-11-05 to 2026-12-23)
     Market line    miss 9.9
     (3-day swings in W-L are mostly luck; the avg-miss trend and CLV are the steadier signals)
 
-  Calibration (from 2039 graded games, 2026-12-24), fitted on bet results:
+  Calibration (from 2039 graded games, 2026-12-25), fitted on bet results:
     spread: no model beats a coin flip out-of-sample yet (market only)
-    total:  no model beats a coin flip out-of-sample yet (market only); best test hit rate 45%
+    total:  no model beats a coin flip out-of-sample yet (market only); best test hit rate 47%
 
   Bart Torvik       0 games
       (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
@@ -79,5 +79,6 @@ Results log: 2039 games graded (2026-11-05 to 2026-12-23)
       Dunkel loader: 0 clicks, 0 cards, last -, stopped: no load-more button
   Dunkel            0 games
       (4 KB page) HOME PICKS RESULTS RANKINGS NEWS ABOUT US FAQ CONTACT NCAA PICKS & PREDICTIONS EXPERT COLLEGE BASKETBALL BETTING PREDICTIONS BET ON MARCH MADNESS View the best NCAA Basketball picks for free, as predicted by The Dunkel Index, widely considered the best in the business. Date ALL Sport BASKETBALL Leag
-  Sasser         not posted yet (usually around midday CT) - re-run this afternoon to add it
+  Sasser            0 games
+      (263 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more Model projections College Basketball Bets Sports Prediction Model CBB Predictions Friday, December 25 · Today's games Game Projections No game projections for today Check back wh
 No games with enough model projections. Run with --dump and check the cache/ pages.

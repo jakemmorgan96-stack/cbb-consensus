@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "n": 2039,
   "method": "cover",
   "spread": {
@@ -26,7 +26,7 @@
     "n": 2039,
     "baseline_logloss": 0.6931,
     "cv_logloss": 0.6933,
-    "cv_strong_picks": 58,
-    "cv_strong_hit": 0.448
+    "cv_strong_picks": 53,
+    "cv_strong_hit": 0.472
   }
 }
