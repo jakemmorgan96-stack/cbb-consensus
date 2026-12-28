@@ -61,24 +61,37 @@ Results log: 2039 games graded (2026-11-05 to 2026-12-23)
     Market line    miss 9.9
     (3-day swings in W-L are mostly luck; the avg-miss trend and CLV are the steadier signals)
 
-  Calibration (from 2039 graded games, 2026-12-27), fitted on bet results:
+  Calibration (from 2039 graded games, 2026-12-28), fitted on bet results:
     spread: no model beats a coin flip out-of-sample yet (market only)
-    total:  no model beats a coin flip out-of-sample yet (market only); best test hit rate 44%
+    total:  no model beats a coin flip out-of-sample yet (market only); best test hit rate 47%
 
   Bart Torvik       0 games
-      (49 KB page)  Scheduled MBB games for 20261227 and - Customizable College Basketball Tempo Free Stats - T-Rank NCAA-M NCAA-M NCAA-W Stats Player Stats Game Stats Team Stats Player Charts Game Charts Team Charts Program Charts Team Bubbles Player Bubbles Shooting Splits Shot Charts Coach Challenges Tourney Stats 
-  Haslametrics      0 games
-      (0 KB page) []
-  WARNING Massey: skipped a game where both teams read as 'Southern': 'Mon 12.28 | 3:00.PM.ET | Southern N.O. | @ Southern Univ | (8-3) | # 313 (2-11) | 0 | 0 | 64 | 100 | 1 % | 99 % | --- | '
+      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
+  Haslametrics     11 games
+  WARNING Massey: skipped a game where both teams read as 'Southern': 'Mon 12.28 | 3:00.PM.ET | Southern N.O. | @ Southern Univ | (8-3) | # 312 (2-11) | 0 | 0 | 64 | 100 | 1 % | 99 % | --- | '
   Massey           18 games
-  Talisman Red      0 games
-      (13 KB page)  Talisman Red's College Basketball Computer Ratings Talisman Red's College Basketball Computer Ratings Division I Game Predictions Predictions listed here already include home advantage, where needed. A negative number means the team in the Away column is favored. If you would like the original text
-      Dunkel loader: 0 clicks, 0 cards, last -, stopped: no load-more button
-      Dunkel loader: 0 clicks, 0 cards, last -, stopped: no load-more button
-      Dunkel loader: 0 clicks, 0 cards, last -, stopped: no load-more button
-      Dunkel loader: 0 clicks, 0 cards, last -, stopped: no load-more button
-  Dunkel            0 games
-      (4 KB page) HOME PICKS RESULTS RANKINGS NEWS ABOUT US FAQ CONTACT NCAA PICKS & PREDICTIONS EXPERT COLLEGE BASKETBALL BETTING PREDICTIONS BET ON MARCH MADNESS View the best NCAA Basketball picks for free, as predicted by The Dunkel Index, widely considered the best in the business. Date ALL Sport BASKETBALL Leag
-  Sasser            0 games
-      (285 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more College Basketball Bets Model projections Sports Prediction Model CBB Predictions Sunday, December 27 · Today's games Game Projections No game projections for today Check back wh
-No games with enough model projections. Run with --dump and check the cache/ pages.
+  Talisman Red     11 games
+      Dunkel loader: 3 clicks, 10 cards, last Monday: 28 December | 18:00, stopped: nothing new loaded
+  Dunkel           10 games
+  Sasser           11 games
+  Market (ESPN/DK)   11 games
+  Plays locked at the morning run; late adds (line moved into a play): 0
+
+11 games -> cbb_consensus_20261228.csv, cbb_consensus_20261228.html
+
+Blended model = market only right now (no model's disagreement with the market has predicted bet
+results better than a coin flip in testing yet), so there are no picks.
+The model-average and Torvik columns in the sheet are still there for tracking.
+
+Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
+2:00 PM  Charleston Southe Old Dominion      no edge                               no edge               
+4:00 PM  Jackson St.       Mississippi       no edge                               no edge               
+4:00 PM  Gardner Webb      Kentucky          no edge                               no edge               
+4:30 PM  Stetson           Central Arkansas  no edge                               no edge               
+4:30 PM  Campbell          Mississippi St.   no edge                               no edge               
+4:30 PM  Mississippi Valle Texas Tech        no edge                               no edge               
+5:00 PM  Louisiana Monroe  Oklahoma          no edge                               no edge               
+5:00 PM  Washington St.    LSU               no edge                               no edge               
+5:00 PM  West Florida      Tarleton St.      no edge                               no edge               
+6:00 PM  Incarnate Word    Arizona           no edge                               no edge               
+7:00 PM  Cornell           Washington        no edge                               no edge               
