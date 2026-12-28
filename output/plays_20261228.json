@@ -1,4 +1,82 @@
 {
- "locked": {},
+ "locked": {
+  "Washington St.|LSU": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "8:53 AM AZ"
+  },
+  "Cornell|Washington": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "8:53 AM AZ"
+  },
+  "Campbell|Mississippi St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "8:53 AM AZ"
+  },
+  "Incarnate Word|Arizona": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "8:53 AM AZ"
+  },
+  "Jackson St.|Mississippi": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "8:53 AM AZ"
+  },
+  "Stetson|Central Arkansas": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "8:53 AM AZ"
+  },
+  "Mississippi Valley St.|Texas Tech": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "8:53 AM AZ"
+  },
+  "Gardner Webb|Kentucky": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "8:53 AM AZ"
+  },
+  "Louisiana Monroe|Oklahoma": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "8:53 AM AZ"
+  },
+  "Charleston Southern|Old Dominion": {
+   "tier": "B",
+   "dog": "Charleston Southern",
+   "pts": 12.5,
+   "play": "B: Charleston Southern +12.5",
+   "at": "8:53 AM AZ"
+  },
+  "West Florida|Tarleton St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "8:53 AM AZ"
+  }
+ },
  "adds": {}
 }

@@ -65,8 +65,8 @@ Results log: 2039 games graded (2026-11-05 to 2026-12-23)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only); best test hit rate 47%
 
-  Bart Torvik       0 games
-      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
+  Bart Torvik    using the page fetched earlier in this run
+  Bart Torvik      11 games
   Haslametrics     11 games
   WARNING Massey: skipped a game where both teams read as 'Southern': 'Mon 12.28 | 3:00.PM.ET | Southern N.O. | @ Southern Univ | (8-3) | # 312 (2-11) | 0 | 0 | 64 | 100 | 1 % | 99 % | --- | '
   Massey           18 games
@@ -88,10 +88,10 @@ Start    Away              Home              Spread pick                   Flag 
 4:00 PM  Jackson St.       Mississippi       no edge                               no edge               
 4:00 PM  Gardner Webb      Kentucky          no edge                               no edge               
 4:30 PM  Stetson           Central Arkansas  no edge                               no edge               
-4:30 PM  Campbell          Mississippi St.   no edge                               no edge               
 4:30 PM  Mississippi Valle Texas Tech        no edge                               no edge               
+4:30 PM  Campbell          Mississippi St.   no edge                               no edge               
 5:00 PM  Louisiana Monroe  Oklahoma          no edge                               no edge               
-5:00 PM  Washington St.    LSU               no edge                               no edge               
 5:00 PM  West Florida      Tarleton St.      no edge                               no edge               
+5:00 PM  Washington St.    LSU               no edge                               no edge               
 6:00 PM  Incarnate Word    Arizona           no edge                               no edge               
 7:00 PM  Cornell           Washington        no edge                               no edge               
