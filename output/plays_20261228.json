@@ -78,5 +78,12 @@
    "at": "8:53 AM AZ"
   }
  },
- "adds": {}
+ "adds": {
+  "West Florida|Tarleton St.": {
+   "tier": "B",
+   "dog": "West Florida",
+   "pts": 7.5,
+   "at": "4:36 PM AZ"
+  }
+ }
 }
