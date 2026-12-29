@@ -86,8 +86,8 @@ The model-average and Torvik columns in the sheet are still there for tracking.
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
 2:00 PM  Bethune Cookman   Cincinnati        no edge                               no edge               
 3:00 PM  Syracuse          Florida St.       no edge                               no edge               
-3:00 PM  South Carolina St South Carolina    no edge                               no edge               
 3:00 PM  Delaware St.      Rutgers           no edge                               no edge               
+3:00 PM  South Carolina St South Carolina    no edge                               no edge               
 3:00 PM  LIU               Florida           no edge                               no edge               
 3:00 PM  Coppin St.        UMBC              no edge                               no edge               
 3:00 PM  Maine             Brown             no edge                               no edge               
@@ -100,17 +100,17 @@ Start    Away              Home              Spread pick                   Flag 
 4:00 PM  Mississippi Valle Baylor            no edge                               no edge               
 4:00 PM  Fairleigh Dickins Villanova         no edge                               no edge               
 4:00 PM  Quinnipiac        Rider             no edge                               no edge               
+4:00 PM  Marist            Mount St. Mary's  no edge                               no edge               
 4:00 PM  Norfolk St.       Tennessee         no edge                               no edge               
 4:00 PM  Drake             Indiana St.       no edge                               no edge               
 4:00 PM  North Florida     Georgia           no edge                               no edge               
-4:00 PM  Marist            Mount St. Mary's  no edge                               no edge               
 4:30 PM  Northwestern St.  Stephen F. Austin no edge                               no edge               
 5:00 PM  N.C. State        Miami FL          no edge                               no edge               
-5:00 PM  Prairie View A&M  Texas A&M         no edge                               no edge               
 5:00 PM  New Hampshire     Iowa St.          no edge                               no edge               
+5:00 PM  Prairie View A&M  Texas A&M         no edge                               no edge               
 5:00 PM  Denver            Colorado          no edge                               no edge               
 5:00 PM  Alcorn St.        Vanderbilt        no edge                               no edge               
 5:00 PM  Penn              Michigan St.      no edge                               no edge               
 5:00 PM  UT Rio Grande Val Arkansas          no edge                               no edge               
+5:00 PM  Illinois Chicago  Murray St.        no edge                               no edge               
 5:00 PM  Illinois St.      Evansville        no edge                               no edge               
-5:00 PM  Oral Roberts      TCU               no edge                               no edge               
