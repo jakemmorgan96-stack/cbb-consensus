@@ -1,4 +1,3 @@
-  Graded 11 finished games.
 Results log: 2050 games graded (2026-11-05 to 2026-12-28)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
@@ -70,12 +69,13 @@ Results log: 2050 games graded (2026-11-05 to 2026-12-28)
   Bart Torvik      55 games
   Haslametrics     55 games
   Massey           56 games
-  Talisman Red     56 games
+  Talisman Red     55 games
       Dunkel loader: 3 clicks, 10 cards, last Tuesday: 29 December | 15:00, stopped: nothing new loaded
-  Dunkel            8 games
-  Sasser            4 games
-  Market (ESPN/DK)   55 games
-  Plays locked at the morning run; late adds (line moved into a play): 0
+  Dunkel            9 games
+  Sasser           55 games
+  Market (ESPN/DK)   50 games
+  Kept 5 lines from today's earlier run that are no longer posted (games started/finished)
+  Plays locked at the morning run; late adds (line moved into a play): 1
 
 55 games -> cbb_consensus_20261229.csv, cbb_consensus_20261229.html
 
@@ -84,33 +84,33 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-9:00 AM  Virginia          Clemson           no edge                               no edge               
-11:00 AM Texas A&M Corpus  Houston           no edge                               no edge               
-11:00 AM Houston Christian Oklahoma St.      no edge                               no edge               
-11:00 AM Stonehill         Dartmouth         no edge                               no edge               
-11:00 AM Harvard           Bryant            no edge                               no edge               
 2:00 PM  Bethune Cookman   Cincinnati        no edge                               no edge               
 3:00 PM  Syracuse          Florida St.       no edge                               no edge               
-3:00 PM  LIU               Florida           no edge                               no edge               
 3:00 PM  South Carolina St South Carolina    no edge                               no edge               
 3:00 PM  Delaware St.      Rutgers           no edge                               no edge               
+3:00 PM  LIU               Florida           no edge                               no edge               
 3:00 PM  Coppin St.        UMBC              no edge                               no edge               
 3:00 PM  Maine             Brown             no edge                               no edge               
-3:30 PM  Columbia          Albany            no edge                               no edge               
 3:30 PM  Radford           Maryland          no edge                               no edge               
+3:30 PM  Columbia          Albany            no edge                               no edge               
 4:00 PM  Seattle           Illinois          no edge                               no edge               
-4:00 PM  Siena             Fairfield         no edge                               no edge               
 4:00 PM  Iona              Merrimack         no edge                               no edge               
+4:00 PM  Siena             Fairfield         no edge                               no edge               
+4:00 PM  Northern Iowa     Belmont           no edge                               no edge               
 4:00 PM  Mississippi Valle Baylor            no edge                               no edge               
-4:00 PM  Drake             Indiana St.       no edge                               no edge               
+4:00 PM  Fairleigh Dickins Villanova         no edge                               no edge               
 4:00 PM  Quinnipiac        Rider             no edge                               no edge               
 4:00 PM  Norfolk St.       Tennessee         no edge                               no edge               
-4:00 PM  Northern Iowa     Belmont           no edge                               no edge               
+4:00 PM  Drake             Indiana St.       no edge                               no edge               
 4:00 PM  North Florida     Georgia           no edge                               no edge               
-4:00 PM  Fairleigh Dickins Villanova         no edge                               no edge               
 4:00 PM  Marist            Mount St. Mary's  no edge                               no edge               
 4:30 PM  Northwestern St.  Stephen F. Austin no edge                               no edge               
 5:00 PM  N.C. State        Miami FL          no edge                               no edge               
 5:00 PM  Prairie View A&M  Texas A&M         no edge                               no edge               
-5:00 PM  UT Rio Grande Val Arkansas          no edge                               no edge               
+5:00 PM  New Hampshire     Iowa St.          no edge                               no edge               
+5:00 PM  Denver            Colorado          no edge                               no edge               
+5:00 PM  Alcorn St.        Vanderbilt        no edge                               no edge               
 5:00 PM  Penn              Michigan St.      no edge                               no edge               
+5:00 PM  UT Rio Grande Val Arkansas          no edge                               no edge               
+5:00 PM  Illinois St.      Evansville        no edge                               no edge               
+5:00 PM  Oral Roberts      TCU               no edge                               no edge               

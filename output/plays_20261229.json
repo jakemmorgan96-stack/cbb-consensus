@@ -386,5 +386,12 @@
    "at": "6:56 AM AZ"
   }
  },
- "adds": {}
+ "adds": {
+  "Denver|Colorado": {
+   "tier": "B",
+   "dog": "Denver",
+   "pts": 13.5,
+   "at": "12:56 PM AZ"
+  }
+ }
 }
