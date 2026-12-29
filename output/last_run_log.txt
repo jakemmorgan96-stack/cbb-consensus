@@ -66,7 +66,7 @@ Results log: 2039 games graded (2026-11-05 to 2026-12-23)
     total:  no model beats a coin flip out-of-sample yet (market only); best test hit rate 47%
 
   Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      14 games
+  Bart Torvik      16 games
   Haslametrics     11 games
   WARNING Massey: skipped a game where both teams read as 'Southern': 'Mon 12.28 | 3:00.PM.ET | Southern N.O. | @ Southern Univ | (8-3) | # 312 (2-11) | 0 | 0 | 64 | 100 | 1 % | 99 % | --- | '
   Massey           18 games
@@ -74,28 +74,30 @@ Results log: 2039 games graded (2026-11-05 to 2026-12-23)
       Dunkel loader: 3 clicks, 10 cards, last Monday: 28 December | 18:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           11 games
-  Market (ESPN/DK)    5 games
-  Kept 6 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)    1 games
+  Kept 10 lines from today's earlier run that are no longer posted (games started/finished)
   Plays locked at the morning run; late adds (line moved into a play): 1
 
-14 games -> cbb_consensus_20261228.csv, cbb_consensus_20261228.html
+16 games -> cbb_consensus_20261228.csv, cbb_consensus_20261228.html
 
 Blended model = market only right now (no model's disagreement with the market has predicted bet
 results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-5:00 PM  Louisiana Monroe  Oklahoma          no edge                               no edge               
-5:00 PM  West Florida      Tarleton St.      no edge                               no edge               
-5:00 PM  Washington St.    LSU               no edge                               no edge               
-6:00 PM  Incarnate Word    Arizona           no edge                               no edge               
 7:00 PM  Cornell           Washington        no edge                               no edge               
+         Louisiana Monroe  Oklahoma          no edge                               no edge               
+         West Florida      Tarleton St.      no edge                               no edge               
          Jackson St.       Mississippi       no edge                               no edge               
          Stetson           Central Arkansas  no edge                               no edge               
          Mississippi Valle Texas Tech        no edge                               no edge               
+         Washington St.    LSU               no edge                               no edge               
          Campbell          Mississippi St.   no edge                               no edge               
          Charleston Southe Old Dominion      no edge                               no edge               
+         Incarnate Word    Arizona           no edge                               no edge               
          Gardner Webb      Kentucky          no edge                               no edge               
+         Columbia          Presbyterian                                                                  
+         Notre Dame        James Madison                                                                 
          St. Thomas        Florida Atlantic                                                              
          Columbia          UNC Wilmington                                                                
          Florida           Florida Gulf Coas                                                             
