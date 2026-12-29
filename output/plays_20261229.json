@@ -1,0 +1,390 @@
+{
+ "locked": {
+  "Syracuse|Florida St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "San Diego St.|UCLA": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "N.C. State|Miami FL": {
+   "tier": "B",
+   "dog": "N.C. State",
+   "pts": 8.5,
+   "play": "B: N.C. State +8.5",
+   "at": "6:56 AM AZ"
+  },
+  "Seattle|Illinois": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Virginia|Clemson": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Pepperdine|Loyola Marymount": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Siena|Fairfield": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Penn|Michigan St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Illinois Chicago|Murray St.": {
+   "tier": "B",
+   "dog": "Illinois Chicago",
+   "pts": 11.5,
+   "play": "B: Illinois Chicago +11.5",
+   "at": "6:56 AM AZ"
+  },
+  "Pacific|Utah St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Texas A&M Corpus Chris|Houston": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Illinois St.|Evansville": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Valparaiso|Bradley": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Bethune Cookman|Cincinnati": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Drake|Indiana St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Northern Iowa|Belmont": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Houston Christian|Oklahoma St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Samford|Alabama": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Lamar|Boise St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Fresno St.|UC Irvine": {
+   "tier": "B",
+   "dog": "Fresno St.",
+   "pts": 11.5,
+   "play": "B: Fresno St. +11.5",
+   "at": "6:56 AM AZ"
+  },
+  "Yale|San Francisco": {
+   "tier": "B",
+   "dog": "Yale",
+   "pts": 5.5,
+   "play": "B: Yale +5.5",
+   "at": "6:56 AM AZ"
+  },
+  "New Orleans|Kansas": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Southern Illinois|Arizona St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Oral Roberts|TCU": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Harvard|Bryant": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Princeton|Saint Mary's": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "LIU|Florida": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "North Florida|Georgia": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Northwestern St.|Stephen F. Austin": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Prairie View A&M|Texas A&M": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "UT Rio Grande Valley|Arkansas": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "South Dakota St.|Nevada": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "East Texas A&M|Texas": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Iona|Merrimack": {
+   "tier": "B",
+   "dog": "Iona",
+   "pts": 3.5,
+   "play": "B: Iona +3.5",
+   "at": "6:56 AM AZ"
+  },
+  "New Hampshire|Iowa St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Air Force|Utah": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Denver|Colorado": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Alcorn St.|Vanderbilt": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Radford|Maryland": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Marist|Mount St. Mary's": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "South Dakota|Iowa": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Nebraska Omaha|Kansas St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Fairleigh Dickinson|Villanova": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "UTSA|Minnesota": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Columbia|Albany": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Coppin St.|UMBC": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Delaware St.|Rutgers": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Mississippi Valley St.|Baylor": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "South Carolina St.|South Carolina": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Norfolk St.|Tennessee": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Morgan St.|Auburn": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Stonehill|Dartmouth": {
+   "tier": "B",
+   "dog": "Stonehill",
+   "pts": 6.5,
+   "play": "B: Stonehill +6.5",
+   "at": "6:56 AM AZ"
+  },
+  "Quinnipiac|Rider": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Maine|Brown": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  },
+  "Chicago St.|Northwestern": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:56 AM AZ"
+  }
+ },
+ "adds": {}
+}
