@@ -11,6 +11,14 @@ OUT = Path(__file__).resolve().parent / "output"
 
 
 
+
+def _tvs(r):
+    try:
+        import sys as _s; _s.path.insert(0, "tools"); from report_image import torvik_vs
+        return torvik_vs(r)
+    except Exception:
+        return True
+
 def az(start: str) -> str:
     """Sheet times are Pacific; show Arizona (PT + 1 hour in winter)."""
     import datetime as _dt
@@ -47,7 +55,7 @@ def main():
     for r in rows:
         pl = (r.get("Play") or "").strip()
         if pl:
-            plays["add" if pl.startswith("ADD") else "A" if pl.startswith("A:") else "B" if pl.startswith(("B:", "B-:")) else "bw" if pl.startswith("BW:") else "skip"].append(
+            plays["add" if pl.startswith("ADD") else "A" if pl.startswith("A:") else "B" if (pl.startswith("B-:") or (pl.startswith("B:") and _tvs(r))) else "bw" if pl.startswith(("BW:", "B:")) else "skip"].append(
                 (az(r.get("Start") or ""), pl.split(": ", 1)[-1], f"{r['Away']} @ {r['Home']}"))
         watch = (r.get("Torvik watch (test)") or "").strip()
         rdog = (r.get("Road-dog test") or "").strip()
@@ -77,14 +85,10 @@ def main():
             tags += f'<span class="tag pa">LATE {e(pl)}</span>'
         elif pl.startswith("A:"):
             tags += f'<span class="tag pa">PLAY A: {e(pl[3:])}</span>'
+        elif pl.startswith("B:") and not _tvs(r):
+            tags += f'<span class="tag sk">B watch (no bet): {e(pl[3:])}</span>'
         elif pl.startswith("B:"):
             tags += f'<span class="tag pb">PLAY B: {e(pl[3:])}</span>'
-            try:
-                import sys as _s; _s.path.insert(0, "tools"); from report_image import torvik_vs
-                if torvik_vs(r):
-                    tags += '<span class="tag w">Torvik-vs</span>'
-            except Exception:
-                pass
         elif pl.startswith("BW:"):
             tags += f'<span class="tag sk">B watch (no bet): {e(pl[4:])}</span>'
         elif pl.startswith("B-:"):
