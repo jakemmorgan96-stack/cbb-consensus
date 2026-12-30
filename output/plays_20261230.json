@@ -1,0 +1,306 @@
+{
+ "locked": {
+  "Louisville|Virginia Tech": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "USC|Purdue": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Xavier|Georgetown": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "St. John's|Providence": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Seton Hall|DePaul": {
+   "tier": "A",
+   "dog": "Seton Hall",
+   "pts": 5.5,
+   "play": "A: Seton Hall +5.5",
+   "at": "7:04 AM AZ"
+  },
+  "Saint Louis|Fordham": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Oregon|Ohio St.": {
+   "tier": "B",
+   "dog": "Oregon",
+   "pts": 8.5,
+   "play": "B: Oregon +8.5",
+   "at": "7:04 AM AZ"
+  },
+  "George Washington|Loyola Chicago": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "California|North Carolina": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "VCU|St. Bonaventure": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Temple|Rice": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "South Florida|Tulsa": {
+   "tier": "B",
+   "dog": "South Florida",
+   "pts": 3.5,
+   "play": "B: South Florida +3.5",
+   "at": "7:04 AM AZ"
+  },
+  "Stanford|Notre Dame": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Akron|Massachusetts": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "East Tennessee St.|Mercer": {
+   "tier": "SKIP",
+   "dog": "East Tennessee St.",
+   "pts": null,
+   "play": "skip East Tennessee St. (line moved to Mercer)",
+   "at": "7:04 AM AZ"
+  },
+  "Davidson|Duquesne": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Duke|Georgia Tech": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Colorado St.|Wisconsin": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Richmond|George Mason": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Rhode Island|Saint Joseph's": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Northern Illinois|Youngstown St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Tulane|UAB": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Toledo|Michigan": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "American|Lehigh": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Green Bay|Oakland": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Chattanooga|Western Carolina": {
+   "tier": "B",
+   "dog": "Chattanooga",
+   "pts": 2.5,
+   "play": "B: Chattanooga +2.5",
+   "at": "7:04 AM AZ"
+  },
+  "Tennessee Tech|Wofford": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Milwaukee|Detroit Mercy": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "IU Indy|Northern Kentucky": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "East Carolina|Memphis": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Lindenwood|SIUE": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "La Salle|Dayton": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Furman|VMI": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Colgate|Bucknell": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Robert Morris|Purdue Fort Wayne": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Army|Holy Cross": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Wright St.|Cleveland St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Stetson|Little Rock": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Morehead St.|Tennessee Martin": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Lafayette|Navy": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "New Haven|Nebraska": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "The Citadel|UNC Greensboro": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  },
+  "Boston University|Loyola MD": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:04 AM AZ"
+  }
+ },
+ "adds": {}
+}
