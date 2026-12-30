@@ -43,11 +43,11 @@ def main():
         elif f"{base} (not in avg)" in hdr:
             models.append((f"{base} (not in avg)", short + "*"))
     cards, n_watch, n_bet = [], 0, 0
-    plays = {"A": [], "B": [], "B-": [], "skip": [], "add": []}
+    plays = {"A": [], "B": [], "B-": [], "skip": [], "add": [], "bw": []}
     for r in rows:
         pl = (r.get("Play") or "").strip()
         if pl:
-            plays["add" if pl.startswith("ADD") else "A" if pl.startswith("A:") else "B" if pl.startswith(("B:", "B-:")) else "skip"].append(
+            plays["add" if pl.startswith("ADD") else "A" if pl.startswith("A:") else "B" if pl.startswith(("B:", "B-:")) else "bw" if pl.startswith("BW:") else "skip"].append(
                 (az(r.get("Start") or ""), pl.split(": ", 1)[-1], f"{r['Away']} @ {r['Home']}"))
         watch = (r.get("Torvik watch (test)") or "").strip()
         rdog = (r.get("Road-dog test") or "").strip()
@@ -82,6 +82,8 @@ def main():
                     tags += '<span class="tag w">Torvik-vs</span>'
             except Exception:
                 pass
+        elif pl.startswith("BW:"):
+            tags += f'<span class="tag sk">B watch (no bet): {e(pl[4:])}</span>'
         elif pl.startswith("B-:"):
             tags += f'<span class="tag pb">PLAY B: {e(pl[4:])}</span><span class="tag w">Torvik-vs</span>'
         elif pl:
@@ -126,7 +128,7 @@ def main():
     def plist(items):
         return "".join(f"<div>{e(t)} &nbsp;<b>{e(p)}</b> <span class='s'>{e(m)}</span></div>" for t, p, m in items) or "<div class='s'>none today</div>"
     plays_html = (f"<div class='plays'><h2>Play A (best bets)</h2>{plist(plays['A'])}"
-                  f"<h2>Play B (half stake; Torvik-vs flagged on the card)</h2>{plist(plays['B'])}"
+                  f"<h2>Play B (half stake; Torvik leans to the favorite)</h2>{plist(plays['B'])}"
                   + (f"<h2>B- (Torvik disagrees: smallest stake or skip)</h2>{plist(plays['B-'])}" if plays['B-'] else "")
                   + (f"<h2>Late adds (line moved into a play after the morning)</h2>{plist(plays['add'])}" if plays['add'] else "")
                   + (f"<h2>Skip (line moved to the favorite)</h2>{plist(plays['skip'])}" if plays['skip'] else "")

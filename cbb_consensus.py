@@ -763,8 +763,9 @@ def play_tier(ml, tl, msl, ol):
         # Nov and Dec, vs 100-63 (61%) when neither does. Graded from Dec 22.
         if (tl is not None and tl - ml >= 1.5) != (msl is not None and msl - ml >= 1.5):
             return ""
-        # B- (Torvik leans 1.5+ to the favorite) merged into B on Dec 21: 49-28 vs 51-35, no real difference
-        return "B"
+        # Dec 30: B is now ONLY the Torvik-vs plays (Torvik leans 1.5+ to the favorite): 11-6 live,
+        # 49-28 backtest. The rest went 13-19 (41%) live since Dec 15 -> "BW" (B watch), tracked, no bet.
+        return "B" if tl is not None and tl - ml <= -1.5 else "BW"
     return ""
 WATCH_GAP = (3.0, 5.0)         # Torvik vs opening line, points
 WATCH_MAX_LINE = 20.0          # skip games with a market spread of 20+ (big gaps on huge favorites lose)
@@ -1648,6 +1649,7 @@ def results_summary(sites: list[str]) -> str:
             f"      B with Torvik leaning favorite (old B-, tracked inside B): {fmt(*tw_.get('Bsub', [0, 0]))}"
                 f"   [backtest 49-28, 64%; split back out if it stays clearly ahead by mid-Jan]",
             f"    skipped (line moved 2+ to the favorite):      {fmt(*tw_['SKIP'])}   [backtest 50-57, 47%]",
+            f"    B watch (old regular B, no bet; since Dec 31):   {fmt(*tw_.get('BW', [0, 0]))}   [live Dec 15-29: 13-19, 41%]",
             f"    late adds (line moved into a play after the morning): {fmt(*tw_.get('ADD', [0, 0]))}",
             f"    Short-dog test, road dog 3 or less, line not against (since {SHORTDOG_START}): {fmt(sw_, sl_)}   [backtest 101-58, 64%]",
             f"    Torvik 3+ under the total (tracking):        {fmt(uw, ul)}   [backtest 183-155, 54%]",

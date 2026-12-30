@@ -22,8 +22,10 @@ OUT = ROOT / "output"
 SYSTEM = [
     ("A", "Road dog of 14 or less; Torvik AND Massey both 1.5+ pts on the dog; line hasn't moved 2+ to the favorite",
      "46-20 (70%)"),
-    ("B", "Road dog of 14 or less; line has moved toward the dog since it opened; no single model leans dog "
-     "(old B- merged in). Smaller stake than A", "100-63 (61%)"),
+    ("B", "Road dog of 14 or less; line has moved toward the dog since it opened; Torvik leans 1.5+ to the "
+     "favorite (Torvik-vs). Half stake", "49-28 (64%)"),
+    ("B watch", "Same line move, but Torvik not leaning favorite. 13-19 live since Dec 15, so tracking only, no bet",
+     "51-35 (59%)"),
     ("Short dog", "Test: road dog of 3 or less, line not moved toward the favorite. Tracking, not a bet yet",
      "101-58 (64%)"),
     ("Late add", "Not a play in the morning; line moved into a play later in the day", "new"),
@@ -96,7 +98,10 @@ def last7(day: dt.date) -> dict:
             pts = e["pts"] if e["tier"] != "SKIP" else (-ml if e["dog"] == r["away"] else ml)
             m = sc[e["dog"]] - sc[opp] + pts
             if m:
-                tier = name or {"SKIP": "Skip", "B-": "B"}.get(e["tier"], e["tier"])
+                tier = name or {"SKIP": "Skip", "B-": "B", "BW": "B watch"}.get(e["tier"], e["tier"])
+                if tier == "B" and e["tier"] == "B" and not (e["dog"] == r["away"] and r.get("torvik_line")
+                                                              and float(r["torvik_line"]) - ml <= -1.5):
+                    tier = "B watch"          # old regular B counts as B watch in the last-7 record
                 b = rec.setdefault(tier, [0, 0]); b[0] += m > 0; b[1] += m < 0
                 if tier == "B" and e["dog"] == r["away"] and r.get("torvik_line") \
                         and float(r["torvik_line"]) - ml <= -1.5:
@@ -132,18 +137,20 @@ def main(argv=None):
                 tier, txt = "Skip", pl[5:].split(" (line moved")[0]
             else:
                 tier, txt = pl.split(": ", 1)
-                tier = "B" if tier == "B-" else tier
+                tier = {"B-": "B", "BW": "B watch"}.get(tier, tier)
+                if tier == "B" and not torvik_vs(r):
+                    tier = "B watch"
             plays.append((tier, txt, r))
         elif sd:
             plays.append(("Short dog", sd, r))
-    rank = {"A": 0, "Late add": 1, "B": 2, "B-": 3, "Short dog": 4, "Skip": 5}
+    rank = {"A": 0, "Late add": 1, "B": 2, "B watch": 3, "Short dog": 4, "Skip": 5}
     plays.sort(key=lambda p: (rank.get(p[0], 9), dt.datetime.strptime(az(p[2].get("Start") or "11:59 PM"), "%I:%M %p")
                               if (p[2].get("Start") or "").strip() else dt.datetime.max))
     l7 = last7(day)
 
     W, pad = 1500, 40
     colors = {"A": ("#1f9d55", "white"), "B": ("#dff5e8", "#11683a"), "B-": ("#eef2f7", "#475569"),
-              "Short dog": ("#e3edff", "#1d4ea8"), "Late add": ("#fff3cd", "#7a5b00"), "Skip": ("#f8e1e1", "#8a2a2a")}
+              "Short dog": ("#e3edff", "#1d4ea8"), "B watch": ("#f1f1f1", "#666"), "Late add": ("#fff3cd", "#7a5b00"), "Skip": ("#f8e1e1", "#8a2a2a")}
     F = font
     probe = ImageDraw.Draw(Image.new("RGB", (10, 10)))
     sys_rows = [(n, wrap(probe, txt, F(False, 21), 640), bt) for n, txt, bt in SYSTEM]
@@ -170,7 +177,7 @@ def main(argv=None):
         dog = txt if tier == "Skip" else txt.rpartition(" ")[0]
         opp = r["Home"] if dog == r["Away"] else r["Away"]
         d.text((cols[1], y + 13), txt, font=F(tier == "A", 26), fill="#111")
-        if tier == "B" and torvik_vs(r):
+        if False and tier == "B" and torvik_vs(r):
             x0 = cols[1] + d.textlength(txt, font=F(False, 26)) + 14
             d.rounded_rectangle((x0, y + 14, x0 + 118, y + 44), radius=7, fill="#fde8d8")
             d.text((x0 + 8, y + 18), "Torvik-vs", font=F(True, 18), fill="#9a3412")
@@ -198,7 +205,7 @@ def main(argv=None):
         w_, l_ = l7.get(n, (0, 0))
         d.text((scol[3], y + 13), f"{w_}-{l_} ({100 * w_ / (w_ + l_):.0f}%)" if w_ + l_ else "–",
                font=F(n == "A", 22), fill="#333")
-        if n == "B" and l7.get("Bsub"):
+        if False and n == "B" and l7.get("Bsub"):
             sw, sl = l7["Bsub"]
             d.text((scol[3], y + 43), f"Torvik-vs: {sw}-{sl}", font=F(False, 19), fill="#777")
             d.text((scol[2], y + 43), "Torvik-vs: 49-28", font=F(False, 19), fill="#777")
