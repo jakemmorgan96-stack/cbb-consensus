@@ -1,4 +1,3 @@
-  Graded 55 finished games.
 Results log: 2105 games graded (2026-11-05 to 2026-12-29)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
@@ -43,9 +42,11 @@ Results log: 2105 games graded (2026-11-05 to 2026-12-29)
     B- (old label, through Dec 21):              8-3 (73%)
       B with Torvik leaning favorite (old B-, tracked inside B): 11-6 (65%)   [backtest 49-28, 64%; split back out if it stays clearly ahead by mid-Jan]
     skipped (line moved 2+ to the favorite):      4-10 (29%)   [backtest 50-57, 47%]
+    B watch (old regular B, no bet; since Dec 31):   no graded games yet   [live Dec 15-29: 13-19, 41%]
     late adds (line moved into a play after the morning): 5-1 (83%)
     Short-dog test, road dog 3 or less, line not against (since 2026-12-22): 2-3 (40%)   [backtest 101-58, 64%]
     Torvik 3+ under the total (tracking):        48-57 (46%)   [backtest 183-155, 54%]
+    Steam fav, home fav whose line moved 2+ its way (since 2026-12-31): no graded games yet   [backtest 139-112, 55%]
     Consensus under, 3+ of 4 models 2+ under (since 2026-12-22): 11-12 (48%)   [backtest 153-123, 55%]
     Blowout under, spread 20+ (since 2026-12-18): 49-43 (53%)   [backtest 201-156, 56%]
     health check, ALL road dogs of 14 or less, last 14 days: 84-82 (51%)  <-- below break-even: road-dog edge may be gone, cut or stop B plays
@@ -66,20 +67,16 @@ Results log: 2105 games graded (2026-11-05 to 2026-12-29)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      43 games
+  Bart Torvik       0 games
+      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
   Haslametrics     43 games
   Massey           43 games
   Talisman Red     43 games
-      Dunkel loader: 3 clicks, 10 cards, last Tuesday: 29 December | 19:00, stopped: nothing new loaded
-      Dunkel loader: 3 clicks, 10 cards, last Tuesday: 29 December | 19:00, stopped: nothing new loaded
-      Dunkel loader: 3 clicks, 10 cards, last Tuesday: 29 December | 19:00, stopped: nothing new loaded
-      Dunkel loader: 3 clicks, 10 cards, last Wednesday: 30 December | 11:00, stopped: nothing new loaded
-  Dunkel         loaded on retry
-  Dunkel            3 games
-  Sasser            0 games
-      (118 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon CBB Predictions Wednesday, December 30 · Today's games Game Projections Today No game projections for today Check back when today's slate is available. © 2026 David Sasser Portfolio 
-  Market (ESPN/DK)   43 games
+      Dunkel loader: 3 clicks, 10 cards, last Wednesday: 30 December | 13:00, stopped: nothing new loaded
+  Dunkel            9 games
+  Sasser           43 games
+  Market (ESPN/DK)   36 games
+  Kept 50 lines from today's earlier run that are no longer posted (games started/finished)
   Plays locked at the morning run; late adds (line moved into a play): 0
 
 43 games -> cbb_consensus_20261230.csv, cbb_consensus_20261230.html
@@ -89,15 +86,8 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-9:00 AM  Toledo            Michigan          no edge                               no edge               
-10:00 AM Chattanooga       Western Carolina  no edge                               no edge               
-11:00 AM Army              Holy Cross        no edge                               no edge               
-11:00 AM Boston University Loyola MD         no edge                               no edge               
-11:00 AM Stanford          Notre Dame        no edge                               no edge               
-11:00 AM New Haven         Nebraska          no edge                               no edge               
-11:00 AM Temple            Rice              no edge                               no edge               
-1:00 PM  Seton Hall        DePaul            no edge                               no edge               
 1:00 PM  Oregon            Ohio St.          no edge                               no edge               
+1:00 PM  Seton Hall        DePaul            no edge                               no edge               
 1:00 PM  Lafayette         Navy              no edge                               no edge               
 1:00 PM  California        North Carolina    no edge                               no edge               
 1:30 PM  American          Lehigh            no edge                               no edge               
@@ -105,17 +95,24 @@ Start    Away              Home              Spread pick                   Flag 
 3:00 PM  East Tennessee St Mercer            no edge                               no edge               
 3:00 PM  Furman            VMI               no edge                               no edge               
 3:00 PM  USC               Purdue            no edge                               no edge               
+3:00 PM  Akron             Massachusetts     no edge                               no edge               
 3:00 PM  Northern Illinois Youngstown St.    no edge                               no edge               
 3:00 PM  St. John's        Providence        no edge                               no edge               
-3:00 PM  Akron             Massachusetts     no edge                               no edge               
 4:00 PM  Green Bay         Oakland           no edge                               no edge               
-4:00 PM  The Citadel       UNC Greensboro    no edge                               no edge               
 4:00 PM  Wright St.        Cleveland St.     no edge                               no edge               
-4:00 PM  Saint Louis       Fordham           no edge                               no edge               
 4:00 PM  La Salle          Dayton            no edge                               no edge               
-4:00 PM  Robert Morris     Purdue Fort Wayne no edge                               no edge               
-4:00 PM  Richmond          George Mason      no edge                               no edge               
-4:00 PM  Rhode Island      Saint Joseph's    no edge                               no edge               
-4:00 PM  Colgate           Bucknell          no edge                               no edge               
+4:00 PM  The Citadel       UNC Greensboro    no edge                               no edge               
 4:00 PM  IU Indy           Northern Kentucky no edge                               no edge               
+4:00 PM  Robert Morris     Purdue Fort Wayne no edge                               no edge               
+4:00 PM  Colgate           Bucknell          no edge                               no edge               
 4:00 PM  Milwaukee         Detroit Mercy     no edge                               no edge               
+4:00 PM  Rhode Island      Saint Joseph's    no edge                               no edge               
+4:00 PM  Richmond          George Mason      no edge                               no edge               
+4:00 PM  Davidson          Duquesne          no edge                               no edge               
+4:00 PM  Saint Louis       Fordham           no edge                               no edge               
+4:30 PM  Tulane            UAB               no edge                               no edge               
+4:30 PM  Duke              Georgia Tech      no edge                               no edge               
+5:00 PM  Louisville        Virginia Tech     no edge                               no edge               
+5:00 PM  Xavier            Georgetown        no edge                               no edge               
+5:00 PM  George Washington Loyola Chicago    no edge                               no edge               
+5:00 PM  Colorado St.      Wisconsin         no edge                               no edge               
