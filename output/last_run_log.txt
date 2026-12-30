@@ -66,15 +66,15 @@ Results log: 2050 games graded (2026-11-05 to 2026-12-28)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
   Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      55 games
+  Bart Torvik      56 games
   Haslametrics     55 games
   Massey           56 games
   Talisman Red     55 games
       Dunkel loader: 3 clicks, 10 cards, last Tuesday: 29 December | 15:00, stopped: nothing new loaded
   Dunkel            9 games
   Sasser           55 games
-  Market (ESPN/DK)   49 games
-  Kept 6 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)   29 games
+  Kept 26 lines from today's earlier run that are no longer posted (games started/finished)
   Plays locked at the morning run; late adds (line moved into a play): 1
 
 55 games -> cbb_consensus_20261229.csv, cbb_consensus_20261229.html
@@ -84,33 +84,33 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-3:00 PM  Syracuse          Florida St.       no edge                               no edge               
-3:00 PM  Coppin St.        UMBC              no edge                               no edge               
-3:00 PM  Delaware St.      Rutgers           no edge                               no edge               
-3:00 PM  South Carolina St South Carolina    no edge                               no edge               
-3:00 PM  LIU               Florida           no edge                               no edge               
-3:00 PM  Maine             Brown             no edge                               no edge               
-3:30 PM  Radford           Maryland          no edge                               no edge               
-3:30 PM  Columbia          Albany            no edge                               no edge               
-4:00 PM  Seattle           Illinois          no edge                               no edge               
-4:00 PM  Iona              Merrimack         no edge                               no edge               
-4:00 PM  Siena             Fairfield         no edge                               no edge               
-4:00 PM  Fairleigh Dickins Villanova         no edge                               no edge               
-4:00 PM  Northern Iowa     Belmont           no edge                               no edge               
-4:00 PM  Mississippi Valle Baylor            no edge                               no edge               
-4:00 PM  Quinnipiac        Rider             no edge                               no edge               
-4:00 PM  Marist            Mount St. Mary's  no edge                               no edge               
-4:00 PM  Norfolk St.       Tennessee         no edge                               no edge               
-4:00 PM  North Florida     Georgia           no edge                               no edge               
-4:00 PM  Drake             Indiana St.       no edge                               no edge               
-4:30 PM  Northwestern St.  Stephen F. Austin no edge                               no edge               
 5:00 PM  N.C. State        Miami FL          no edge                               no edge               
 5:00 PM  New Hampshire     Iowa St.          no edge                               no edge               
+5:00 PM  Alcorn St.        Vanderbilt        no edge                               no edge               
 5:00 PM  Prairie View A&M  Texas A&M         no edge                               no edge               
 5:00 PM  UT Rio Grande Val Arkansas          no edge                               no edge               
-5:00 PM  Denver            Colorado          no edge                               no edge               
-5:00 PM  Alcorn St.        Vanderbilt        no edge                               no edge               
 5:00 PM  Illinois Chicago  Murray St.        no edge                               no edge               
-5:00 PM  Penn              Michigan St.      no edge                               no edge               
+5:00 PM  Nebraska Omaha    Kansas St.        no edge                               no edge               
 5:00 PM  Illinois St.      Evansville        no edge                               no edge               
+5:00 PM  New Orleans       Kansas            no edge                               no edge               
+5:00 PM  UTSA              Minnesota         no edge                               no edge               
 5:00 PM  Oral Roberts      TCU               no edge                               no edge               
+5:00 PM  Penn              Michigan St.      no edge                               no edge               
+5:00 PM  East Texas A&M    Texas             no edge                               no edge               
+5:00 PM  Chicago St.       Northwestern      no edge                               no edge               
+5:00 PM  Denver            Colorado          no edge                               no edge               
+5:30 PM  South Dakota      Iowa              no edge                               no edge               
+5:30 PM  Morgan St.        Auburn            no edge                               no edge               
+6:00 PM  Pacific           Utah St.          no edge                               no edge               
+6:00 PM  Valparaiso        Bradley           no edge                               no edge               
+6:00 PM  Lamar             Boise St.         no edge                               no edge               
+6:00 PM  Fresno St.        UC Irvine         no edge                               no edge               
+6:00 PM  Southern Illinois Arizona St.       no edge                               no edge               
+7:00 PM  Air Force         Utah              no edge                               no edge               
+7:00 PM  Samford           Alabama           no edge                               no edge               
+7:00 PM  Yale              San Francisco     no edge                               no edge               
+7:00 PM  Pepperdine        Loyola Marymount  no edge                               no edge               
+7:00 PM  South Dakota St.  Nevada            no edge                               no edge               
+7:00 PM  Princeton         Saint Mary's      no edge                               no edge               
+7:00 PM  San Diego St.     UCLA              no edge                               no edge               
+         Seattle           Illinois          no edge                               no edge               
