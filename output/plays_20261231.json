@@ -1,0 +1,292 @@
+{
+ "locked": {
+  "Marquette|Creighton": {
+   "tier": "SKIP",
+   "dog": "Marquette",
+   "pts": null,
+   "play": "skip Marquette (line moved to Creighton)",
+   "at": "6:59 AM AZ"
+  },
+  "Connecticut|Butler": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Western Kentucky|Kennesaw St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Charlotte|Florida Atlantic": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Cal St. Northridge|Sacramento St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "North Texas|Wichita St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "FIU|New Mexico St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Middle Tennessee|Jacksonville St.": {
+   "tier": "SKIP",
+   "dog": "Middle Tennessee",
+   "pts": null,
+   "play": "skip Middle Tennessee (line moved to Jacksonville St.)",
+   "at": "6:59 AM AZ"
+  },
+  "Cal Poly|UC Riverside": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Arkansas St.|James Madison": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Louisiana Tech|Coastal Carolina": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Cornell|Gonzaga": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Portland St.|Montana St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Northeastern|Charleston": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Northern Arizona|Weber St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Campbell|UNC Wilmington": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Cal St. Bakersfield|Utah Valley": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Louisiana|Georgia Southern": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Jacksonville|UT Arlington": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Austin Peay|Queens": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "North Florida|Abilene Christian": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "UC San Diego|Cal St. Fullerton": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Florida Gulf Coast|Central Arkansas": {
+   "tier": "B",
+   "dog": "Florida Gulf Coast",
+   "pts": 6.5,
+   "play": "B: Florida Gulf Coast +6.5",
+   "at": "6:59 AM AZ"
+  },
+  "UC Irvine|Long Beach St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "North Carolina A&T|Elon": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Eastern Kentucky|West Florida": {
+   "tier": "A",
+   "dog": "Eastern Kentucky",
+   "pts": 1.5,
+   "play": "A: Eastern Kentucky +1.5",
+   "at": "6:59 AM AZ"
+  },
+  "Drexel|William & Mary": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Utah Tech|Idaho": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Northern Colorado|Montana": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "UC Santa Barbara|Cal Baptist": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Monmouth|Stony Brook": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Southern Miss|Georgia St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "West Georgia|Lipscomb": {
+   "tier": "B",
+   "dog": "West Georgia",
+   "pts": 5.5,
+   "play": "B: West Georgia +5.5",
+   "at": "6:59 AM AZ"
+  },
+  "South Alabama|Marshall": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Southern Utah|Eastern Washington": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Tennessee St.|Southern Indiana": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Southeast Missouri St.|Eastern Illinois": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Troy|Appalachian St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "North Alabama|Bellarmine": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Missouri St.|Sam Houston St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  },
+  "Louisiana Monroe|Old Dominion": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "6:59 AM AZ"
+  }
+ },
+ "adds": {}
+}
