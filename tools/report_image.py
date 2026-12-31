@@ -68,9 +68,9 @@ def az(start: str) -> str:
         return start
 
 
-def last7(day: dt.date) -> dict:
+def last7(day: dt.date, days: int = 7) -> dict:
     """W-L per tier over the 7 days before `day`, from the locked morning plays."""
-    lo = (day - dt.timedelta(days=7)).isoformat()
+    lo = (day - dt.timedelta(days=days)).isoformat()
     hi = (day - dt.timedelta(days=1)).isoformat()
     rec: dict[str, list[int]] = {}
     log = OUT / "results_log.csv"
@@ -106,6 +106,31 @@ def last7(day: dt.date) -> dict:
                 if tier == "B" and e["dog"] == r["away"] and r.get("torvik_line") \
                         and float(r["torvik_line"]) - ml <= -1.5:
                     b = rec.setdefault("Bsub", [0, 0]); b[0] += m > 0; b[1] += m < 0
+    return rec
+
+
+def season(day: dt.date) -> dict:
+    """Each tier's record under TODAY's rules, re-run over every graded game before `day`
+    (morning lines). Updates every day."""
+    rec: dict[str, list[int]] = {}
+    log = OUT / "results_log.csv"
+    if not log.exists():
+        return rec
+    hi = (day - dt.timedelta(days=1)).isoformat()
+    for r in csv.DictReader(open(log, newline="", encoding="utf-8")):
+        if r["date"] > hi or not (r.get("home_score") and r.get("mkt_line")):
+            continue
+        ml = float(r["mkt_line"])
+        res = float(r["home_score"]) - float(r["away_score"]) + ml      # >0 home covers
+        if res == 0:
+            continue
+        ol = float(r["open_line"]) if r.get("open_line") else None
+        t = c.play_tier(r["mkt_line"], r.get("torvik_line"), r.get("massey_line"), r.get("open_line"))
+        name = {"A": "A", "B": "B", "BW": "B watch", "SKIP": "Skip"}.get(t)
+        if name:
+            b = rec.setdefault(name, [0, 0]); b[0] += res < 0; b[1] += res > 0
+        if -3 <= ml < 0 and (ol is None or ol - ml <= 0):
+            b = rec.setdefault("Short dog", [0, 0]); b[0] += res < 0; b[1] += res > 0
     return rec
 
 
@@ -147,6 +172,8 @@ def main(argv=None):
     plays.sort(key=lambda p: (rank.get(p[0], 9), dt.datetime.strptime(az(p[2].get("Start") or "11:59 PM"), "%I:%M %p")
                               if (p[2].get("Start") or "").strip() else dt.datetime.max))
     l7 = last7(day)
+    ssn = season(day)
+    ssn['Late add'] = last7(day, 400).get('Late add', [0, 0])
 
     W, pad = 1500, 40
     colors = {"A": ("#1f9d55", "white"), "B": ("#dff5e8", "#11683a"), "B-": ("#eef2f7", "#475569"),
@@ -189,7 +216,7 @@ def main(argv=None):
     y += 50
     scol = [pad, 230, 900, 1180]
     d.rectangle((30, y, W - 30, y + 46), fill="#1f2937")
-    for x, t in zip(scol, ["Tier", "Rule", "Backtest", "Last 7 days"]):
+    for x, t in zip(scol, ["Tier", "Rule", "Season", "Last 7 days"]):
         d.text((x, y + 10), t, font=F(True, 22), fill="white")
     y += 46
     for i, (n, lines, bt) in enumerate(sys_rows):
@@ -201,7 +228,9 @@ def main(argv=None):
         d.text((scol[0] + 6, y + 14), n, font=F(True, 21), fill=fg)
         for j, ln in enumerate(lines):
             d.text((scol[1], y + 13 + 30 * j), ln, font=F(False, 21), fill="#333")
-        d.text((scol[2], y + 13), bt, font=F(False, 22), fill="#333")
+        sw_, sl_ = ssn.get(n, (0, 0))
+        d.text((scol[2], y + 13), f"{sw_}-{sl_} ({100 * sw_ / (sw_ + sl_):.0f}%)" if sw_ + sl_ else bt,
+               font=F(False, 22), fill="#333")
         w_, l_ = l7.get(n, (0, 0))
         d.text((scol[3], y + 13), f"{w_}-{l_} ({100 * w_ / (w_ + l_):.0f}%)" if w_ + l_ else "–",
                font=F(n == "A", 22), fill="#333")
@@ -210,8 +239,8 @@ def main(argv=None):
             d.text((scol[3], y + 43), f"Torvik-vs: {sw}-{sl}", font=F(False, 19), fill="#777")
             d.text((scol[2], y + 43), "Torvik-vs: 49-28", font=F(False, 19), fill="#777")
         y += h
-    d.text((pad, y + 18), "Backtest: all graded games through Dec 20 at the morning line. Last 7 days: plays as sent "
-           "each morning. Need 52.4% to profit at -110.", font=F(False, 19), fill="#888")
+    d.text((pad, y + 18), "Season: today's rules on every graded game since Nov 5, morning line, updated daily. "
+           "Last 7 days: plays as sent. Need 52.4%.", font=F(False, 19), fill="#888")
     out = OUT / f"report_{day:%Y%m%d}.png"
     im.crop((0, 0, W, y + 60)).save(out)
     print(f"report -> {out.name}")
