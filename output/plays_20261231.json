@@ -288,5 +288,12 @@
    "at": "6:59 AM AZ"
   }
  },
- "adds": {}
+ "adds": {
+  "Missouri St.|Sam Houston St.": {
+   "tier": "B",
+   "dog": "Missouri St.",
+   "pts": 13.5,
+   "at": "1:00 PM AZ"
+  }
+ }
 }

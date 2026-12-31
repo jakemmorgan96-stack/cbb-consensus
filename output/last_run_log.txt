@@ -1,4 +1,3 @@
-  Graded 43 finished games.
 Results log: 2148 games graded (2026-11-05 to 2026-12-30)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
@@ -68,16 +67,17 @@ Results log: 2148 games graded (2026-11-05 to 2026-12-30)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      41 games
+  Bart Torvik       0 games
+      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
   Haslametrics     41 games
   Massey           41 games
   Talisman Red     41 games
       Dunkel loader: 3 clicks, 10 cards, last Thursday: 31 December | 11:00, stopped: nothing new loaded
-  Dunkel            7 games
-  Sasser         not posted yet (usually around midday CT) - re-run this afternoon to add it
-  Market (ESPN/DK)   41 games
-  Plays locked at the morning run; late adds (line moved into a play): 0
+  Dunkel           10 games
+  Sasser           40 games
+  Market (ESPN/DK)   30 games
+  Kept 52 lines from today's earlier run that are no longer posted (games started/finished)
+  Plays locked at the morning run; late adds (line moved into a play): 1
 
 41 games -> cbb_consensus_20261231.csv, cbb_consensus_20261231.html
 
@@ -86,33 +86,33 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-10:00 AM Southern Miss     Georgia St.       no edge                               no edge               
-10:00 AM Troy              Appalachian St.   no edge                               no edge               
-10:00 AM Monmouth          Stony Brook       no edge                               no edge               
-11:00 AM Louisiana Monroe  Old Dominion      no edge                               no edge               
-11:00 AM North Alabama     Bellarmine        no edge                               no edge               
-11:00 AM Drexel            William & Mary    no edge                               no edge               
-11:00 AM North Carolina A& Elon              no edge                               no edge               
-11:00 AM Florida Gulf Coas Central Arkansas  no edge                               no edge               
-11:00 AM Arkansas St.      James Madison     no edge                               no edge               
-11:00 AM Austin Peay       Queens            no edge                               no edge               
-11:00 AM Campbell          UNC Wilmington    no edge                               no edge               
-12:00 PM West Georgia      Lipscomb          no edge                               no edge               
 12:00 PM Louisiana Tech    Coastal Carolina  no edge                               no edge               
 12:00 PM Louisiana         Georgia Southern  no edge                               no edge               
+12:00 PM West Georgia      Lipscomb          no edge                               no edge               
 12:00 PM Jacksonville      UT Arlington      no edge                               no edge               
 12:30 PM Missouri St.      Sam Houston St.   no edge                               no edge               
 1:00 PM  Northern Arizona  Weber St.         no edge                               no edge               
 1:00 PM  Eastern Kentucky  West Florida      no edge                               no edge               
-1:00 PM  North Florida     Abilene Christian no edge                               no edge               
 1:00 PM  Cal St. Bakersfie Utah Valley       no edge                               no edge               
+1:00 PM  Portland St.      Montana St.       no edge                               no edge               
+1:00 PM  North Florida     Abilene Christian no edge                               no edge               
 1:00 PM  Cal St. Northridg Sacramento St.    no edge                               no edge               
-1:00 PM  South Alabama     Marshall          no edge                               no edge               
 1:00 PM  Northeastern      Charleston        no edge                               no edge               
 1:00 PM  FIU               New Mexico St.    no edge                               no edge               
-1:00 PM  Portland St.      Montana St.       no edge                               no edge               
+1:00 PM  South Alabama     Marshall          no edge                               no edge               
 1:30 PM  Southeast Missour Eastern Illinois  no edge                               no edge               
 2:00 PM  Middle Tennessee  Jacksonville St.  no edge                               no edge               
 2:00 PM  Southern Utah     Eastern Washingto no edge                               no edge               
-2:00 PM  Marquette         Creighton         no edge                               no edge               
 2:00 PM  UC San Diego      Cal St. Fullerton no edge                               no edge               
+2:00 PM  Cal Poly          UC Riverside      no edge                               no edge               
+2:00 PM  Marquette         Creighton         no edge                               no edge               
+3:00 PM  UC Irvine         Long Beach St.    no edge                               no edge               
+3:00 PM  Charlotte         Florida Atlantic  no edge                               no edge               
+3:00 PM  Western Kentucky  Kennesaw St.      no edge                               no edge               
+3:00 PM  Northern Colorado Montana           no edge                               no edge               
+4:00 PM  Connecticut       Butler            no edge                               no edge               
+5:00 PM  Cornell           Gonzaga           no edge                               no edge               
+5:00 PM  North Texas       Wichita St.       no edge                               no edge               
+5:30 PM  Tennessee St.     Southern Indiana  no edge                               no edge               
+6:00 PM  UC Santa Barbara  Cal Baptist       no edge                               no edge               
+6:00 PM  Utah Tech         Idaho             no edge                               no edge               
