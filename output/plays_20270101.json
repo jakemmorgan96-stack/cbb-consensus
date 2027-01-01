@@ -1,0 +1,89 @@
+{
+ "locked": {
+  "Illinois Chicago|Belmont": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:02 AM AZ"
+  },
+  "Presbyterian|Radford": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:02 AM AZ"
+  },
+  "Drake|Murray St.": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:02 AM AZ"
+  },
+  "Iona|Siena": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:02 AM AZ"
+  },
+  "Charleston Southern|Longwood": {
+   "tier": "B",
+   "dog": "Charleston Southern",
+   "pts": 2.5,
+   "play": "B: Charleston Southern +2.5",
+   "at": "7:02 AM AZ"
+  },
+  "Merrimack|Manhattan": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:02 AM AZ"
+  },
+  "UNC Asheville|USC Upstate": {
+   "tier": "A",
+   "dog": "UNC Asheville",
+   "pts": 1.5,
+   "play": "A: UNC Asheville +1.5",
+   "at": "7:02 AM AZ"
+  },
+  "Niagara|Sacred Heart": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:02 AM AZ"
+  },
+  "Gardner Webb|Winthrop": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:02 AM AZ"
+  },
+  "Saint Peter's|Quinnipiac": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:02 AM AZ"
+  },
+  "Fairfield|Rider": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:02 AM AZ"
+  },
+  "Canisius|Marist": {
+   "tier": "",
+   "dog": null,
+   "pts": null,
+   "play": "",
+   "at": "7:02 AM AZ"
+  }
+ },
+ "adds": {}
+}
