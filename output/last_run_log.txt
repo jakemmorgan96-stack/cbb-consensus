@@ -67,16 +67,16 @@ Results log: 2148 games graded (2026-11-05 to 2026-12-30)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      42 games
+  Bart Torvik       0 games
+      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
   Haslametrics     41 games
   Massey           41 games
   Talisman Red     41 games
       Dunkel loader: 3 clicks, 10 cards, last Thursday: 31 December | 11:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           40 games
-  Market (ESPN/DK)    5 games
-  Kept 36 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)    3 games
+  Kept 79 lines from today's earlier run that are no longer posted (games started/finished)
   Plays locked at the morning run; late adds (line moved into a play): 1
 
 41 games -> cbb_consensus_20261231.csv, cbb_consensus_20261231.html
@@ -86,9 +86,7 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-5:00 PM  North Texas       Wichita St.       no edge                               no edge               
-5:00 PM  Cornell           Gonzaga           no edge                               no edge               
-5:30 PM  Tennessee St.     Southern Indiana  no edge                               no edge               
+5:45 PM  Tennessee St.     Southern Indiana  no edge                               no edge               
 6:00 PM  UC Santa Barbara  Cal Baptist       no edge                               no edge               
 6:00 PM  Utah Tech         Idaho             no edge                               no edge               
          Louisiana Monroe  Old Dominion      no edge                               no edge               
@@ -116,3 +114,5 @@ Start    Away              Home              Spread pick                   Flag 
          Connecticut       Butler            no edge                               no edge               
          Cal St. Bakersfie Utah Valley       no edge                               no edge               
          Marquette         Creighton         no edge                               no edge               
+         Western Kentucky  Kennesaw St.      no edge                               no edge               
+         Florida Gulf Coas Central Arkansas  no edge                               no edge               
