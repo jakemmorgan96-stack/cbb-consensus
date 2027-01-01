@@ -68,15 +68,15 @@ Results log: 2148 games graded (2026-11-05 to 2026-12-30)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
   Bart Torvik    using the page fetched earlier in this run
-  Bart Torvik      41 games
+  Bart Torvik      42 games
   Haslametrics     41 games
   Massey           41 games
   Talisman Red     41 games
       Dunkel loader: 3 clicks, 10 cards, last Thursday: 31 December | 11:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           40 games
-  Market (ESPN/DK)   16 games
-  Kept 25 lines from today's earlier run that are no longer posted (games started/finished)
+  Market (ESPN/DK)    5 games
+  Kept 36 lines from today's earlier run that are no longer posted (games started/finished)
   Plays locked at the morning run; late adds (line moved into a play): 1
 
 41 games -> cbb_consensus_20261231.csv, cbb_consensus_20261231.html
@@ -86,19 +86,8 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-2:00 PM  Southern Utah     Eastern Washingto no edge                               no edge               
-2:00 PM  Middle Tennessee  Jacksonville St.  no edge                               no edge               
-2:00 PM  UC San Diego      Cal St. Fullerton no edge                               no edge               
-2:00 PM  Eastern Kentucky  West Florida      no edge                               no edge               
-2:00 PM  Cal Poly          UC Riverside      no edge                               no edge               
-2:00 PM  Marquette         Creighton         no edge                               no edge               
-3:00 PM  UC Irvine         Long Beach St.    no edge                               no edge               
-3:00 PM  Charlotte         Florida Atlantic  no edge                               no edge               
-3:00 PM  Western Kentucky  Kennesaw St.      no edge                               no edge               
-3:00 PM  Northern Colorado Montana           no edge                               no edge               
-4:00 PM  Connecticut       Butler            no edge                               no edge               
-5:00 PM  Cornell           Gonzaga           no edge                               no edge               
 5:00 PM  North Texas       Wichita St.       no edge                               no edge               
+5:00 PM  Cornell           Gonzaga           no edge                               no edge               
 5:30 PM  Tennessee St.     Southern Indiana  no edge                               no edge               
 6:00 PM  UC Santa Barbara  Cal Baptist       no edge                               no edge               
 6:00 PM  Utah Tech         Idaho             no edge                               no edge               
@@ -106,13 +95,24 @@ Start    Away              Home              Spread pick                   Flag 
          Louisiana Tech    Coastal Carolina  no edge                               no edge               
          Southern Miss     Georgia St.       no edge                               no edge               
          Northern Arizona  Weber St.         no edge                               no edge               
+         Southern Utah     Eastern Washingto no edge                               no edge               
+         Middle Tennessee  Jacksonville St.  no edge                               no edge               
          Troy              Appalachian St.   no edge                               no edge               
          Louisiana         Georgia Southern  no edge                               no edge               
          North Alabama     Bellarmine        no edge                               no edge               
+         UC San Diego      Cal St. Fullerton no edge                               no edge               
          West Georgia      Lipscomb          no edge                               no edge               
+         UC Irvine         Long Beach St.    no edge                               no edge               
          Drexel            William & Mary    no edge                               no edge               
+         Eastern Kentucky  West Florida      no edge                               no edge               
+         Cal Poly          UC Riverside      no edge                               no edge               
          Cal St. Northridg Sacramento St.    no edge                               no edge               
          Portland St.      Montana St.       no edge                               no edge               
          North Florida     Abilene Christian no edge                               no edge               
          Southeast Missour Eastern Illinois  no edge                               no edge               
          Missouri St.      Sam Houston St.   no edge                               no edge               
+         Charlotte         Florida Atlantic  no edge                               no edge               
+         North Carolina A& Elon              no edge                               no edge               
+         Connecticut       Butler            no edge                               no edge               
+         Cal St. Bakersfie Utah Valley       no edge                               no edge               
+         Marquette         Creighton         no edge                               no edge               
