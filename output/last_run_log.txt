@@ -67,6 +67,7 @@ Results log: 2189 games graded (2026-11-05 to 2026-12-31)
     spread: no model beats a coin flip out-of-sample yet (market only)
     total:  no model beats a coin flip out-of-sample yet (market only)
 
+  Bart Torvik    using the page fetched earlier in this run
   Bart Torvik      12 games
   Haslametrics     12 games
   Massey           12 games
@@ -74,8 +75,7 @@ Results log: 2189 games graded (2026-11-05 to 2026-12-31)
       Dunkel loader: 3 clicks, 10 cards, last Friday: 1 January | 14:00, stopped: nothing new loaded
   Dunkel           10 games
   Sasser           12 games
-  Market (ESPN/DK)    1 games
-  Kept 11 lines from today's earlier run that are no longer posted (games started/finished)
+  Kept 12 lines from today's earlier run that are no longer posted (games started/finished)
   Plays locked at the morning run; late adds (line moved into a play): 0
 
 12 games -> cbb_consensus_20270101.csv, cbb_consensus_20270101.html
@@ -85,10 +85,10 @@ results better than a coin flip in testing yet), so there are no picks.
 The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
-4:00 PM  Fairfield         Rider             no edge                               no edge               
          Iona              Siena             no edge                               no edge               
          Presbyterian      Radford           no edge                               no edge               
          Merrimack         Manhattan         no edge                               no edge               
+         Fairfield         Rider             no edge                               no edge               
          UNC Asheville     USC Upstate       no edge                               no edge               
          Illinois Chicago  Belmont           no edge                               no edge               
          Niagara           Sacred Heart      no edge                               no edge               
