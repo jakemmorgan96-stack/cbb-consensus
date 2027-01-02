@@ -1,4 +1,3 @@
-  Graded 12 finished games.
 Results log: 2201 games graded (2026-11-05 to 2027-01-01)
   Need 52.4% to profit at -110. CLV = points the line moved your way before tip-off.
 
@@ -68,15 +67,15 @@ Results log: 2201 games graded (2026-11-05 to 2027-01-01)
     spread: no model beats a coin flip out-of-sample yet (market only); best test hit rate 49%
     total:  no model beats a coin flip out-of-sample yet (market only)
 
-  Bart Torvik       0 games
-      (0 KB page)  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provid
+  Bart Torvik    using the page fetched earlier in this run
+  Bart Torvik     137 games
   Haslametrics    137 games
   Massey          137 games
   Talisman Red    137 games
       Dunkel loader: 3 clicks, 10 cards, last Saturday: 2 January | 09:30, stopped: nothing new loaded
   Dunkel           10 games
   Sasser            0 games
-      (263 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon Discover more College Basketball Predictions CBB Games Schedule College Basketball Analysis CBB Predictions Saturday, January 2 · Today's games Game Projections Today No game projections for t
+      (119 KB page) College Basketball Predictions — David Sasser DS David Sasser CBB CFB NFL NBA CBB Join Discord Join Patreon CBB Predictions Saturday, January 2 · Today's games Game Projections Today No game projections for today Check back when today's slate is available. © 2027 David Sasser Portfolio 
   Market (ESPN/DK)  137 games
   Plays locked at the morning run; late adds (line moved into a play): 0
 
@@ -88,32 +87,32 @@ The model-average and Torvik columns in the sheet are still there for tracking.
 
 Start    Away              Home              Spread pick                   Flag    Total pick            Flag  
 9:00 AM  Georgia Tech      Syracuse          no edge                               no edge               
-9:00 AM  Arizona           Iowa St.          no edge                               no edge               
-9:00 AM  New Hampshire     UMass Lowell      no edge                               no edge               
 9:00 AM  Towson            Campbell          no edge                               no edge               
-9:00 AM  Texas Tech        Cincinnati        no edge                               no edge               
+9:00 AM  Arizona           Iowa St.          no edge                               no edge               
+9:00 AM  Seton Hall        Xavier            no edge                               no edge               
+9:00 AM  New Hampshire     UMass Lowell      no edge                               no edge               
 9:00 AM  Ohio St.          Iowa              no edge                               no edge               
+9:00 AM  Texas Tech        Cincinnati        no edge                               no edge               
 9:00 AM  Kansas St.        Baylor            no edge                               no edge               
 9:00 AM  Rutgers           Purdue            no edge                               no edge               
-9:00 AM  Seton Hall        Xavier            no edge                               no edge               
 9:30 AM  Duquesne          VCU               no edge                               no edge               
 10:00 AM Le Moyne          LIU               no edge                               no edge               
 10:00 AM Chattanooga       The Citadel       no edge                               no edge               
 10:00 AM South Alabama     Appalachian St.   no edge                               no edge               
-10:00 AM Georgia           Mississippi       no edge                               no edge               
 10:00 AM Louisiana         Georgia St.       no edge                               no edge               
 10:00 AM NJIT              UMBC              no edge                               no edge               
+10:00 AM Georgia           Mississippi       no edge                               no edge               
 10:00 AM Mercyhurst        New Haven         no edge                               no edge               
-10:00 AM Colgate           Lafayette         no edge                               no edge               
-10:00 AM Louisiana Monroe  Coastal Carolina  no edge                               no edge               
 10:00 AM Clemson           N.C. State        no edge                               no edge               
+10:00 AM Colgate           Lafayette         no edge                               no edge               
 10:00 AM VMI               Western Carolina  no edge                               no edge               
+10:00 AM Louisiana Monroe  Coastal Carolina  no edge                               no edge               
 10:30 AM West Virginia     Kansas            no edge                               no edge               
 11:00 AM Wofford           UNC Greensboro    no edge                               no edge               
-11:00 AM Buffalo           Kent St.          no edge                               no edge               
-11:00 AM Western Michigan  Akron             no edge                               no edge               
-11:00 AM Ball St.          Massachusetts     no edge                               no edge               
 11:00 AM Evansville        Northern Iowa     no edge                               no edge               
-11:00 AM Stony Brook       Hofstra           no edge                               no edge               
 11:00 AM West Georgia      Bellarmine        no edge                               no edge               
-11:00 AM Wagner            Stonehill         no edge                               no edge               
+11:00 AM Buffalo           Kent St.          no edge                               no edge               
+11:00 AM Ball St.          Massachusetts     no edge                               no edge               
+11:00 AM East Carolina     UAB               no edge                               no edge               
+11:00 AM Ohio              Bowling Green     no edge                               no edge               
+11:00 AM Vermont           Binghamton        no edge                               no edge               
