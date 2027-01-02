@@ -960,5 +960,18 @@
    "at": "7:13 AM AZ"
   }
  },
- "adds": {}
+ "adds": {
+  "Hawaii|San Jose St.": {
+   "tier": "B",
+   "dog": "Hawaii",
+   "pts": 1.5,
+   "at": "12:12 PM AZ"
+  },
+  "Dayton|Davidson": {
+   "tier": "B",
+   "dog": "Dayton",
+   "pts": 4.5,
+   "at": "12:12 PM AZ"
+  }
+ }
 }
